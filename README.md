@@ -52,3 +52,6 @@ Verification: 17 data/policy unit tests pass. An anonymous 1920×1080 browser ru
 Work is on `codex/final-phased-review`. Tags `backup/deployed-2cd389c` and `backup/pre-phases-d22e43c` retain the requested original deployment and the latest pre-change deployment. Metrics and archived data are frozen.
 
 Phase 1: Codex clarified deterministic default-B preference: first non-obvious N, otherwise first non-obvious ?, otherwise the first ranked candidate. This intentionally updates the selection-policy assertion; archived-count and method tests are unchanged. Automatic case selection uses latest retained commits, while explicit URL cases remain restorable. All entry points, empty-history recovery, sparse Browse styling, repository deep links and N-only filtering are regression checked.
+
+### Final Phase 2 — candidate support cues (Codex-assisted)
+Candidate rows retain the proposal's baseline diamond/current circle. A secondary thin line shows a Wilson 95% interval for current shared/A; it is descriptive, since commits are not independent Bernoulli trials. Shared <5 receives a low-support chip and reduced landscape opacity. PR titles and collapsed expected-companion grouping use existing archived data. No data were re-extracted. Modified: app.js, candidate-policy.js, landscape.js, styles.css.
