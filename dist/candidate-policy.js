@@ -6,3 +6,7 @@ export function groupCandidates(model,a,rows,selectedB=null){return{pinned:rows.
 
 // AI-assisted: descriptive binomial interval, not independence or significance evidence.
 export function wilson95(k,n){if(!n)return null;const z=1.959963984540054,p=k/n,d=1+z*z/n,c=(p+z*z/(2*n))/d,h=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/d;return[Math.max(0,c-h),Math.min(1,c+h)];}
+
+// AI-assisted (Claude): most readable shared commit = fewest changed paths, ties -> latest.
+export function bestCommit(model,indices){let best=null;for(const i of indices){const c=model.commits[i];if(best==null){best=i;continue;}const b=model.commits[best];if(c.size<b.size||(c.size===b.size&&c.time>b.time))best=i;}return best;}
+export function representativeShared(model,m){return bestCommit(model,m.kept.length?m.kept:m.shared);}

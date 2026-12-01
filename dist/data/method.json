@@ -44,6 +44,8 @@
     "No direct reference does not mean no runtime or semantic dependency.",
     "Co-change is not proof of required edits, causality, bugs, or missed changes.",
     "A-only means A changed and B did not in that commit; other files may have changed.",
-    "Function and line-level code is evidence for human inspection, not an automatically inferred causal explanation."
+    "Function and line-level code is evidence for human inspection, not an automatically inferred causal explanation.",
+    "Counts depend on commit-splitting habits; all evidence comes from a single repository (Codedang).",
+    "Method and file names are exact paths/names at each commit and are not tracked through renames."
   ]
 }
