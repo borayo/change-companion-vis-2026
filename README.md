@@ -45,3 +45,10 @@ Candidate rows show the most recent retained shared PR title, or its commit mess
 No new per-candidate method aggregates were collected or inferred. Those summaries were not precomputed as A–B row data, so the optional row-level method feature was skipped. The existing historical Methods tab remains authoritative. Small method counts describe the observed archive, not necessary future edits. The proposed 4–6-person user evaluation has not been conducted; these checks are automated acceptance checks, not a human usability study.
 
 Verification: 17 data/policy unit tests pass. An anonymous 1920×1080 browser run against generic static hosting checked root landing, view=repository without overview=1, search, Browse, point entry, folding, URL restoration, manual exclude/reset, no-history recovery, and unchanged 244/919,25/75→21/71,Methods3/0·3/0·1/4 results. No screenshots were taken. Backtest remains future work because a historical cutoff requires historical reference graphs, rather than the later snapshot graph.
+
+
+## Final phased review — AI attribution
+
+Work is on `codex/final-phased-review`. Tags `backup/deployed-2cd389c` and `backup/pre-phases-d22e43c` retain the requested original deployment and the latest pre-change deployment. Metrics and archived data are frozen.
+
+Phase 1: Codex clarified deterministic default-B preference: first non-obvious N, otherwise first non-obvious ?, otherwise the first ranked candidate. This intentionally updates the selection-policy assertion; archived-count and method tests are unchanged. Automatic case selection uses latest retained commits, while explicit URL cases remain restorable. All entry points, empty-history recovery, sparse Browse styling, repository deep links and N-only filtering are regression checked.
