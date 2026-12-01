@@ -120,3 +120,4 @@ body[data-stage="overview"] #landscape-chart{flex:0 0 auto;height:clamp(260px,ca
 body[data-stage="overview"] .app-grid{height:auto}
 }
 #candidate-list{overflow:auto}.candidate-matrix{min-width:560px}.matrix-column .mc-name,.matrix-column .mc-top{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.matrix-legend{font-size:11px;line-height:1.45;color:var(--muted);margin:0 0 4px}.matrix-legend b{color:var(--ink)}
