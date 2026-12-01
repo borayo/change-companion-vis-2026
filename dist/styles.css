@@ -107,3 +107,16 @@ body[data-empty-context="true"] .history-row{grid-template-columns:1fr}
 .commit-line{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;min-width:0}.commit-line h3{margin:0;font-size:13px;white-space:nowrap}.commit-line .sha{font-family:ui-monospace,Menlo,monospace;font-size:11px}.commit-line .commit-meta{font-size:11px;color:var(--muted)}
 .commit-line .exclude-button{margin-left:auto;font-size:11px;padding:1px 7px}.commit-line .excluded-label{font-size:11px}
 .commit-heading.compact .pr-preview{margin:2px 0 0;padding:0;border:0;background:none}.commit-heading.compact .pr-preview>a{display:block;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.commit-heading.compact .pr-context summary{font-size:11px}
+/* AI-assisted: give the workspace the screen height; compact page chrome; matrix keeps readable column width. */
+@media(min-width:1051px){
+.top{height:auto;min-height:0;padding:7px 18px}.top h1{font-size:18px}.top p{font-size:11px}.brand-mark{width:28px;height:28px}
+.source-bar{height:auto;min-height:0;padding-block:6px}
+.filterbar{height:auto;min-height:0;padding-block:5px;align-items:center}
+.filterbar .layout-controls{margin:0;height:auto;align-self:end}
+body[data-stage="evidence"] .app-grid{height:calc(100dvh - var(--chrome,215px) - 10px);min-height:540px;margin-top:8px}
+body[data-stage="evidence"] .landscape-panel{height:auto}
+body[data-stage="evidence"] #landscape-chart{flex:1 1 auto;height:auto;min-height:220px;max-height:none}
+body[data-stage="overview"] #landscape-chart{flex:0 0 auto;height:clamp(260px,calc(100dvh - 470px),520px);min-height:260px;max-height:none}
+body[data-stage="overview"] .app-grid{height:auto}
+}
+#candidate-list{overflow:auto}.candidate-matrix{min-width:560px}.matrix-column .mc-name,.matrix-column .mc-top{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
