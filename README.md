@@ -68,9 +68,3 @@ Final Phase 4 validation: all entry-path and linked-view checks passed against t
 The existing 1920×1080 compact layout is retained; matrix/rank toggles do not add panels. The matrix temporarily widens the candidate column while keeping code visible. Scatter tooltips name both endpoints in each observed conditional-rate sentence; three supported non-obvious pairs are labelled. The default candidate view constant is DEFAULT_CANDIDATE_VIEW in method-matrix.js; insufficient-history fallback is always List even if this default is later changed.
 
 Validation record: [docs/validation/final-phases.json](docs/validation/final-phases.json). Backup tags: `backup/deployed-2cd389c` (requested deployment) and `backup/pre-phases-d22e43c` (latest pre-change deployment). Work was isolated on `codex/final-phased-review`, with a passing checkpoint before advancing each phase.
-
-## Calibration and declutter pass — AI attribution (Claude, 2026-12-01)
-
-Claude wrote `dist/calibration.js` (time-split calibration of the shared/A rate: commits before the 60 % quantile give the past rate, later commits give the observed rate; isotonic fit over five pooled bins; browser-only, no new data), its two tests in `tests/evidence.test.mjs`, the "≈ expected later" cues in the candidate list and Matrix, the calibration chart/table in *Data & method*, and the layout layer appended to `dist/styles.css` (one-screen grid, overflow menu, Filter impact moved beside the timeline, Matrix as the default candidate view). Codex-authored metrics, data and evidence code are unchanged; the 25/75 → 21/71 case and the 919 / 244 pair counts are still asserted by the test suite.
-
-Finding recorded in the interface: the ranking by past rate holds, but high past rates overstate later co-change (past 80–100 % → later ≈ 54 % at the <30-path filter; 211 directional pairs, split 2025-03-19). One repository, dependent commits: descriptive only.
