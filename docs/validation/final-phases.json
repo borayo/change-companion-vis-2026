@@ -1,0 +1,122 @@
+{
+  "unitTests": {
+    "passed": 20,
+    "failed": 0
+  },
+  "dataExtraction": "No new data extraction",
+  "defaultCandidateView": "List",
+  "screenshotsCreated": 0,
+  "participantStudyConducted": false,
+  "phaseResults": [
+    {
+      "phase": 1,
+      "status": "PASS",
+      "base": "http://127.0.0.1:4176/",
+      "checks": [
+        "English root landing with prominent real example",
+        "repository URL without overview=1; N-only;244/130/919 points;dot entry",
+        "search A \u2192 non-obvious N/? B + latest retained cases + shared PR title",
+        "folder Browse auto-opens evidence;0\u20132 retained files dimmed",
+        "example25/75\u219221/71;expected toggle;1920\u00d71080 timeline visible",
+        "Methods3/0,3/0,1/4 unchanged",
+        "exclusion/reset and scatter-selected B stay linked",
+        "URL-restored expected B remains visibly pinned",
+        "zero-history recovery line and Show all sizes",
+        "explicit case URL survives reload"
+      ],
+      "errors": [],
+      "failedRequests": [],
+      "screenshots": 0
+    },
+    {
+      "phase": 2,
+      "status": "PASS",
+      "base": "http://127.0.0.1:4176/",
+      "checks": [
+        "English root landing with prominent real example",
+        "repository URL without overview=1; N-only;244/130/919 points;dot entry",
+        "search A \u2192 non-obvious N/? B + latest retained cases + shared PR title",
+        "folder Browse auto-opens evidence;0\u20132 retained files dimmed",
+        "Wilson intervals and low-support cues preserve connected markers",
+        "example25/75\u219221/71;expected toggle;1920\u00d71080 timeline visible",
+        "Methods3/0,3/0,1/4 unchanged",
+        "exclusion/reset and scatter-selected B stay linked",
+        "URL-restored expected B remains visibly pinned",
+        "zero-history recovery line and Show all sizes",
+        "explicit case URL survives reload"
+      ],
+      "errors": [],
+      "failedRequests": [],
+      "screenshots": 0
+    },
+    {
+      "phase": 3,
+      "status": "PASS",
+      "base": "http://127.0.0.1:4176/",
+      "checks": [
+        "English root landing with prominent real example",
+        "repository URL without overview=1; N-only;244/130/919 points;dot entry",
+        "search A \u2192 non-obvious N/? B + latest retained cases + shared PR title",
+        "folder Browse auto-opens evidence;0\u20132 retained files dimmed",
+        "Wilson intervals and low-support cues preserve connected markers",
+        "example25/75\u219221/71;expected toggle;1920\u00d71080 timeline visible",
+        "Methods3/0,3/0,1/4 unchanged",
+        "exclusion/reset and scatter-selected B stay linked",
+        "URL-restored expected B remains visibly pinned",
+        "zero-history recovery line and Show all sizes",
+        "Matrix3/0,3/0,1/4;unassigned;cell\u2192B/cohort/timeline/local diff;List restored",
+        "explicit case URL survives reload"
+      ],
+      "errors": [],
+      "failedRequests": [],
+      "screenshots": 0
+    },
+    {
+      "phase": 4,
+      "status": "PASS",
+      "base": "http://127.0.0.1:4176/",
+      "checks": [
+        "English root landing with prominent real example",
+        "repository URL without overview=1; N-only;244/130/919 points;dot entry",
+        "search A \u2192 non-obvious N/? B + latest retained cases + shared PR title",
+        "folder Browse auto-opens evidence;0\u20132 retained files dimmed",
+        "Rank2/3 and chart click preserve B/code;Composition restores",
+        "Wilson intervals and low-support cues preserve connected markers",
+        "example25/75\u219221/71;expected toggle;1920\u00d71080 timeline visible",
+        "Methods3/0,3/0,1/4 unchanged",
+        "exclusion/reset and scatter-selected B stay linked",
+        "URL-restored expected B remains visibly pinned",
+        "zero-history recovery line and Show all sizes",
+        "Matrix3/0,3/0,1/4;unassigned;cell\u2192B/cohort/timeline/local diff;List restored",
+        "explicit case URL survives reload"
+      ],
+      "errors": [],
+      "failedRequests": [],
+      "screenshots": 0
+    },
+    {
+      "phase": 5,
+      "status": "PASS",
+      "base": "http://127.0.0.1:4176/",
+      "checks": [
+        "English root landing with prominent real example",
+        "repository URL without overview=1; N-only;244/130/919 points;dot entry",
+        "search A \u2192 non-obvious N/? B + latest retained cases + shared PR title",
+        "folder Browse auto-opens evidence;0\u20132 retained files dimmed",
+        "Rank2/3 and chart click preserve B/code;Composition restores",
+        "Wilson intervals and low-support cues preserve connected markers",
+        "example25/75\u219221/71;expected toggle;1920\u00d71080 timeline visible",
+        "Methods3/0,3/0,1/4 unchanged",
+        "exclusion/reset and scatter-selected B stay linked",
+        "URL-restored expected B remains visibly pinned",
+        "zero-history recovery line and Show all sizes",
+        "Matrix3/0,3/0,1/4;unassigned;cell\u2192B/cohort/timeline/local diff;List restored",
+        "Sparse A auto-falls back to List;Matrix/code do not overlap;timeline inside1080",
+        "explicit case URL survives reload"
+      ],
+      "errors": [],
+      "failedRequests": [],
+      "screenshots": 0
+    }
+  ]
+}

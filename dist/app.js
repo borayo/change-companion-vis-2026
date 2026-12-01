@@ -41,7 +41,7 @@ function renderCandidateNotice(parent){const row=el('div','candidate-notice');ro
 function sharedTitle(m){const i=m.kept.at(-1)??m.shared.at(-1);if(i==null)return'No recorded shared commit';const c=model.commits[i],n=c.subject.match(/\(#(\d+)\)/)?.[1],pr=prData.prs[n];return(m.kept.length?'':'All history · ')+(pr?`PR #${n}: ${pr.title}`:c.subject);}
 function renderCandidates(){
  const matrixReady=model.activeCounts[S.a]>=8;
- if(!matrixReady)S.candidateView=DEFAULT_CANDIDATE_VIEW;
+ if(!matrixReady)S.candidateView='list';
  document.body.dataset.candidateView=S.candidateView;
  for(const v of ['list','matrix'])$('#candidate-'+v+'-view').setAttribute('aria-pressed',String(S.candidateView===v));
  $('#candidate-matrix-view').disabled=!matrixReady;$('#candidate-matrix-view').title=matrixReady?'Method × related file':'At least 8 retained A commits needed';
