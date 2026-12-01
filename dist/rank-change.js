@@ -1,0 +1,3 @@
+/* AI-assisted: Codex. Independent filter model prevents changing the live analysis. */
+import{EvidenceModel}from'./logic.js';
+export function rankChanges(model,a,selectedB=null){const fork=new EvidenceModel(model.data),sizes=[20,30,50,999999],tables=sizes.map(size=>{fork.filter({...model.settings,size});return fork.candidates(a);});const chosen=model.candidates(a).slice(0,10).map(m=>m.b);if(selectedB!=null&&!chosen.includes(selectedB)){if(chosen.length>=10)chosen.pop();chosen.unshift(selectedB);}return{sizes,rows:chosen.map(b=>({b,points:tables.map((rows,j)=>{const i=rows.findIndex(m=>m.b===b);return{size:sizes[j],rank:i<0?null:i+1,metrics:i<0?null:rows[i]};})}))};}
