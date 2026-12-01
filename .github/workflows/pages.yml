@@ -1,4 +1,3 @@
-# AI-assisted: Codex. Publish only a reviewed, manually requested release.
 name: Deploy reviewed app to GitHub Pages
 on:
   workflow_dispatch:
@@ -16,12 +15,9 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Check out reviewed source
-        uses: actions/checkout@v7.0.1
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v6.0.0
-      - name: Upload complete static app and archived evidence
-        uses: actions/upload-pages-artifact@v5.0.0
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/configure-pages@v6.0.0
+      - uses: actions/upload-pages-artifact@v5.0.0
         with:
           path: dist
       - name: Deploy

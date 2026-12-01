@@ -32,3 +32,16 @@ D / N / ? distinguish detected direct references, complete negative observations
 ## AI and third-party disclosure
 
 Codex assisted extraction, processing, implementation, design revisions, debugging, verification, deployment setup and documentation. Original code, diffs and PR descriptions are archived public Codedang evidence. Source files and scripts mark AI assistance. Codedang MIT license is in `CODEDANG_LICENSE.txt`; D3 and TypeScript licenses are included with their vendor files. The former proposal used ImageGen-generated fictional portraits; this app does not use those portraits.
+
+
+## Final polish attribution — 2026-12-01
+
+Codex wrote/edited `dist/candidate-policy.js`, the targeted selection/rendering blocks in `dist/app.js`, folder de-emphasis in `dist/source-picker.js`, shortlist grouping/labels in `dist/landscape.js`, and the corresponding English landing/guide and responsive CSS in `dist/index.html` / `dist/styles.css`. The diamond/circle/connector comparison from the proposal, metrics, original evidence, URL-restored explicit cases and manual exclusions remain in place.
+
+A selection now automatically opens a non-obvious N/? companion when available. If none exists, it falls back to another non-obvious candidate, then an expected companion. No retained A history or no eligible candidate produces a one-line recovery notice with Show all sizes. Automatic cases use the most recent retained shared/A-only event; an explicitly selected or URL-restored excluded case remains inspectable. Clear selection still clears B without immediately overriding that user action; the URL records this intentional cleared state.
+
+Candidate rows show the most recent retained shared PR title, or its commit message; if only excluded shared history exists, the row explicitly says All history. Naming-based spec/test and sibling matches are folded by default while a selected B stays pinned outside the fold. Repository shortlists prioritize N pairs and offer an N-only toggle. Point labels are limited to three supported non-obvious relationships. Axes describe the fixed A and varying B candidates; an axis is not misleadingly renamed after one B while plotting other Bs.
+
+No new per-candidate method aggregates were collected or inferred. Those summaries were not precomputed as A–B row data, so the optional row-level method feature was skipped. The existing historical Methods tab remains authoritative. Small method counts describe the observed archive, not necessary future edits. The proposed 4–6-person user evaluation has not been conducted; these checks are automated acceptance checks, not a human usability study.
+
+Verification: 17 data/policy unit tests pass. An anonymous 1920×1080 browser run against generic static hosting checked root landing, view=repository without overview=1, search, Browse, point entry, folding, URL restoration, manual exclude/reset, no-history recovery, and unchanged 244/919,25/75→21/71,Methods3/0·3/0·1/4 results. No screenshots were taken. Backtest remains future work because a historical cutoff requires historical reference graphs, rather than the later snapshot graph.
