@@ -1,6 +1,6 @@
 /* AI-assisted: Codex. Browser-only cohorts from the existing historical AST archive.
  * A commit can touch multiple rows. Names are identities, not rename tracking. */
-export const DEFAULT_CANDIDATE_VIEW='list';
+export const DEFAULT_CANDIDATE_VIEW='matrix';
 export function methodCohorts(model,a,data,b=null){
  const retained=model.files[a].commits.filter(i=>model.active.has(i)),allowed=new Set(retained),map=new Map(),unassigned=new Set(),recorded=new Set();
  for(const event of data?.events||[]){const i=model.bySha.get(event.sha);if(!allowed.has(i))continue;recorded.add(i);if(event.unmappedChangedLines||!event.methods.length)unassigned.add(i);for(const m of event.methods){if(!map.has(m.name))map.set(m.name,new Set());map.get(m.name).add(i);}}
