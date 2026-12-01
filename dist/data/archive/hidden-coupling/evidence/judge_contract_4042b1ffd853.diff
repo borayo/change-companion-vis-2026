@@ -1,0 +1,47 @@
+commit 4042b1ffd853b8a97e4b7865e4a82fa0dec7bc1a
+Committer-date: 2024-08-29T21:50:33+09:00
+Subject: fix(iris): apply postgres loader (#2017)
+
+diff --git a/apps/backend/apps/client/src/submission/class/judger-response.dto.ts b/apps/backend/apps/client/src/submission/class/judger-response.dto.ts
+index 1c15e31f..efa3a6a7 100644
+--- a/apps/backend/apps/client/src/submission/class/judger-response.dto.ts
++++ b/apps/backend/apps/client/src/submission/class/judger-response.dto.ts
+@@ -9,7 +9,7 @@ import {
+ } from 'class-validator'
+ 
+ class JudgeResult {
+-  testcaseId: string
++  testcaseId: number
+   resultCode: number
+   cpuTime: number
+   realTime: number
+diff --git a/apps/iris/src/handler/judge-handler.go b/apps/iris/src/handler/judge-handler.go
+index e72a951b..5fb7535c 100644
+--- a/apps/iris/src/handler/judge-handler.go
++++ b/apps/iris/src/handler/judge-handler.go
+@@ -10,6 +10,7 @@ import (
+ 
+ 	"github.com/skkuding/codedang/apps/iris/src/common/constants"
+ 	"github.com/skkuding/codedang/apps/iris/src/common/result"
++	"github.com/skkuding/codedang/apps/iris/src/loader"
+ 	"github.com/skkuding/codedang/apps/iris/src/service/file"
+ 	"github.com/skkuding/codedang/apps/iris/src/service/grader"
+ 	"github.com/skkuding/codedang/apps/iris/src/service/logger"
+@@ -52,7 +53,7 @@ func (r Request) Validate() (*Request, error) {
+ }
+ 
+ type JudgeResult struct {
+-	TestcaseId string          `json:"testcaseId"`
++	TestcaseId int             `json:"testcaseId"`
+ 	ResultCode JudgeResultCode `json:"resultCode"`
+ 	CpuTime    int             `json:"cpuTime"`
+ 	RealTime   int             `json:"realTime"`
+@@ -312,7 +313,7 @@ func (j *JudgeHandler) getTestcase(traceCtx context.Context, out chan<- result.C
+ }
+ 
+ func (j *JudgeHandler) judgeTestcase(idx int, dir string, validReq *Request,
+-	tc testcase.Element, out chan JudgeResultMessage, cnt chan int) {
++	tc loader.Element, out chan JudgeResultMessage, cnt chan int) {
+ 
+ 	var accepted bool
+ 

@@ -1,0 +1,1 @@
+{"path":"apps/backend/apps/admin/src/problem/model/testcase.constants.ts","snapshot":"2c853ab7da91d0dcfc70505e529eeb25a47ac0be","code":"export const ImportedTestcaseHeader: string[] = [\n  'Input',\n  'Output',\n  'isHidden',\n  'scoreWeight',\n  'scoreWeightNumerator',\n  'scoreWeightDenominator'\n]\n","symbols":[]}

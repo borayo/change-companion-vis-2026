@@ -1,0 +1,11 @@
+{
+  "sourceVersions": 3592,
+  "absentVersions": 198,
+  "parseErrors": 0,
+  "events": 1895,
+  "fullyMappedEvents": 401,
+  "partlyMappedEvents": 578,
+  "topLevelOnlyEvents": 916,
+  "missingVersions": 0,
+  "method": "Added lines mapped in exact post-commit AST, deleted lines in first-parent AST. Distinct named method/function per commit. Context lines do not count."
+}

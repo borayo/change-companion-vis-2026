@@ -1,0 +1,1 @@
+{"path":"apps/backend/apps/client/src/auth/dto/social-link.dto.ts","snapshot":"2c853ab7da91d0dcfc70505e529eeb25a47ac0be","code":"import { IsNotEmpty, IsString } from 'class-validator'\n\nexport class SocialLinkDto {\n  @IsString()\n  @IsNotEmpty()\n  readonly oauthToken: string\n}\n","symbols":[{"name":"SocialLinkDto","start":3,"end":7,"kind":"ClassDeclaration"}]}

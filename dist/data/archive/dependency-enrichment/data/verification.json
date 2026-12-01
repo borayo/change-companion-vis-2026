@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "snapshot_blobs_matched_to_git": 363,
+  "internal_reference_resolutions_independently_matched": 858,
+  "source_line_evidence_checked": 1754,
+  "parse_errors": 0,
+  "backend_pairs": 56616,
+  "existing_history_pairs_recomputed_and_matched": 1876,
+  "scope_check": "Out-of-scope pairs are never classified as no dependency."
+}

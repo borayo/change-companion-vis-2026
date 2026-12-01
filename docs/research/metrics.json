@@ -1,0 +1,901 @@
+{
+  "method": {
+    "minShared": 3,
+    "sizeThresholds": [
+      20,
+      30,
+      50,
+      "all"
+    ],
+    "pairUniverse": 56616,
+    "period": [
+      "2022-03-06",
+      "2026-10-27"
+    ],
+    "baseline": "all archived history",
+    "categories": "Pairs with at least one endpoint matching category. Categories overlap; proportions do not sum to 100%.",
+    "ranking": "V1 order: retained shared count decreasing, N first in a shared-count tie, then file ID; direct edges remain eligible below minimum shared support."
+  },
+  "rq1": [
+    {
+      "size": 20,
+      "total": 130,
+      "N": 45,
+      "NFraction": 0.34615384615384615,
+      "expectedCompanions": 14,
+      "NExpectedCompanions": 0,
+      "highMutualN": 4,
+      "NCategoryCounts": {
+        "seed": 8,
+        "dto": 3,
+        "spec_test": 25
+      },
+      "NCategoryFractions": {
+        "seed": 0.17777777777777778,
+        "dto": 0.06666666666666667,
+        "spec_test": 0.5555555555555556
+      },
+      "NOutsideCategories": 13,
+      "NAnyCategory": 32
+    },
+    {
+      "size": 30,
+      "total": 244,
+      "N": 91,
+      "NFraction": 0.3729508196721312,
+      "expectedCompanions": 21,
+      "NExpectedCompanions": 0,
+      "highMutualN": 7,
+      "NCategoryCounts": {
+        "seed": 11,
+        "dto": 7,
+        "spec_test": 51
+      },
+      "NCategoryFractions": {
+        "seed": 0.12087912087912088,
+        "dto": 0.07692307692307693,
+        "spec_test": 0.5604395604395604
+      },
+      "NOutsideCategories": 29,
+      "NAnyCategory": 62
+    },
+    {
+      "size": 50,
+      "total": 276,
+      "N": 100,
+      "NFraction": 0.36231884057971014,
+      "expectedCompanions": 23,
+      "NExpectedCompanions": 0,
+      "highMutualN": 12,
+      "NCategoryCounts": {
+        "seed": 13,
+        "dto": 7,
+        "spec_test": 55
+      },
+      "NCategoryFractions": {
+        "seed": 0.13,
+        "dto": 0.07,
+        "spec_test": 0.55
+      },
+      "NOutsideCategories": 32,
+      "NAnyCategory": 68
+    },
+    {
+      "size": "all",
+      "total": 919,
+      "N": 455,
+      "NFraction": 0.49510337323177367,
+      "expectedCompanions": 30,
+      "NExpectedCompanions": 0,
+      "highMutualN": 69,
+      "NCategoryCounts": {
+        "seed": 65,
+        "dto": 54,
+        "spec_test": 145
+      },
+      "NCategoryFractions": {
+        "seed": 0.14285714285714285,
+        "dto": 0.11868131868131868,
+        "spec_test": 0.31868131868131866
+      },
+      "NOutsideCategories": 218,
+      "NAnyCategory": 237
+    }
+  ],
+  "rq2": [
+    {
+      "size": 20,
+      "seed": {
+        "a": 167,
+        "b": 333,
+        "state": "N",
+        "directions": [
+          0,
+          0
+        ],
+        "shared": [
+          807,
+          863,
+          984,
+          1391,
+          1395,
+          1417,
+          1490,
+          1494,
+          1501,
+          1514,
+          1617,
+          1678,
+          1886,
+          1912,
+          1929,
+          1931,
+          1934,
+          1957,
+          2294,
+          2295,
+          2313,
+          2317,
+          2322,
+          2445,
+          2564
+        ],
+        "kept": [
+          863,
+          984,
+          1391,
+          1395,
+          1417,
+          1490,
+          1494,
+          1514,
+          1678,
+          1912,
+          2294,
+          2295,
+          2313,
+          2317,
+          2322,
+          2445,
+          2564
+        ],
+        "sharedN": 17,
+        "n": 64,
+        "nb": 41,
+        "baseShared": 25,
+        "baseN": 75,
+        "baseNb": 68,
+        "rate": 0.265625,
+        "baseline": 0.3333333333333333,
+        "jaccard": 0.19318181818181818
+      },
+      "top10": [
+        {
+          "rank": 1,
+          "file": "apps/backend/apps/client/src/contest/contest.service.spec.ts",
+          "state": "D",
+          "shared": 24,
+          "source": 64,
+          "rate": 0.375
+        },
+        {
+          "rank": 2,
+          "file": "apps/backend/prisma/seed.ts",
+          "state": "N",
+          "shared": 17,
+          "source": 64,
+          "rate": 0.265625
+        },
+        {
+          "rank": 3,
+          "file": "apps/backend/apps/admin/src/contest/contest.service.ts",
+          "state": "?",
+          "shared": 17,
+          "source": 64,
+          "rate": 0.265625
+        },
+        {
+          "rank": 4,
+          "file": "apps/backend/apps/client/src/contest/contest.controller.ts",
+          "state": "D",
+          "shared": 17,
+          "source": 64,
+          "rate": 0.265625
+        },
+        {
+          "rank": 5,
+          "file": "apps/backend/apps/admin/src/problem/mock/mock.ts",
+          "state": "?",
+          "shared": 11,
+          "source": 64,
+          "rate": 0.171875
+        },
+        {
+          "rank": 6,
+          "file": "apps/backend/apps/client/src/submission/test/submission.service.spec.ts",
+          "state": "N",
+          "shared": 10,
+          "source": 64,
+          "rate": 0.15625
+        },
+        {
+          "rank": 7,
+          "file": "apps/backend/apps/admin/src/contest/model/contest.input.ts",
+          "state": "N",
+          "shared": 7,
+          "source": 64,
+          "rate": 0.109375
+        },
+        {
+          "rank": 8,
+          "file": "apps/backend/apps/client/src/submission/submission-sub.service.ts",
+          "state": "N",
+          "shared": 5,
+          "source": 64,
+          "rate": 0.078125
+        },
+        {
+          "rank": 9,
+          "file": "apps/backend/apps/admin/src/contest/contest.resolver.ts",
+          "state": "?",
+          "shared": 5,
+          "source": 64,
+          "rate": 0.078125
+        },
+        {
+          "rank": 10,
+          "file": "apps/backend/apps/client/src/problem/problem.service.spec.ts",
+          "state": "D",
+          "shared": 5,
+          "source": 64,
+          "rate": 0.078125
+        }
+      ],
+      "membershipChangesFromPrevious": null
+    },
+    {
+      "size": 30,
+      "seed": {
+        "a": 167,
+        "b": 333,
+        "state": "N",
+        "directions": [
+          0,
+          0
+        ],
+        "shared": [
+          807,
+          863,
+          984,
+          1391,
+          1395,
+          1417,
+          1490,
+          1494,
+          1501,
+          1514,
+          1617,
+          1678,
+          1886,
+          1912,
+          1929,
+          1931,
+          1934,
+          1957,
+          2294,
+          2295,
+          2313,
+          2317,
+          2322,
+          2445,
+          2564
+        ],
+        "kept": [
+          863,
+          984,
+          1391,
+          1395,
+          1417,
+          1490,
+          1494,
+          1514,
+          1617,
+          1678,
+          1886,
+          1912,
+          1934,
+          1957,
+          2294,
+          2295,
+          2313,
+          2317,
+          2322,
+          2445,
+          2564
+        ],
+        "sharedN": 21,
+        "n": 71,
+        "nb": 52,
+        "baseShared": 25,
+        "baseN": 75,
+        "baseNb": 68,
+        "rate": 0.29577464788732394,
+        "baseline": 0.3333333333333333,
+        "jaccard": 0.20588235294117646
+      },
+      "top10": [
+        {
+          "rank": 1,
+          "file": "apps/backend/apps/client/src/contest/contest.service.spec.ts",
+          "state": "D",
+          "shared": 29,
+          "source": 71,
+          "rate": 0.4084507042253521
+        },
+        {
+          "rank": 2,
+          "file": "apps/backend/apps/admin/src/contest/contest.service.ts",
+          "state": "?",
+          "shared": 22,
+          "source": 71,
+          "rate": 0.30985915492957744
+        },
+        {
+          "rank": 3,
+          "file": "apps/backend/prisma/seed.ts",
+          "state": "N",
+          "shared": 21,
+          "source": 71,
+          "rate": 0.29577464788732394
+        },
+        {
+          "rank": 4,
+          "file": "apps/backend/apps/client/src/contest/contest.controller.ts",
+          "state": "D",
+          "shared": 21,
+          "source": 71,
+          "rate": 0.29577464788732394
+        },
+        {
+          "rank": 5,
+          "file": "apps/backend/apps/client/src/submission/test/submission.service.spec.ts",
+          "state": "N",
+          "shared": 13,
+          "source": 71,
+          "rate": 0.18309859154929578
+        },
+        {
+          "rank": 6,
+          "file": "apps/backend/apps/admin/src/problem/mock/mock.ts",
+          "state": "?",
+          "shared": 13,
+          "source": 71,
+          "rate": 0.18309859154929578
+        },
+        {
+          "rank": 7,
+          "file": "apps/backend/apps/admin/src/contest/model/contest.input.ts",
+          "state": "N",
+          "shared": 9,
+          "source": 71,
+          "rate": 0.1267605633802817
+        },
+        {
+          "rank": 8,
+          "file": "apps/backend/apps/admin/src/contest/contest.resolver.ts",
+          "state": "?",
+          "shared": 9,
+          "source": 71,
+          "rate": 0.1267605633802817
+        },
+        {
+          "rank": 9,
+          "file": "apps/backend/apps/client/src/problem/problem.service.spec.ts",
+          "state": "D",
+          "shared": 8,
+          "source": 71,
+          "rate": 0.11267605633802817
+        },
+        {
+          "rank": 10,
+          "file": "apps/backend/apps/client/src/problem/problem.service.ts",
+          "state": "D",
+          "shared": 7,
+          "source": 71,
+          "rate": 0.09859154929577464
+        }
+      ],
+      "membershipChangesFromPrevious": {
+        "entered": [
+          "apps/backend/apps/client/src/problem/problem.service.ts"
+        ],
+        "left": [
+          "apps/backend/apps/client/src/submission/submission-sub.service.ts"
+        ]
+      }
+    },
+    {
+      "size": 50,
+      "seed": {
+        "a": 167,
+        "b": 333,
+        "state": "N",
+        "directions": [
+          0,
+          0
+        ],
+        "shared": [
+          807,
+          863,
+          984,
+          1391,
+          1395,
+          1417,
+          1490,
+          1494,
+          1501,
+          1514,
+          1617,
+          1678,
+          1886,
+          1912,
+          1929,
+          1931,
+          1934,
+          1957,
+          2294,
+          2295,
+          2313,
+          2317,
+          2322,
+          2445,
+          2564
+        ],
+        "kept": [
+          863,
+          984,
+          1391,
+          1395,
+          1417,
+          1490,
+          1494,
+          1501,
+          1514,
+          1617,
+          1678,
+          1886,
+          1912,
+          1934,
+          1957,
+          2294,
+          2295,
+          2313,
+          2317,
+          2322,
+          2445,
+          2564
+        ],
+        "sharedN": 22,
+        "n": 72,
+        "nb": 55,
+        "baseShared": 25,
+        "baseN": 75,
+        "baseNb": 68,
+        "rate": 0.3055555555555556,
+        "baseline": 0.3333333333333333,
+        "jaccard": 0.20952380952380953
+      },
+      "top10": [
+        {
+          "rank": 1,
+          "file": "apps/backend/apps/client/src/contest/contest.service.spec.ts",
+          "state": "D",
+          "shared": 30,
+          "source": 72,
+          "rate": 0.4166666666666667
+        },
+        {
+          "rank": 2,
+          "file": "apps/backend/apps/admin/src/contest/contest.service.ts",
+          "state": "?",
+          "shared": 23,
+          "source": 72,
+          "rate": 0.3194444444444444
+        },
+        {
+          "rank": 3,
+          "file": "apps/backend/prisma/seed.ts",
+          "state": "N",
+          "shared": 22,
+          "source": 72,
+          "rate": 0.3055555555555556
+        },
+        {
+          "rank": 4,
+          "file": "apps/backend/apps/client/src/contest/contest.controller.ts",
+          "state": "D",
+          "shared": 22,
+          "source": 72,
+          "rate": 0.3055555555555556
+        },
+        {
+          "rank": 5,
+          "file": "apps/backend/apps/client/src/submission/test/submission.service.spec.ts",
+          "state": "N",
+          "shared": 13,
+          "source": 72,
+          "rate": 0.18055555555555555
+        },
+        {
+          "rank": 6,
+          "file": "apps/backend/apps/admin/src/problem/mock/mock.ts",
+          "state": "?",
+          "shared": 13,
+          "source": 72,
+          "rate": 0.18055555555555555
+        },
+        {
+          "rank": 7,
+          "file": "apps/backend/apps/admin/src/contest/contest.resolver.ts",
+          "state": "?",
+          "shared": 10,
+          "source": 72,
+          "rate": 0.1388888888888889
+        },
+        {
+          "rank": 8,
+          "file": "apps/backend/apps/admin/src/contest/model/contest.input.ts",
+          "state": "N",
+          "shared": 9,
+          "source": 72,
+          "rate": 0.125
+        },
+        {
+          "rank": 9,
+          "file": "apps/backend/apps/client/src/problem/problem.service.spec.ts",
+          "state": "D",
+          "shared": 8,
+          "source": 72,
+          "rate": 0.1111111111111111
+        },
+        {
+          "rank": 10,
+          "file": "apps/backend/apps/client/src/problem/problem.service.ts",
+          "state": "D",
+          "shared": 7,
+          "source": 72,
+          "rate": 0.09722222222222222
+        }
+      ],
+      "membershipChangesFromPrevious": {
+        "entered": [],
+        "left": []
+      }
+    },
+    {
+      "size": "all",
+      "seed": {
+        "a": 167,
+        "b": 333,
+        "state": "N",
+        "directions": [
+          0,
+          0
+        ],
+        "shared": [
+          807,
+          863,
+          984,
+          1391,
+          1395,
+          1417,
+          1490,
+          1494,
+          1501,
+          1514,
+          1617,
+          1678,
+          1886,
+          1912,
+          1929,
+          1931,
+          1934,
+          1957,
+          2294,
+          2295,
+          2313,
+          2317,
+          2322,
+          2445,
+          2564
+        ],
+        "kept": [
+          807,
+          863,
+          984,
+          1391,
+          1395,
+          1417,
+          1490,
+          1494,
+          1501,
+          1514,
+          1617,
+          1678,
+          1886,
+          1912,
+          1929,
+          1931,
+          1934,
+          1957,
+          2294,
+          2295,
+          2313,
+          2317,
+          2322,
+          2445,
+          2564
+        ],
+        "sharedN": 25,
+        "n": 75,
+        "nb": 68,
+        "baseShared": 25,
+        "baseN": 75,
+        "baseNb": 68,
+        "rate": 0.3333333333333333,
+        "baseline": 0.3333333333333333,
+        "jaccard": 0.211864406779661
+      },
+      "top10": [
+        {
+          "rank": 1,
+          "file": "apps/backend/apps/client/src/contest/contest.service.spec.ts",
+          "state": "D",
+          "shared": 31,
+          "source": 75,
+          "rate": 0.41333333333333333
+        },
+        {
+          "rank": 2,
+          "file": "apps/backend/apps/admin/src/contest/contest.service.ts",
+          "state": "?",
+          "shared": 26,
+          "source": 75,
+          "rate": 0.3466666666666667
+        },
+        {
+          "rank": 3,
+          "file": "apps/backend/prisma/seed.ts",
+          "state": "N",
+          "shared": 25,
+          "source": 75,
+          "rate": 0.3333333333333333
+        },
+        {
+          "rank": 4,
+          "file": "apps/backend/apps/client/src/contest/contest.controller.ts",
+          "state": "D",
+          "shared": 25,
+          "source": 75,
+          "rate": 0.3333333333333333
+        },
+        {
+          "rank": 5,
+          "file": "apps/backend/apps/admin/src/problem/mock/mock.ts",
+          "state": "?",
+          "shared": 14,
+          "source": 75,
+          "rate": 0.18666666666666668
+        },
+        {
+          "rank": 6,
+          "file": "apps/backend/apps/client/src/submission/test/submission.service.spec.ts",
+          "state": "N",
+          "shared": 13,
+          "source": 75,
+          "rate": 0.17333333333333334
+        },
+        {
+          "rank": 7,
+          "file": "apps/backend/apps/admin/src/contest/contest.resolver.ts",
+          "state": "?",
+          "shared": 13,
+          "source": 75,
+          "rate": 0.17333333333333334
+        },
+        {
+          "rank": 8,
+          "file": "apps/backend/apps/admin/src/contest/model/contest.input.ts",
+          "state": "N",
+          "shared": 10,
+          "source": 75,
+          "rate": 0.13333333333333333
+        },
+        {
+          "rank": 9,
+          "file": "apps/backend/apps/client/src/problem/problem.service.spec.ts",
+          "state": "D",
+          "shared": 9,
+          "source": 75,
+          "rate": 0.12
+        },
+        {
+          "rank": 10,
+          "file": "apps/backend/apps/client/src/problem/problem.service.ts",
+          "state": "D",
+          "shared": 8,
+          "source": 75,
+          "rate": 0.10666666666666667
+        }
+      ],
+      "membershipChangesFromPrevious": {
+        "entered": [],
+        "left": []
+      }
+    }
+  ],
+  "rq3": {
+    "source": "apps/backend/apps/client/src/contest/contest.service.ts",
+    "partner": "apps/backend/prisma/seed.ts",
+    "shared": "4c8ad33f14e2f0c1cb9f1278e67856a3e80a0451",
+    "only": "330addc4df1b75bd41c760a238f971a7fe87f067",
+    "methods": {
+      "ContestService.getContestsByGroupId": {
+        "shared": 1,
+        "only": 1
+      },
+      "ContestService.getRegisteredFinishedContests": {
+        "shared": 1,
+        "only": 3
+      },
+      "ContestService.getFinishedContestsByGroupId": {
+        "shared": 1,
+        "only": 5
+      },
+      "ContestService.getContest": {
+        "shared": 7,
+        "only": 7
+      },
+      "ContestService.isVisible": {
+        "shared": 5,
+        "only": 0
+      },
+      "ContestService.createContestRecord": {
+        "shared": 2,
+        "only": 1
+      },
+      "ContestService.deleteContestRecord": {
+        "shared": 1,
+        "only": 2
+      },
+      "ContestService.getContest.navigate": {
+        "shared": 5,
+        "only": 1
+      },
+      "ContestService.getContestLeaderboard": {
+        "shared": 5,
+        "only": 12
+      },
+      "ContestService.getRegisteredOngoingUpcomingContests": {
+        "shared": 0,
+        "only": 1
+      },
+      "ContestService.getRegisteredContestIds": {
+        "shared": 0,
+        "only": 1
+      },
+      "ContestService.renameToParticipants": {
+        "shared": 0,
+        "only": 1
+      },
+      "ContestService.filterOngoing": {
+        "shared": 0,
+        "only": 1
+      },
+      "ContestService.filterUpcoming": {
+        "shared": 0,
+        "only": 1
+      },
+      "ContestService.getContests": {
+        "shared": 0,
+        "only": 4
+      },
+      "ContestService.getContests.checkIsRegisteredAndRenameParticipants": {
+        "shared": 0,
+        "only": 2
+      },
+      "ContestService.getBannerContests": {
+        "shared": 0,
+        "only": 1
+      },
+      "ContestService.unregisterContest": {
+        "shared": 0,
+        "only": 2
+      },
+      "ContestService.getContestRoles": {
+        "shared": 0,
+        "only": 4
+      },
+      "ContestService.getContestLeaderboard.getSubmissionCount": {
+        "shared": 0,
+        "only": 3
+      },
+      "ContestService.getContestLeaderboard.getIsFrozen": {
+        "shared": 0,
+        "only": 2
+      },
+      "ContestService.registerContest": {
+        "shared": 1,
+        "only": 4
+      },
+      "ContestService.createContestQnA": {
+        "shared": 3,
+        "only": 2
+      },
+      "ContestService.getContestQnAs": {
+        "shared": 3,
+        "only": 8
+      },
+      "ContestService.getContestQnA": {
+        "shared": 3,
+        "only": 4
+      },
+      "ContestService.createContestQnAComment": {
+        "shared": 2,
+        "only": 2
+      },
+      "ContestService.deleteContestQnA": {
+        "shared": 1,
+        "only": 1
+      },
+      "ContestService.deleteContestQnAComment": {
+        "shared": 1,
+        "only": 1
+      },
+      "ContestService.checkIsContestExistsAndEnded": {
+        "shared": 1,
+        "only": 1
+      },
+      "ContestService.getContestProblems": {
+        "shared": 0,
+        "only": 1
+      },
+      "ContestService.getStatisticsByProblem": {
+        "shared": 1,
+        "only": 4
+      },
+      "ContestService.getContestProblemStatistics": {
+        "shared": 3,
+        "only": 0
+      },
+      "ContestService.getProblemDistribution": {
+        "shared": 3,
+        "only": 0
+      },
+      "ContestService.getProblemTimeline": {
+        "shared": 2,
+        "only": 1
+      },
+      "ContestService.getAllSubmissionsByContest": {
+        "shared": 1,
+        "only": 0
+      },
+      "ContestService.formatElapsedTime": {
+        "shared": 1,
+        "only": 0
+      },
+      "ContestService.calculateRanks": {
+        "shared": 1,
+        "only": 0
+      },
+      "ContestService.getContestUsersStatistics": {
+        "shared": 1,
+        "only": 1
+      },
+      "ContestService.getContestUserStatistics": {
+        "shared": 1,
+        "only": 1
+      }
+    }
+  }
+}

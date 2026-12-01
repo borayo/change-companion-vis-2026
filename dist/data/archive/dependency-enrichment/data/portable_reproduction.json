@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "standalone_zip_reproduction": true,
+  "network_required": false,
+  "repository_code_executed": false,
+  "identical_csv_outputs": [
+    "import_edges.csv",
+    "import_references.csv",
+    "file_coverage.csv",
+    "backend_pair_comparison.csv",
+    "historical_pairs_enriched.csv",
+    "active_backend_pairs.csv"
+  ]
+}

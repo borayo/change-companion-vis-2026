@@ -1,0 +1,1 @@
+{"path":"apps/backend/apps/admin/src/problem/model/file.output.ts","snapshot":"2c853ab7da91d0dcfc70505e529eeb25a47ac0be","code":"import { Field, ObjectType } from '@nestjs/graphql'\n\n@ObjectType({ description: 'file' })\nexport class FileSource {\n  @Field(() => String)\n  src: string\n}\n","symbols":[{"name":"FileSource","start":3,"end":7,"kind":"ClassDeclaration"}]}

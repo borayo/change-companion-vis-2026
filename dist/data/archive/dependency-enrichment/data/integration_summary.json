@@ -1,0 +1,39 @@
+{
+  "snapshot_sha": "2c853ab7da91d0dcfc70505e529eeb25a47ac0be",
+  "created_at_utc": "2026-10-27T17:57:22.531606+00:00",
+  "source_files": 337,
+  "pair_universe": "All unordered pairs among 337 current backend TypeScript files, including zero co-change pairs.",
+  "all_backend_pairs": 56616,
+  "pairs_with_observed_cochange": 15158,
+  "pairs_with_any_direct_module_reference": 855,
+  "direct_import_declaration_edges": 796,
+  "unique_directed_module_reference_edges": 857,
+  "original_pair_rows_recomputed_and_matched": 1876,
+  "static_status_counts": {
+    "direct_module_reference_detected": 855,
+    "no_direct_reference_detected_in_analyzed_scope": 38740,
+    "no_direct_reference_detected_but_resolution_incomplete": 17021
+  },
+  "quadrant_counts": {
+    "direct_with_cochange": 683,
+    "no_direct_detected_with_cochange": 10641,
+    "unknown_with_cochange": 3834,
+    "no_direct_detected_without_cochange": 28099,
+    "unknown_without_cochange": 13187,
+    "direct_without_cochange": 172
+  },
+  "output_row_counts": {
+    "historical_pairs_enriched": 36381,
+    "backend_pair_comparison": 56616,
+    "directed_edges": 857,
+    "references": 1754,
+    "file_coverage": 337,
+    "active_backend_pairs": 15330
+  },
+  "source_history_sha256": {
+    "commits.csv": "b6ad9ab7772a4059d8525248861231382d1b562c61b12d97ba5a19ae7c7f25de",
+    "file_changes.csv": "116899e5fb5b24a90eeeb7ab09048272fc13b978040426c2b6a8aaa17ebc6d2a",
+    "file_pairs.csv": "0892f23c420fcafc532dee5ed3454724a241b0a1a90c092b3af181396ae637b0"
+  },
+  "warning": "No direct reference detected is not proof of no dependency. Current imports do not establish historical dependency or mandatory edits."
+}

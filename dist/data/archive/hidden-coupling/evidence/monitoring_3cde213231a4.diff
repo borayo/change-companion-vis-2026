@@ -1,0 +1,31 @@
+commit 3cde213231a405fbb5d7b914091415da3e9217bf
+Committer-date: 2024-03-19T23:00:20+09:00
+Subject: fix(infra): change otel_endpoint env name (#1574)
+
+diff --git a/apps/backend/apps/admin/src/metric.ts b/apps/backend/apps/admin/src/metric.ts
+index 4fdb8fcd..1b7c974b 100644
+--- a/apps/backend/apps/admin/src/metric.ts
++++ b/apps/backend/apps/admin/src/metric.ts
+@@ -9,7 +9,8 @@ import { SemanticResourceAttributes } from '@opentelemetry/semantic-conventions'
+ 
+ const startMetricsExporter = () => {
+   const options = {
+-    url: 'http://' + process.env.OTEL_EXPORTER_OTLP_ENDPOINT + '/v1/metrics', // Grafana Agent Metric을 받는 url
++    url:
++      'http://' + process.env.OTEL_EXPORTER_OTLP_ENDPOINT_URL + '/v1/metrics', // Grafana Agent Metric을 받는 url
+     headers: {},
+     concurrencyLimit: 5
+   }
+diff --git a/apps/iris/src/observability/metric.go b/apps/iris/src/observability/metric.go
+index e6e5e9a8..4be2c489 100644
+--- a/apps/iris/src/observability/metric.go
++++ b/apps/iris/src/observability/metric.go
+@@ -50,7 +50,7 @@ func newMetricResource() (*resource.Resource, error) {
+ 
+ func newMeterProvider(res *resource.Resource, second time.Duration) (*sdkmetric.MeterProvider, error) {
+ 	// Use OLTP Exporter for Grafana Agent (Recommended)
+-	entryPoint := os.Getenv("OTEL_EXPORTER_OTLP_ENDPOINT")
++	entryPoint := os.Getenv("OTEL_EXPORTER_OTLP_ENDPOINT_URL")
+ 	otlpExporter, err := otlpmetrichttp.New(context.Background(), otlpmetrichttp.WithEndpointURL("http://"+entryPoint+"/v1/metrics"))
+ 	if err != nil {
+ 		return nil, err

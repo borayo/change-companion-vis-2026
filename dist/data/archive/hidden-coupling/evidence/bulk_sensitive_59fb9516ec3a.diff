@@ -1,0 +1,65 @@
+commit 59fb9516ec3ae974031d83c7cf016b4f2c847aab
+Committer-date: 2026-04-03T16:51:28Z
+Subject: feat(infra): add TLS encryption for RabbitMQ AMQP communication (#3445)
+
+diff --git a/apps/backend/libs/amqp/src/amqp.module.ts b/apps/backend/libs/amqp/src/amqp.module.ts
+index 41916981..c13fe656 100644
+--- a/apps/backend/libs/amqp/src/amqp.module.ts
++++ b/apps/backend/libs/amqp/src/amqp.module.ts
+@@ -1,6 +1,7 @@
+ import { Module } from '@nestjs/common'
+ import { ConfigModule, ConfigService } from '@nestjs/config'
+ import { RabbitMQModule } from '@golevelup/nestjs-rabbitmq'
++import { readFileSync } from 'fs'
+ import { CONSUME_CHANNEL, PUBLISH_CHANNEL } from '@libs/constants'
+ import { CheckAMQPService, JudgeAMQPService } from './amqp.service'
+ 
+@@ -21,7 +22,7 @@ import { CheckAMQPService, JudgeAMQPService } from './amqp.service'
+         }
+ 
+         const uri =
+-          (config.get('RABBITMQ_SSL', false) ? 'amqps://' : 'amqp://') +
++          (config.get('RABBITMQ_SSL') === 'true' ? 'amqps://' : 'amqp://') +
+           config.get('RABBITMQ_DEFAULT_USER') +
+           ':' +
+           config.get('RABBITMQ_DEFAULT_PASS') +
+@@ -35,7 +36,14 @@ import { CheckAMQPService, JudgeAMQPService } from './amqp.service'
+         return {
+           uri,
+           channels,
+-          connectionInitOptions: { wait: false }
++          connectionInitOptions: { wait: false },
++          ...(config.get('RABBITMQ_SSL') === 'true' && {
++            connectionManagerOptions: {
++              connectionOptions: {
++                ca: [readFileSync('/etc/ssl/rabbitmq/ca.crt')]
++              }
++            }
++          })
+         }
+       },
+       inject: [ConfigService]
+diff --git a/apps/plag/src/connector/rabbitmq/producer.go b/apps/plag/src/connector/rabbitmq/producer.go
+index ac02b633..99800716 100644
+--- a/apps/plag/src/connector/rabbitmq/producer.go
++++ b/apps/plag/src/connector/rabbitmq/producer.go
+@@ -2,6 +2,7 @@ package rabbitmq
+ 
+ import (
+ 	"context"
++	"crypto/tls"
+ 	"fmt"
+ 	"net/http"
+ 
+@@ -39,7 +40,10 @@ type ProducerConfig struct {
+ func NewProducer(config ProducerConfig, logger logger.Logger) (*producer, error) {
+ 
+ 	// Create New RabbitMQ Connection (go <-> RabbitMQ)
+-	amqpConfig := amqp.Config{Properties: amqp.NewConnectionProperties()}
++	amqpConfig := amqp.Config{
++		Properties:      amqp.NewConnectionProperties(),
++		TLSClientConfig: &tls.Config{InsecureSkipVerify: true},
++	}
+ 	amqpConfig.Properties.SetClientConnectionName(config.ConnectionName)
+ 	connection, err := amqp.DialConfig(config.AmqpURI, amqpConfig)
+ 	if err != nil {

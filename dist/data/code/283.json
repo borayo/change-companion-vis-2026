@@ -1,0 +1,1 @@
+{"path":"apps/backend/libs/constants/src/argon2.constants.ts","snapshot":"2c853ab7da91d0dcfc70505e529eeb25a47ac0be","code":"export const ARGON2_HASH_OPTION = {\n  timeCost: 2,\n  memoryCost: 2 ** 11,\n  parallelism: 1\n}\n","symbols":[]}

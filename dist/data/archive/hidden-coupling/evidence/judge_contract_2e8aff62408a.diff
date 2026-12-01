@@ -1,0 +1,38 @@
+commit 2e8aff62408a228f7b16dccc6ce57190f484c7cc
+Committer-date: 2024-08-20T17:48:57+09:00
+Subject: fix(iris): handle-runtime-error-when-realtime-exceeded
+
+diff --git a/apps/backend/apps/client/src/submission/class/judger-response.dto.ts b/apps/backend/apps/client/src/submission/class/judger-response.dto.ts
+index 2ed8e2ab..1c15e31f 100644
+--- a/apps/backend/apps/client/src/submission/class/judger-response.dto.ts
++++ b/apps/backend/apps/client/src/submission/class/judger-response.dto.ts
+@@ -20,7 +20,7 @@ class JudgeResult {
+ }
+ 
+ export class JudgerResponse {
+-  @Max(8)
++  @Max(9)
+   @Min(0)
+   @IsNotEmpty()
+   resultCode: number
+diff --git a/apps/iris/src/handler/judge-handler.go b/apps/iris/src/handler/judge-handler.go
+index a613895f..e72a951b 100644
+--- a/apps/iris/src/handler/judge-handler.go
++++ b/apps/iris/src/handler/judge-handler.go
+@@ -106,6 +106,7 @@ const (
+ 	MEMORY_LIMIT_EXCEEDED
+ 	RUNTIME_ERROR
+ 	SYSTEM_ERROR
++	SEGMENATION_FAULT
+ )
+ 
+ type JudgeHandler struct {
+@@ -338,7 +339,7 @@ func (j *JudgeHandler) judgeTestcase(idx int, dir string, validReq *Request,
+ 	res.SetJudgeExecResult(runResult.ExecResult)
+ 
+ 	if runResult.ExecResult.ResultCode != sandbox.RUN_SUCCESS {
+-		res.SetJudgeResultCode(JudgeResultCode(runResult.ExecResult.ResultCode))
++		res.SetJudgeResultCode(SandboxResultCodeToJudgeResultCode(runResult.ExecResult.ResultCode))
+ 		goto Send
+ 	}
+ 

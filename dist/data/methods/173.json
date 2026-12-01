@@ -1,0 +1,1 @@
+{"file":"apps/backend/apps/client/src/group/dto/course.dto.ts","scope":"Exact historical named method/function attribution; names are not tracked through refactoring.","events":[{"sha":"3473d91a18085a3649f78806a205beaf9708be1f","hunks":1,"addedLines":77,"deletedLines":0,"methods":[],"unmappedChangedLines":77,"sourceStatus":{"before":"absent","after":"parsed"},"parentSha":null}]}

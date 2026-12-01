@@ -1,0 +1,255 @@
+[
+  {
+    "case": "monitoring",
+    "pair": {
+      "file_a": "apps/backend/apps/admin/src/metric.ts",
+      "file_b": "apps/iris/src/observability/metric.go",
+      "module_a": "apps/backend",
+      "module_b": "apps/iris",
+      "module_pair": "apps/backend | apps/iris",
+      "cross_module": "1",
+      "structural_distance": "7",
+      "cochange_count": "4",
+      "count_a": "4",
+      "count_b": "7",
+      "jaccard": "0.5714285714285714",
+      "bulk_ratio": "0.25",
+      "first_seen": "2024-03-14T19:19:42+09:00",
+      "last_seen": "2025-05-26T09:47:58Z",
+      "cochange_no_bulk_20": "3",
+      "jaccard_no_bulk_20": "0.5",
+      "cochange_no_bulk_30": "3",
+      "jaccard_no_bulk_30": "0.5",
+      "cochange_no_bulk_50": "3",
+      "jaccard_no_bulk_50": "0.5",
+      "file_a_exists_at_head": "0",
+      "file_b_exists_at_head": "0",
+      "pair_id": "P000108"
+    },
+    "commits": [
+      {
+        "commit_hash": "4a586dd1f45355f6434e9068f759b8a444ba5aac",
+        "author_time": "2024-03-14T19:19:42+09:00",
+        "timestamp": "2024-03-14T19:19:42+09:00",
+        "message": "feat(infra): add opentelemetry metric instrumentation (#1375)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/4a586dd1f45355f6434e9068f759b8a444ba5aac",
+        "bulk_30": false,
+        "diff_file": "evidence/monitoring_4a586dd1f453.diff"
+      },
+      {
+        "commit_hash": "3cde213231a405fbb5d7b914091415da3e9217bf",
+        "author_time": "2024-03-19T23:00:20+09:00",
+        "timestamp": "2024-03-19T23:00:20+09:00",
+        "message": "fix(infra): change otel_endpoint env name (#1574)",
+        "changed_file_count": "12",
+        "url": "https://github.com/skkuding/codedang/commit/3cde213231a405fbb5d7b914091415da3e9217bf",
+        "bulk_30": false,
+        "diff_file": "evidence/monitoring_3cde213231a4.diff"
+      },
+      {
+        "commit_hash": "fbd90b662683f268371b5d2e2e36cb9698f49605",
+        "author_time": "2024-04-04T16:07:14+09:00",
+        "timestamp": "2024-04-04T16:07:14+09:00",
+        "message": "feat(infra): get ec2 instance id and send to monitoring system by using label (#1631)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/fbd90b662683f268371b5d2e2e36cb9698f49605",
+        "bulk_30": false,
+        "diff_file": "evidence/monitoring_fbd90b662683.diff"
+      },
+      {
+        "commit_hash": "0aa282dba05f2d922e6dbf0239a067e1492c26fb",
+        "author_time": "2025-05-26T18:47:58+09:00",
+        "timestamp": "2025-05-26T09:47:58Z",
+        "message": "feat(infra): upgrade monitoring architecture (#2705)",
+        "changed_file_count": "50",
+        "url": "https://github.com/skkuding/codedang/commit/0aa282dba05f2d922e6dbf0239a067e1492c26fb",
+        "bulk_30": true
+      }
+    ]
+  },
+  {
+    "case": "judge_contract",
+    "pair": {
+      "file_a": "apps/backend/apps/client/src/submission/class/judger-response.dto.ts",
+      "file_b": "apps/iris/src/handler/judge-handler.go",
+      "module_a": "apps/backend",
+      "module_b": "apps/iris",
+      "module_pair": "apps/backend | apps/iris",
+      "cross_module": "1",
+      "structural_distance": "9",
+      "cochange_count": "5",
+      "count_a": "7",
+      "count_b": "25",
+      "jaccard": "0.18518518518518517",
+      "bulk_ratio": "0.0",
+      "first_seen": "2024-08-20T17:48:57+09:00",
+      "last_seen": "2025-05-09T15:26:37+09:00",
+      "cochange_no_bulk_20": "4",
+      "jaccard_no_bulk_20": "0.23529411764705882",
+      "cochange_no_bulk_30": "5",
+      "jaccard_no_bulk_30": "0.23809523809523808",
+      "cochange_no_bulk_50": "5",
+      "jaccard_no_bulk_50": "0.22727272727272727",
+      "file_a_exists_at_head": "1",
+      "file_b_exists_at_head": "0",
+      "pair_id": "P000062"
+    },
+    "commits": [
+      {
+        "commit_hash": "2e8aff62408a228f7b16dccc6ce57190f484c7cc",
+        "author_time": "2024-08-20T17:48:57+09:00",
+        "timestamp": "2024-08-20T17:48:57+09:00",
+        "message": "fix(iris): handle-runtime-error-when-realtime-exceeded",
+        "changed_file_count": "9",
+        "url": "https://github.com/skkuding/codedang/commit/2e8aff62408a228f7b16dccc6ce57190f484c7cc",
+        "bulk_30": false,
+        "diff_file": "evidence/judge_contract_2e8aff62408a.diff"
+      },
+      {
+        "commit_hash": "4042b1ffd853b8a97e4b7865e4a82fa0dec7bc1a",
+        "author_time": "2024-08-29T21:50:33+09:00",
+        "timestamp": "2024-08-29T21:50:33+09:00",
+        "message": "fix(iris): apply postgres loader (#2017)",
+        "changed_file_count": "29",
+        "url": "https://github.com/skkuding/codedang/commit/4042b1ffd853b8a97e4b7865e4a82fa0dec7bc1a",
+        "bulk_30": false,
+        "diff_file": "evidence/judge_contract_4042b1ffd853.diff"
+      },
+      {
+        "commit_hash": "d85d1e4e60dd5ca05ed042d047e4cd68bfadd5af",
+        "author_time": "2024-10-04T11:15:05+09:00",
+        "timestamp": "2024-10-04T11:15:05+09:00",
+        "message": "feat(iris): pass run output when test submission (#2137)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/d85d1e4e60dd5ca05ed042d047e4cd68bfadd5af",
+        "bulk_30": false,
+        "diff_file": "evidence/judge_contract_d85d1e4e60dd.diff"
+      },
+      {
+        "commit_hash": "4f5130c85d1a7ad84dff6e50ac95bfd373534712",
+        "author_time": "2025-01-27T11:40:16+09:00",
+        "timestamp": "2025-01-27T11:40:16+09:00",
+        "message": "feat(iris): improve judge result handling (#2294)",
+        "changed_file_count": "8",
+        "url": "https://github.com/skkuding/codedang/commit/4f5130c85d1a7ad84dff6e50ac95bfd373534712",
+        "bulk_30": false
+      },
+      {
+        "commit_hash": "8fe5d34268190a468b47806772cd069621d3649a",
+        "author_time": "2025-05-09T15:26:37+09:00",
+        "timestamp": "2025-05-09T15:26:37+09:00",
+        "message": "feat(be): add feature to stop(cancel) judging once submission not accepted on a testcase (#2739)",
+        "changed_file_count": "14",
+        "url": "https://github.com/skkuding/codedang/commit/8fe5d34268190a468b47806772cd069621d3649a",
+        "bulk_30": false
+      }
+    ]
+  },
+  {
+    "case": "bulk_sensitive",
+    "pair": {
+      "file_a": "apps/backend/libs/amqp/src/amqp.module.ts",
+      "file_b": "apps/plag/src/connector/rabbitmq/producer.go",
+      "module_a": "apps/backend",
+      "module_b": "apps/plag",
+      "module_pair": "apps/backend | apps/plag",
+      "cross_module": "1",
+      "structural_distance": "8",
+      "cochange_count": "8",
+      "count_a": "10",
+      "count_b": "8",
+      "jaccard": "0.8",
+      "bulk_ratio": "0.75",
+      "first_seen": "2025-11-05T11:24:13Z",
+      "last_seen": "2026-09-09T07:08:23Z",
+      "cochange_no_bulk_20": "0",
+      "jaccard_no_bulk_20": "0.0",
+      "cochange_no_bulk_30": "2",
+      "jaccard_no_bulk_30": "0.5",
+      "cochange_no_bulk_50": "2",
+      "jaccard_no_bulk_50": "0.5",
+      "file_a_exists_at_head": "1",
+      "file_b_exists_at_head": "1",
+      "pair_id": "P000207"
+    },
+    "commits": [
+      {
+        "commit_hash": "e78e53f86d729972446939bafa20a2b9ec927f4b",
+        "author_time": "2025-11-05T20:24:13+09:00",
+        "timestamp": "2025-11-05T11:24:13Z",
+        "message": "feat(be): create plagiarism check api (#2952)",
+        "changed_file_count": "77",
+        "url": "https://github.com/skkuding/codedang/commit/e78e53f86d729972446939bafa20a2b9ec927f4b",
+        "bulk_30": true,
+        "diff_file": "evidence/bulk_sensitive_e78e53f86d72.diff"
+      },
+      {
+        "commit_hash": "a57efafeddc5ed859c9a5d095a8df3eaec5d533a",
+        "author_time": "2025-11-05T21:56:11+09:00",
+        "timestamp": "2025-11-05T12:56:11Z",
+        "message": "revert(be): create plagiarism check api (#3263)",
+        "changed_file_count": "77",
+        "url": "https://github.com/skkuding/codedang/commit/a57efafeddc5ed859c9a5d095a8df3eaec5d533a",
+        "bulk_30": true,
+        "diff_file": "evidence/bulk_sensitive_a57efafeddc5.diff"
+      },
+      {
+        "commit_hash": "4a2eb92f3150237e9617a8f43d1a27f904ef67c0",
+        "author_time": "2025-11-09T21:38:00+09:00",
+        "timestamp": "2025-11-09T12:38:00Z",
+        "message": "feat(be): implement plagiarism check  (#3265)",
+        "changed_file_count": "77",
+        "url": "https://github.com/skkuding/codedang/commit/4a2eb92f3150237e9617a8f43d1a27f904ef67c0",
+        "bulk_30": true
+      },
+      {
+        "commit_hash": "59fb9516ec3ae974031d83c7cf016b4f2c847aab",
+        "author_time": "2026-04-04T01:51:28+09:00",
+        "timestamp": "2026-04-03T16:51:28Z",
+        "message": "feat(infra): add TLS encryption for RabbitMQ AMQP communication (#3445)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/59fb9516ec3ae974031d83c7cf016b4f2c847aab",
+        "bulk_30": false,
+        "diff_file": "evidence/bulk_sensitive_59fb9516ec3a.diff"
+      },
+      {
+        "commit_hash": "20ab054d2fa32acf011f97c07372f7f35d20504e",
+        "author_time": "2026-06-07T17:02:54+09:00",
+        "timestamp": "2026-06-07T08:02:54Z",
+        "message": "fix(infra): rabbitmq-tls-unify-insecure-skip-verify (#3595)",
+        "changed_file_count": "20",
+        "url": "https://github.com/skkuding/codedang/commit/20ab054d2fa32acf011f97c07372f7f35d20504e",
+        "bulk_30": false,
+        "diff_file": "evidence/bulk_sensitive_20ab054d2fa3.diff"
+      },
+      {
+        "commit_hash": "8472f0c38775a0d1ce016267c543b400fe7d9dc3",
+        "author_time": "2026-08-27T09:48:50Z",
+        "timestamp": "2026-08-27T09:48:50Z",
+        "message": "refactor(infra): migrate services ingress to gateway (#3695)",
+        "changed_file_count": "72",
+        "url": "https://github.com/skkuding/codedang/commit/8472f0c38775a0d1ce016267c543b400fe7d9dc3",
+        "bulk_30": true
+      },
+      {
+        "commit_hash": "1a0580416502037bb3934adcf54abb79e214da3d",
+        "author_time": "2026-08-29T19:30:36+09:00",
+        "timestamp": "2026-08-29T19:30:36+09:00",
+        "message": "revert: this reverts commit #3695 (#3714)",
+        "changed_file_count": "72",
+        "url": "https://github.com/skkuding/codedang/commit/1a0580416502037bb3934adcf54abb79e214da3d",
+        "bulk_30": true
+      },
+      {
+        "commit_hash": "8f3974bbaa3a6c45137d7a65ab9a459b9bd9fdd3",
+        "author_time": "2026-09-09T07:08:23Z",
+        "timestamp": "2026-09-09T07:08:23Z",
+        "message": "refactor(infra): migrate k8s ingress to gateway and config rabbitmq sync wave (#3744)",
+        "changed_file_count": "97",
+        "url": "https://github.com/skkuding/codedang/commit/8f3974bbaa3a6c45137d7a65ab9a459b9bd9fdd3",
+        "bulk_30": true
+      }
+    ]
+  }
+]

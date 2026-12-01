@@ -1,0 +1,9 @@
+{
+  "commit": "4c8ad33f14e2f0c1cb9f1278e67856a3e80a0451",
+  "observations": [
+    "ContestService passes contest.startTime/endTime into getProblemDistribution.",
+    "getProblemDistribution filters submission.createTime by those bounds.",
+    "seed.ts adds/changes createTime values and seed submissions."
+  ],
+  "interpretation": "This supplies an inspectable example of coordinated service/data changes without a current direct module reference. Relevance to a new edit requires human judgment."
+}

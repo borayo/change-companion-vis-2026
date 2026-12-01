@@ -1,0 +1,174 @@
+{
+  "repository": "https://github.com/skkuding/codedang",
+  "snapshot_sha": "2c853ab7da91d0dcfc70505e529eeb25a47ac0be",
+  "scope": "apps/backend/**/*.ts at pinned HEAD only",
+  "typescript_version": "5.9.3",
+  "source_files": 337,
+  "source_files_parsed_without_error": 337,
+  "files_with_complete_internal_resolution": 281,
+  "syntactic_references": 1754,
+  "unique_directed_internal_reference_edges": 857,
+  "status_counts": {
+    "external_package": 815,
+    "internal_resolved": 858,
+    "external_builtin": 20,
+    "internal_unresolved": 61
+  },
+  "config_inventory": [
+    {
+      "file": "apps/backend/apps/admin/tsconfig.app.json",
+      "extends": "../../tsconfig.json",
+      "overrides_paths": false,
+      "overrides_base_url": false
+    },
+    {
+      "file": "apps/backend/apps/client/tsconfig.app.json",
+      "extends": "../../tsconfig.json",
+      "overrides_paths": false,
+      "overrides_base_url": false
+    },
+    {
+      "file": "apps/backend/libs/amqp/tsconfig.lib.json",
+      "extends": "../../tsconfig.json",
+      "overrides_paths": false,
+      "overrides_base_url": false
+    },
+    {
+      "file": "apps/backend/libs/auth/tsconfig.lib.json",
+      "extends": "../../tsconfig.json",
+      "overrides_paths": false,
+      "overrides_base_url": false
+    },
+    {
+      "file": "apps/backend/libs/cache/tsconfig.lib.json",
+      "extends": "../../tsconfig.json",
+      "overrides_paths": false,
+      "overrides_base_url": false
+    },
+    {
+      "file": "apps/backend/libs/constants/tsconfig.lib.json",
+      "extends": "../../tsconfig.json",
+      "overrides_paths": false,
+      "overrides_base_url": false
+    },
+    {
+      "file": "apps/backend/libs/exception/tsconfig.lib.json",
+      "extends": "../../tsconfig.json",
+      "overrides_paths": false,
+      "overrides_base_url": false
+    },
+    {
+      "file": "apps/backend/libs/graphql/tsconfig.lib.json",
+      "extends": "../../tsconfig.json",
+      "overrides_paths": false,
+      "overrides_base_url": false
+    },
+    {
+      "file": "apps/backend/libs/logger/tsconfig.lib.json",
+      "extends": "../../tsconfig.json",
+      "overrides_paths": false,
+      "overrides_base_url": false
+    },
+    {
+      "file": "apps/backend/libs/pipe/tsconfig.lib.json",
+      "extends": "../../tsconfig.json",
+      "overrides_paths": false,
+      "overrides_base_url": false
+    },
+    {
+      "file": "apps/backend/libs/prisma/tsconfig.lib.json",
+      "extends": "../../tsconfig.json",
+      "overrides_paths": false,
+      "overrides_base_url": false
+    },
+    {
+      "file": "apps/backend/libs/storage/tsconfig.lib.json",
+      "extends": "../../tsconfig.json",
+      "overrides_paths": false,
+      "overrides_base_url": false
+    },
+    {
+      "file": "apps/backend/libs/types/tsconfig.lib.json",
+      "extends": "../../tsconfig.json",
+      "overrides_paths": false,
+      "overrides_base_url": false
+    },
+    {
+      "file": "apps/backend/tsconfig.build.json",
+      "extends": "./tsconfig.json",
+      "overrides_paths": false,
+      "overrides_base_url": false
+    },
+    {
+      "file": "apps/backend/tsconfig.json",
+      "extends": null,
+      "overrides_paths": true,
+      "overrides_base_url": true
+    }
+  ],
+  "compiler_options": {
+    "module": "CommonJS",
+    "moduleResolution": "Node10 (CommonJS default)",
+    "baseUrl": "apps/backend",
+    "paths": {
+      "@admin/*": [
+        "./apps/admin/src/*"
+      ],
+      "@client/*": [
+        "./apps/client/src/*"
+      ],
+      "@generated": [
+        "./apps/admin/src/@generated"
+      ],
+      "@libs/prisma": [
+        "./libs/prisma/src/index.ts"
+      ],
+      "@libs/cache": [
+        "./libs/cache/src/index.ts"
+      ],
+      "@libs/auth": [
+        "./libs/auth/src/index.ts"
+      ],
+      "@libs/internal": [
+        "./libs/internal/src/index.ts"
+      ],
+      "@libs/exception": [
+        "./libs/exception/src/index.ts"
+      ],
+      "@libs/pipe": [
+        "./libs/pipe/src/index.ts"
+      ],
+      "@libs/constants": [
+        "./libs/constants/src/index.ts"
+      ],
+      "@libs/logger": [
+        "./libs/logger/src/index.ts"
+      ],
+      "@libs/types": [
+        "./libs/types/src/index.ts"
+      ],
+      "@libs/instrumentation": [
+        "./libs/instrumentation.ts"
+      ],
+      "@libs/storage": [
+        "./libs/storage/src/index.ts"
+      ],
+      "@libs/amqp": [
+        "./libs/amqp/src/index.ts"
+      ],
+      "@libs/graphql": [
+        "./libs/graphql/src/index.ts"
+      ]
+    }
+  },
+  "limitations": [
+    "Direct syntactic module references, not a call graph or runtime dependency proof.",
+    "Reexports point to the literal module file. Barrel targets remain index.ts; transitive paths are separate from direct edges.",
+    "Type-only and runtime-form syntax are tagged. Runtime-form does not prove emitted runtime use.",
+    "External dependencies are identified but not downloaded or resolved into package internals.",
+    "Unresolved aliases, generated targets and computed imports remain explicit unknowns.",
+    "Current static snapshot joined to historical co-change. This does not reconstruct past dependency graphs.",
+    "Other languages and frontend are outside this extraction scope.",
+    "Repository source, build scripts and config scripts are never executed."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "jobs": 3790,
+  "counts": {
+    "available": 3592,
+    "absent": 198
+  },
+  "neededCommits": 448,
+  "parentMetadataCommits": 448,
+  "scope": "Exact parent and commit versions for changed paths in the 337-current-file analysis scope."
+}

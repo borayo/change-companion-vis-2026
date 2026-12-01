@@ -1,0 +1,50 @@
+commit 20ab054d2fa32acf011f97c07372f7f35d20504e
+Committer-date: 2026-06-07T08:02:54Z
+Subject: fix(infra): rabbitmq-tls-unify-insecure-skip-verify (#3595)
+
+diff --git a/apps/backend/libs/amqp/src/amqp.module.ts b/apps/backend/libs/amqp/src/amqp.module.ts
+index c13fe656..500d9bce 100644
+--- a/apps/backend/libs/amqp/src/amqp.module.ts
++++ b/apps/backend/libs/amqp/src/amqp.module.ts
+@@ -1,7 +1,6 @@
+ import { Module } from '@nestjs/common'
+ import { ConfigModule, ConfigService } from '@nestjs/config'
+ import { RabbitMQModule } from '@golevelup/nestjs-rabbitmq'
+-import { readFileSync } from 'fs'
+ import { CONSUME_CHANNEL, PUBLISH_CHANNEL } from '@libs/constants'
+ import { CheckAMQPService, JudgeAMQPService } from './amqp.service'
+ 
+@@ -40,7 +39,7 @@ import { CheckAMQPService, JudgeAMQPService } from './amqp.service'
+           ...(config.get('RABBITMQ_SSL') === 'true' && {
+             connectionManagerOptions: {
+               connectionOptions: {
+-                ca: [readFileSync('/etc/ssl/rabbitmq/ca.crt')]
++                rejectUnauthorized: false
+               }
+             }
+           })
+diff --git a/apps/plag/src/connector/rabbitmq/producer.go b/apps/plag/src/connector/rabbitmq/producer.go
+index 99800716..d06e1fce 100644
+--- a/apps/plag/src/connector/rabbitmq/producer.go
++++ b/apps/plag/src/connector/rabbitmq/producer.go
+@@ -5,6 +5,7 @@ import (
+ 	"crypto/tls"
+ 	"fmt"
+ 	"net/http"
++	"os"
+ 
+ 	amqp "github.com/rabbitmq/amqp091-go"
+ 	instrumentation "github.com/skkuding/codedang/apps/plag/src"
+@@ -41,8 +42,10 @@ func NewProducer(config ProducerConfig, logger logger.Logger) (*producer, error)
+ 
+ 	// Create New RabbitMQ Connection (go <-> RabbitMQ)
+ 	amqpConfig := amqp.Config{
+-		Properties:      amqp.NewConnectionProperties(),
+-		TLSClientConfig: &tls.Config{InsecureSkipVerify: true},
++		Properties: amqp.NewConnectionProperties(),
++	}
++	if os.Getenv("RABBITMQ_SSL") == "true" {
++		amqpConfig.TLSClientConfig = &tls.Config{InsecureSkipVerify: true}
+ 	}
+ 	amqpConfig.Properties.SetClientConnectionName(config.ConnectionName)
+ 	connection, err := amqp.DialConfig(config.AmqpURI, amqpConfig)

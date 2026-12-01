@@ -1,0 +1,1 @@
+{"file":"apps/backend/libs/amqp/src/index.ts","scope":"Exact historical named method/function attribution; names are not tracked through refactoring.","events":[{"sha":"5f98b77fe0bc04c329f63671a5b8f98588e5fc0a","hunks":1,"addedLines":2,"deletedLines":0,"methods":[],"unmappedChangedLines":2,"sourceStatus":{"before":"absent","after":"parsed"},"parentSha":null}]}

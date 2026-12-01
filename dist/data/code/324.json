@@ -1,0 +1,1 @@
+{"path":"apps/backend/libs/storage/src/content.type.ts","snapshot":"2c853ab7da91d0dcfc70505e529eeb25a47ac0be","code":"export const ContentTypes = {\n  json: 'application/json',\n  txt: 'text/plain'\n}\nexport type ContentType = keyof typeof ContentTypes\n","symbols":[]}

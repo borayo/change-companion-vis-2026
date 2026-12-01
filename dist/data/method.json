@@ -1,0 +1,49 @@
+{
+  "scope": {
+    "repository": "https://github.com/skkuding/codedang",
+    "snapshot": "2c853ab7da91d0dcfc70505e529eeb25a47ac0be",
+    "sourceFiles": 337,
+    "pairs": 56616,
+    "historicalCommits": 2640,
+    "historicalChanges": 21946,
+    "relevantCommits": 448,
+    "period": [
+      "2022-03-06",
+      "2026-10-27"
+    ],
+    "method": "Exact repository paths, non-merge commits. Static direct module references at the pinned snapshot. No rename tracking.",
+    "ai": "Codex assisted data preparation, implementation, verification, case-study execution, and report drafting."
+  },
+  "pairColumns": [
+    "file_a",
+    "file_b",
+    "state",
+    "a_to_b",
+    "b_to_a"
+  ],
+  "states": {
+    "D": "At least one directed module reference detected.",
+    "N": "No direct reference in either direction with complete internal resolution in both source files.",
+    "?": "No direct reference found but internal reference resolution is incomplete."
+  },
+  "filters": {
+    "commitSize": "Keep commits whose repository-wide changed path count is strictly below the threshold.",
+    "period": "Inclusive UTC calendar dates.",
+    "exclusions": "Explicit commit SHA exclusions apply globally to all views and both rate denominators.",
+    "support": "Minimum retained shared-commit count; default 3. A descriptive exploration threshold, not statistical significance."
+  },
+  "metrics": {
+    "rate": "shared / source-file commits under the same filter",
+    "baseline": "all historical commits in the exact-path universe",
+    "overview": "number of distinct eligible partners by reference state, computed with the current support and history filters",
+    "zeroDenominator": "N/A, never zero",
+    "sparseHistory": "Display source support n and raw counts beside all rates."
+  },
+  "limits": [
+    "Current static references do not reconstruct historical references.",
+    "No direct reference does not mean no runtime or semantic dependency.",
+    "Co-change is not proof of required edits, causality, bugs, or missed changes.",
+    "A-only means A changed and B did not in that commit; other files may have changed.",
+    "Function and line-level code is evidence for human inspection, not an automatically inferred causal explanation."
+  ]
+}

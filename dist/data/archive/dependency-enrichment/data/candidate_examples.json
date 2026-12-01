@@ -1,0 +1,4042 @@
+[
+  {
+    "category": "direct_with_repeated_cochange",
+    "pair": {
+      "comparison_id": "S013546",
+      "file_a": "apps/backend/apps/admin/src/contest/contest.resolver.ts",
+      "file_b": "apps/backend/apps/admin/src/contest/contest.service.ts",
+      "submodule_a": "apps/admin",
+      "submodule_b": "apps/admin",
+      "original_pair_id": "P005207",
+      "count_a": 41,
+      "count_b": 81,
+      "cochange_count": 36,
+      "rate_b_given_a": 0.8780487804878049,
+      "rate_a_given_b": 0.4444444444444444,
+      "jaccard": 0.4186046511627907,
+      "static_status": "direct_module_reference_detected",
+      "static_a_to_b": 1,
+      "static_b_to_a": null,
+      "a_imports_b": true,
+      "b_imports_a": null,
+      "a_reexports_b": null,
+      "b_reexports_a": null,
+      "static_edge_ids": "E00140",
+      "a_reference_coverage": "incomplete",
+      "b_reference_coverage": "incomplete",
+      "a_to_b_graph_hops": 1,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 31,
+      "count_b_lt20": 69,
+      "cochange_lt20": 27,
+      "rate_b_given_a_lt20": 0.8709677419354839,
+      "rate_a_given_b_lt20": 0.391304347826087,
+      "jaccard_lt20": 0.3698630136986301,
+      "count_a_lt30": 35,
+      "count_b_lt30": 75,
+      "cochange_lt30": 31,
+      "rate_b_given_a_lt30": 0.8857142857142857,
+      "rate_a_given_b_lt30": 0.41333333333333333,
+      "jaccard_lt30": 0.3924050632911392,
+      "count_a_lt50": 37,
+      "count_b_lt50": 77,
+      "cochange_lt50": 33,
+      "rate_b_given_a_lt50": 0.8918918918918919,
+      "rate_a_given_b_lt50": 0.42857142857142855,
+      "jaccard_lt50": 0.4074074074074074,
+      "first_shared": "2024-03-06T03:03:16+09:00",
+      "last_shared": "2025-11-19T03:39:00Z"
+    },
+    "reference_evidence": [
+      {
+        "reference_id": "R000257",
+        "source_file": "apps/backend/apps/admin/src/contest/contest.resolver.ts",
+        "target_file": "apps/backend/apps/admin/src/contest/contest.service.ts",
+        "module_specifier": "./contest.service",
+        "syntax_kind": "import_declaration",
+        "type_only": false,
+        "line": 36,
+        "column": 1,
+        "resolution_status": "internal_resolved",
+        "resolution_reason": "TypeScript module resolution using pinned backend tsconfig",
+        "source_text": "import { ContestService } from './contest.service'",
+        "source_url": "https://github.com/skkuding/codedang/blob/2c853ab7da91d0dcfc70505e529eeb25a47ac0be/apps/backend/apps/admin/src/contest/contest.resolver.ts#L36",
+        "target_is_barrel": false
+      }
+    ],
+    "shared_commits": [
+      {
+        "commit_hash": "8de3ae090f42b75e353ba1c94a03fc03c6387b9d",
+        "author_time": "2024-03-06T03:03:16+09:00",
+        "timestamp": "2024-03-06T03:03:16+09:00",
+        "message": "feat: move sources into apps folder (#1503)",
+        "changed_file_count": "1305",
+        "url": "https://github.com/skkuding/codedang/commit/8de3ae090f42b75e353ba1c94a03fc03c6387b9d"
+      },
+      {
+        "commit_hash": "b06c6f8efc0e926019ae69c3082f5d0e2a909c77",
+        "author_time": "2024-03-21T22:51:24+09:00",
+        "timestamp": "2024-03-21T22:51:24+09:00",
+        "message": "feat(be): create removeProblemsFromContest API (#1580)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/b06c6f8efc0e926019ae69c3082f5d0e2a909c77"
+      },
+      {
+        "commit_hash": "a581ef50d242116abb63bce64b3ae506ad772cc1",
+        "author_time": "2024-08-18T23:07:08+09:00",
+        "timestamp": "2024-08-18T23:07:08+09:00",
+        "message": "feat(be): add get-contest-score-summaries api (#1953)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/a581ef50d242116abb63bce64b3ae506ad772cc1"
+      },
+      {
+        "commit_hash": "254466752d6e574fcdb37a2da7c6e55e87959a1f",
+        "author_time": "2024-08-18T23:51:11+09:00",
+        "timestamp": "2024-08-18T23:51:11+09:00",
+        "message": "feat: implement duplicate contest (#1950)",
+        "changed_file_count": "11",
+        "url": "https://github.com/skkuding/codedang/commit/254466752d6e574fcdb37a2da7c6e55e87959a1f"
+      },
+      {
+        "commit_hash": "8ed5c1f1850867b6768bbae05c1ac3e06c4fb5f7",
+        "author_time": "2024-08-21T22:22:51+09:00",
+        "timestamp": "2024-08-21T13:22:51Z",
+        "message": "feat(be): implement getContestsByProblemId api (#1988)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/8ed5c1f1850867b6768bbae05c1ac3e06c4fb5f7"
+      },
+      {
+        "commit_hash": "a1250a594890751ac57c6ee7723cd4e6961fd057",
+        "author_time": "2024-08-26T15:47:08+09:00",
+        "timestamp": "2024-08-26T06:47:08Z",
+        "message": "feat(be): modify import-problems-to-contest api to allow setting score (#2001)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/a1250a594890751ac57c6ee7723cd4e6961fd057"
+      },
+      {
+        "commit_hash": "198502d4d0bbc404cf2aad42c373526a4bcced67",
+        "author_time": "2024-08-28T13:41:13+09:00",
+        "timestamp": "2024-08-28T13:41:13+09:00",
+        "message": "feat(be): add get-contest-submission-informations api (#1894)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/198502d4d0bbc404cf2aad42c373526a4bcced67"
+      },
+      {
+        "commit_hash": "ac325cef62cddd46ee5d503155ffeb2a0b76c3a9",
+        "author_time": "2024-08-28T17:04:43+09:00",
+        "timestamp": "2024-08-28T17:04:43+09:00",
+        "message": "feat(be): implement getContestScoreSummaries api (#2029)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/ac325cef62cddd46ee5d503155ffeb2a0b76c3a9"
+      },
+      {
+        "commit_hash": "77d8f9e037cff8eb5dbca1d332ec5b9138b3d70c",
+        "author_time": "2024-09-03T16:54:34+09:00",
+        "timestamp": "2024-09-03T16:54:34+09:00",
+        "message": "feat(be): forbid score update when submit exists (#2051)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/77d8f9e037cff8eb5dbca1d332ec5b9138b3d70c"
+      },
+      {
+        "commit_hash": "464ff5fdf48a9773546277aa39e8f7adcf578111",
+        "author_time": "2024-09-22T21:58:30+09:00",
+        "timestamp": "2024-09-22T21:58:30+09:00",
+        "message": "feat(be): implement search in contest overall apis (#2088)",
+        "changed_file_count": "6",
+        "url": "https://github.com/skkuding/codedang/commit/464ff5fdf48a9773546277aa39e8f7adcf578111"
+      },
+      {
+        "commit_hash": "49894bc1454e53a3155e93779f775897584b2ba6",
+        "author_time": "2024-10-03T22:46:49+09:00",
+        "timestamp": "2024-10-03T22:46:49+09:00",
+        "message": "refactor(be): apply global exception filter to admin contest and admin group modules (#2099)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/49894bc1454e53a3155e93779f775897584b2ba6"
+      },
+      {
+        "commit_hash": "ef739c4f2f6c6be2fe5df99a795387e0e7ad0575",
+        "author_time": "2024-11-14T13:55:51+09:00",
+        "timestamp": "2024-11-14T13:55:51+09:00",
+        "message": "feat(be): include scores in contest (#2201)",
+        "changed_file_count": "6",
+        "url": "https://github.com/skkuding/codedang/commit/ef739c4f2f6c6be2fe5df99a795387e0e7ad0575"
+      },
+      {
+        "commit_hash": "0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af",
+        "author_time": "2025-01-26T22:04:16+09:00",
+        "timestamp": "2025-01-26T22:04:16+09:00",
+        "message": "refactor(be): client function parameter typing (#2193)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af"
+      },
+      {
+        "commit_hash": "17dcd35bbd3a1793d2a6de79d1833f5cb6af3880",
+        "author_time": "2025-02-14T19:56:42+09:00",
+        "timestamp": "2025-02-14T19:56:42+09:00",
+        "message": "chore(be): remove group from contest (#2354)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/17dcd35bbd3a1793d2a6de79d1833f5cb6af3880"
+      },
+      {
+        "commit_hash": "c0c840d74bec61d6c993f636f30ab050c27e0fa2",
+        "author_time": "2025-02-26T21:11:23+09:00",
+        "timestamp": "2025-02-26T21:11:23+09:00",
+        "message": "feat(be): add admin leaderboard api (#2413)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/c0c840d74bec61d6c993f636f30ab050c27e0fa2"
+      },
+      {
+        "commit_hash": "550a81f06cb3c30d679134309252a64f15a35a31",
+        "author_time": "2025-03-01T23:38:48+09:00",
+        "timestamp": "2025-03-01T23:38:48+09:00",
+        "message": "feat(be): permission editing (#2401)",
+        "changed_file_count": "37",
+        "url": "https://github.com/skkuding/codedang/commit/550a81f06cb3c30d679134309252a64f15a35a31"
+      },
+      {
+        "commit_hash": "7a079308831ff3a0dc4768acc71a5c678e3e0350",
+        "author_time": "2025-03-14T14:33:01+09:00",
+        "timestamp": "2025-03-14T14:33:01+09:00",
+        "message": "chore(be): remove useless functions in contest moudule (#2528)",
+        "changed_file_count": "14",
+        "url": "https://github.com/skkuding/codedang/commit/7a079308831ff3a0dc4768acc71a5c678e3e0350"
+      },
+      {
+        "commit_hash": "d028e23a8920244412a5ea382bafe54cc744d4d7",
+        "author_time": "2025-03-16T17:34:05+09:00",
+        "timestamp": "2025-03-16T17:34:05+09:00",
+        "message": "feat(be): add problem update history on contest (#2529)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/d028e23a8920244412a5ea382bafe54cc744d4d7"
+      },
+      {
+        "commit_hash": "23d81bb7444487279ed7abfec9a89a709be2357a",
+        "author_time": "2025-03-25T21:50:31+09:00",
+        "timestamp": "2025-03-25T21:50:31+09:00",
+        "message": "fix(be): rename return value (#2585)",
+        "changed_file_count": "11",
+        "url": "https://github.com/skkuding/codedang/commit/23d81bb7444487279ed7abfec9a89a709be2357a"
+      },
+      {
+        "commit_hash": "ec9cffa8e5c30e6e2cd22b326fbcad62b030410a",
+        "author_time": "2025-03-27T15:20:06+09:00",
+        "timestamp": "2025-03-27T15:20:06+09:00",
+        "message": "fix(be): rename contest inputs (#2596)",
+        "changed_file_count": "7",
+        "url": "https://github.com/skkuding/codedang/commit/ec9cffa8e5c30e6e2cd22b326fbcad62b030410a"
+      },
+      {
+        "commit_hash": "09bcfc96b8750981aa5950dd5eb89e254339e143",
+        "author_time": "2025-03-30T20:30:22+09:00",
+        "timestamp": "2025-03-30T20:30:22+09:00",
+        "message": "fix(be): contest roles guard bug (#2610)",
+        "changed_file_count": "31",
+        "url": "https://github.com/skkuding/codedang/commit/09bcfc96b8750981aa5950dd5eb89e254339e143"
+      },
+      {
+        "commit_hash": "662dc2b7bb61d0961cdf3893a0f04294a0deaf41",
+        "author_time": "2025-03-31T22:29:08+09:00",
+        "timestamp": "2025-03-31T22:29:08+09:00",
+        "message": "feat(be): contest management pannel  access (#2623)",
+        "changed_file_count": "11",
+        "url": "https://github.com/skkuding/codedang/commit/662dc2b7bb61d0961cdf3893a0f04294a0deaf41"
+      },
+      {
+        "commit_hash": "e56631497b6cc1b398400ff733e01f7b41f488ab",
+        "author_time": "2025-05-26T11:44:55+09:00",
+        "timestamp": "2025-05-26T11:44:55+09:00",
+        "message": "fix(be): disable guard in get contests by problem (#2796)",
+        "changed_file_count": "2",
+        "url": "https://github.com/skkuding/codedang/commit/e56631497b6cc1b398400ff733e01f7b41f488ab"
+      },
+      {
+        "commit_hash": "fc45920de0dfaf8af7ca8da1cd0e1b68972ec6e1",
+        "author_time": "2025-07-13T15:03:33+09:00",
+        "timestamp": "2025-07-13T15:03:33+09:00",
+        "message": "feat(be): add contest unregister in admin",
+        "changed_file_count": "15",
+        "url": "https://github.com/skkuding/codedang/commit/fc45920de0dfaf8af7ca8da1cd0e1b68972ec6e1"
+      },
+      {
+        "commit_hash": "24fa9d0f175c10161f12676ba929b96ca5e627d7",
+        "author_time": "2025-07-23T15:17:25+09:00",
+        "timestamp": "2025-07-23T15:17:25+09:00",
+        "message": "docs(be): add jsdoc of removeuserfromcontest (#2895)",
+        "changed_file_count": "2",
+        "url": "https://github.com/skkuding/codedang/commit/24fa9d0f175c10161f12676ba929b96ca5e627d7"
+      },
+      {
+        "commit_hash": "54fa01eecc84baeb0e27143b3ac653b9a8bc6bd2",
+        "author_time": "2025-07-25T16:44:37+09:00",
+        "timestamp": "2025-07-25T16:44:37+09:00",
+        "message": "feat(be): contest qna (#2754)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/54fa01eecc84baeb0e27143b3ac653b9a8bc6bd2"
+      },
+      {
+        "commit_hash": "bc9cb4d1e933c7f9b387f9f2bf0000106292b5ba",
+        "author_time": "2025-08-02T15:41:59+09:00",
+        "timestamp": "2025-08-02T15:41:59+09:00",
+        "message": "feat(be): modify contest qna schema (#2904)",
+        "changed_file_count": "65",
+        "url": "https://github.com/skkuding/codedang/commit/bc9cb4d1e933c7f9b387f9f2bf0000106292b5ba"
+      },
+      {
+        "commit_hash": "483818e1ca33bdd3ca066bf7d0c4b931dbfdc47a",
+        "author_time": "2025-08-04T01:04:22+09:00",
+        "timestamp": "2025-08-04T01:04:22+09:00",
+        "message": "fix(be): revert modify contest qna schema (#2928)",
+        "changed_file_count": "65",
+        "url": "https://github.com/skkuding/codedang/commit/483818e1ca33bdd3ca066bf7d0c4b931dbfdc47a"
+      },
+      {
+        "commit_hash": "182369f487022906a0342c729e3dc397ee24334d",
+        "author_time": "2025-08-04T22:23:26+09:00",
+        "timestamp": "2025-08-04T13:23:26Z",
+        "message": "fix(be): rollback ContestQnA from reverted #2904 commit (#2930)",
+        "changed_file_count": "27",
+        "url": "https://github.com/skkuding/codedang/commit/182369f487022906a0342c729e3dc397ee24334d"
+      },
+      {
+        "commit_hash": "d9751492a75f3353e87378b479d97e4b807374e2",
+        "author_time": "2025-08-08T09:49:31+09:00",
+        "timestamp": "2025-08-08T00:49:31Z",
+        "message": "feat(be): modify isVisible schema and add deletion in qna (#2927)",
+        "changed_file_count": "25",
+        "url": "https://github.com/skkuding/codedang/commit/d9751492a75f3353e87378b479d97e4b807374e2"
+      },
+      {
+        "commit_hash": "4e3fffcd3439f729289b2508b7e9d8f40bc6fd1f",
+        "author_time": "2025-08-17T00:32:31+09:00",
+        "timestamp": "2025-08-16T15:32:31Z",
+        "message": "feat(be): admin contest posting and deleting comment in QnA (#2978)",
+        "changed_file_count": "17",
+        "url": "https://github.com/skkuding/codedang/commit/4e3fffcd3439f729289b2508b7e9d8f40bc6fd1f"
+      },
+      {
+        "commit_hash": "04915ab4e4f7536e60a3978faf2e5722975d49ac",
+        "author_time": "2025-09-17T00:56:04+09:00",
+        "timestamp": "2025-09-16T15:56:04Z",
+        "message": "feat(be): contestQnA filtering in admin (#3025)",
+        "changed_file_count": "15",
+        "url": "https://github.com/skkuding/codedang/commit/04915ab4e4f7536e60a3978faf2e5722975d49ac"
+      },
+      {
+        "commit_hash": "5ece922b0097ce851132f24a6cb3e3f73c21df88",
+        "author_time": "2025-09-24T23:34:12+09:00",
+        "timestamp": "2025-09-24T14:34:12Z",
+        "message": "feat(be): add readby and isread from admin contest qna (#3188)",
+        "changed_file_count": "7",
+        "url": "https://github.com/skkuding/codedang/commit/5ece922b0097ce851132f24a6cb3e3f73c21df88"
+      },
+      {
+        "commit_hash": "e77d1ed9e3763aac363ad1eae3d801f6dbf0406d",
+        "author_time": "2025-11-06T00:10:19+09:00",
+        "timestamp": "2025-11-05T15:10:19Z",
+        "message": "refactor(be): refactor contest (#3250)",
+        "changed_file_count": "28",
+        "url": "https://github.com/skkuding/codedang/commit/e77d1ed9e3763aac363ad1eae3d801f6dbf0406d"
+      },
+      {
+        "commit_hash": "6bcded146035527042467d1316e05882ca5626d3",
+        "author_time": "2025-11-06T16:36:28+09:00",
+        "timestamp": "2025-11-06T07:36:28Z",
+        "message": "chore(be): revert comment out get contest roles api (#3270)",
+        "changed_file_count": "7",
+        "url": "https://github.com/skkuding/codedang/commit/6bcded146035527042467d1316e05882ca5626d3"
+      },
+      {
+        "commit_hash": "d149a1a9d95caf78eae12ff513926e1f954f62a8",
+        "author_time": "2025-11-19T12:39:00+09:00",
+        "timestamp": "2025-11-19T03:39:00Z",
+        "message": "feat(be): add getContestParticipants (#3300)",
+        "changed_file_count": "8",
+        "url": "https://github.com/skkuding/codedang/commit/d149a1a9d95caf78eae12ff513926e1f954f62a8"
+      }
+    ]
+  },
+  {
+    "category": "direct_with_repeated_cochange",
+    "pair": {
+      "comparison_id": "S042082",
+      "file_a": "apps/backend/apps/client/src/contest/contest.service.spec.ts",
+      "file_b": "apps/backend/apps/client/src/contest/contest.service.ts",
+      "submodule_a": "apps/client",
+      "submodule_b": "apps/client",
+      "original_pair_id": "P005208",
+      "count_a": 36,
+      "count_b": 75,
+      "cochange_count": 31,
+      "rate_b_given_a": 0.8611111111111112,
+      "rate_a_given_b": 0.41333333333333333,
+      "jaccard": 0.3875,
+      "static_status": "direct_module_reference_detected",
+      "static_a_to_b": 1,
+      "static_b_to_a": 0,
+      "a_imports_b": true,
+      "b_imports_a": false,
+      "a_reexports_b": false,
+      "b_reexports_a": false,
+      "static_edge_ids": "E00502",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": 1,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 29,
+      "count_b_lt20": 64,
+      "cochange_lt20": 24,
+      "rate_b_given_a_lt20": 0.8275862068965517,
+      "rate_a_given_b_lt20": 0.375,
+      "jaccard_lt20": 0.34782608695652173,
+      "count_a_lt30": 34,
+      "count_b_lt30": 71,
+      "cochange_lt30": 29,
+      "rate_b_given_a_lt30": 0.8529411764705882,
+      "rate_a_given_b_lt30": 0.4084507042253521,
+      "jaccard_lt30": 0.3815789473684211,
+      "count_a_lt50": 35,
+      "count_b_lt50": 72,
+      "cochange_lt50": 30,
+      "rate_b_given_a_lt50": 0.8571428571428571,
+      "rate_a_given_b_lt50": 0.4166666666666667,
+      "jaccard_lt50": 0.38961038961038963,
+      "first_shared": "2024-03-06T03:03:16+09:00",
+      "last_shared": "2025-11-06T07:36:28Z"
+    },
+    "reference_evidence": [
+      {
+        "reference_id": "R000983",
+        "source_file": "apps/backend/apps/client/src/contest/contest.service.spec.ts",
+        "target_file": "apps/backend/apps/client/src/contest/contest.service.ts",
+        "module_specifier": "./contest.service",
+        "syntax_kind": "import_declaration",
+        "type_only": false,
+        "line": 23,
+        "column": 1,
+        "resolution_status": "internal_resolved",
+        "resolution_reason": "TypeScript module resolution using pinned backend tsconfig",
+        "source_text": "import { ContestService } from './contest.service'",
+        "source_url": "https://github.com/skkuding/codedang/blob/2c853ab7da91d0dcfc70505e529eeb25a47ac0be/apps/backend/apps/client/src/contest/contest.service.spec.ts#L23",
+        "target_is_barrel": false
+      }
+    ],
+    "shared_commits": [
+      {
+        "commit_hash": "8de3ae090f42b75e353ba1c94a03fc03c6387b9d",
+        "author_time": "2024-03-06T03:03:16+09:00",
+        "timestamp": "2024-03-06T03:03:16+09:00",
+        "message": "feat: move sources into apps folder (#1503)",
+        "changed_file_count": "1305",
+        "url": "https://github.com/skkuding/codedang/commit/8de3ae090f42b75e353ba1c94a03fc03c6387b9d"
+      },
+      {
+        "commit_hash": "8e311e5153c7df369bba2ec6e1974c72ae8aa5bf",
+        "author_time": "2024-03-26T01:52:04+09:00",
+        "timestamp": "2024-03-26T01:52:04+09:00",
+        "message": "feat(be): change contest config nullability (#1528)",
+        "changed_file_count": "15",
+        "url": "https://github.com/skkuding/codedang/commit/8e311e5153c7df369bba2ec6e1974c72ae8aa5bf"
+      },
+      {
+        "commit_hash": "650cab325d45179d35f38af627591ff6562cd80d",
+        "author_time": "2024-05-23T23:37:38+09:00",
+        "timestamp": "2024-05-23T23:37:38+09:00",
+        "message": "chore(be): standardize the return format of 'get' apis (#1507)",
+        "changed_file_count": "21",
+        "url": "https://github.com/skkuding/codedang/commit/650cab325d45179d35f38af627591ff6562cd80d"
+      },
+      {
+        "commit_hash": "337a26300c951402898a70e29f9b46e8e1e7ee85",
+        "author_time": "2024-07-16T15:43:41+09:00",
+        "timestamp": "2024-07-16T15:43:41+09:00",
+        "message": "feat(be): add invitation-code to contest (#1776)",
+        "changed_file_count": "17",
+        "url": "https://github.com/skkuding/codedang/commit/337a26300c951402898a70e29f9b46e8e1e7ee85"
+      },
+      {
+        "commit_hash": "f8407049372ca21f8f00d27fb6f2a5dd96690cd5",
+        "author_time": "2024-07-18T21:01:54+09:00",
+        "timestamp": "2024-07-18T21:01:54+09:00",
+        "message": "feat(be): get invitation code (#1833)",
+        "changed_file_count": "3",
+        "url": "https://github.com/skkuding/codedang/commit/f8407049372ca21f8f00d27fb6f2a5dd96690cd5"
+      },
+      {
+        "commit_hash": "76ceab8e7cae025ef8bfa346fb0e5487699306d5",
+        "author_time": "2024-07-25T21:44:57+09:00",
+        "timestamp": "2024-07-25T21:44:57+09:00",
+        "message": "chore(be): return including enable-copy-paste (#1867)",
+        "changed_file_count": "3",
+        "url": "https://github.com/skkuding/codedang/commit/76ceab8e7cae025ef8bfa346fb0e5487699306d5"
+      },
+      {
+        "commit_hash": "9604cc1898a32ff4c4a2fbfb056e5378fad328c4",
+        "author_time": "2024-08-08T19:05:41+09:00",
+        "timestamp": "2024-08-08T19:05:41+09:00",
+        "message": "feat(be): return is-registered field together when get-finished-contests api is called (#1933)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/9604cc1898a32ff4c4a2fbfb056e5378fad328c4"
+      },
+      {
+        "commit_hash": "e6f04fd65088e00e61a054fef2d7ab78c017ba4e",
+        "author_time": "2024-08-18T22:53:42+09:00",
+        "timestamp": "2024-08-18T22:53:42+09:00",
+        "message": "feat(be): select publication of judge results in contest create page (#1868)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/e6f04fd65088e00e61a054fef2d7ab78c017ba4e"
+      },
+      {
+        "commit_hash": "eaa605cd67cedbb6ccf989f44416a9562c1ed1a0",
+        "author_time": "2025-01-26T19:59:02+09:00",
+        "timestamp": "2025-01-26T19:59:02+09:00",
+        "message": "feat(be): create api for contest overview page (#2325)",
+        "changed_file_count": "9",
+        "url": "https://github.com/skkuding/codedang/commit/eaa605cd67cedbb6ccf989f44416a9562c1ed1a0"
+      },
+      {
+        "commit_hash": "0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af",
+        "author_time": "2025-01-26T22:04:16+09:00",
+        "timestamp": "2025-01-26T22:04:16+09:00",
+        "message": "refactor(be): client function parameter typing (#2193)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af"
+      },
+      {
+        "commit_hash": "5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0",
+        "author_time": "2025-01-28T10:13:16+09:00",
+        "timestamp": "2025-01-28T10:13:16+09:00",
+        "message": "feat(be): add logic for contest leaderboard (#2331)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0"
+      },
+      {
+        "commit_hash": "928a6526312971175ba513e546a87682a37f9d26",
+        "author_time": "2025-01-28T18:05:41+09:00",
+        "timestamp": "2025-01-28T18:05:41+09:00",
+        "message": "feat(be): implement api for contest main page (#2334)",
+        "changed_file_count": "14",
+        "url": "https://github.com/skkuding/codedang/commit/928a6526312971175ba513e546a87682a37f9d26"
+      },
+      {
+        "commit_hash": "9a2705e09910b6040b327d2ab39822849b1fdc39",
+        "author_time": "2025-02-01T21:21:33+09:00",
+        "timestamp": "2025-02-01T21:21:33+09:00",
+        "message": "feat(be): leaderboard freeze feature (#2339)",
+        "changed_file_count": "9",
+        "url": "https://github.com/skkuding/codedang/commit/9a2705e09910b6040b327d2ab39822849b1fdc39"
+      },
+      {
+        "commit_hash": "ed3ab15b8dbf7f8774d12333a5682de6f35b112e",
+        "author_time": "2025-02-10T18:47:08+09:00",
+        "timestamp": "2025-02-10T18:47:08+09:00",
+        "message": "chore(be): make contest search case insensitive (#2359)",
+        "changed_file_count": "2",
+        "url": "https://github.com/skkuding/codedang/commit/ed3ab15b8dbf7f8774d12333a5682de6f35b112e"
+      },
+      {
+        "commit_hash": "17dcd35bbd3a1793d2a6de79d1833f5cb6af3880",
+        "author_time": "2025-02-14T19:56:42+09:00",
+        "timestamp": "2025-02-14T19:56:42+09:00",
+        "message": "chore(be): remove group from contest (#2354)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/17dcd35bbd3a1793d2a6de79d1833f5cb6af3880"
+      },
+      {
+        "commit_hash": "9a68cd309ac44d2a9bc0be1f931797f5d177a2d0",
+        "author_time": "2025-02-24T18:13:19+09:00",
+        "timestamp": "2025-02-24T18:13:19+09:00",
+        "message": "fix(be): add problem status and skiped problem records (#2379)",
+        "changed_file_count": "6",
+        "url": "https://github.com/skkuding/codedang/commit/9a68cd309ac44d2a9bc0be1f931797f5d177a2d0"
+      },
+      {
+        "commit_hash": "73b0f6162bc51fc6fa3917e2c6ae813cea9b5b67",
+        "author_time": "2025-02-24T19:50:31+09:00",
+        "timestamp": "2025-02-24T19:50:31+09:00",
+        "message": "fix(be): modify logic to get contest problem (#2382)",
+        "changed_file_count": "6",
+        "url": "https://github.com/skkuding/codedang/commit/73b0f6162bc51fc6fa3917e2c6ae813cea9b5b67"
+      },
+      {
+        "commit_hash": "a85e3f66d9b0d28bd53ac95b48a6fdcf208f2a84",
+        "author_time": "2025-02-28T20:33:07+09:00",
+        "timestamp": "2025-02-28T20:33:07+09:00",
+        "message": "fix(be): remove isRankVisible and isVisible in contest (#2444)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/a85e3f66d9b0d28bd53ac95b48a6fdcf208f2a84"
+      },
+      {
+        "commit_hash": "654add859f8d76380deeb0ebe7b1f1d386dc91ee",
+        "author_time": "2025-02-28T22:03:56+09:00",
+        "timestamp": "2025-02-28T22:03:56+09:00",
+        "message": "fix(be): revert remove isRankVisible and isVisible in contest (#2451)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/654add859f8d76380deeb0ebe7b1f1d386dc91ee"
+      },
+      {
+        "commit_hash": "550a81f06cb3c30d679134309252a64f15a35a31",
+        "author_time": "2025-03-01T23:38:48+09:00",
+        "timestamp": "2025-03-01T23:38:48+09:00",
+        "message": "feat(be): permission editing (#2401)",
+        "changed_file_count": "37",
+        "url": "https://github.com/skkuding/codedang/commit/550a81f06cb3c30d679134309252a64f15a35a31"
+      },
+      {
+        "commit_hash": "25373869cba6d24188eab8798e729780bd738ff6",
+        "author_time": "2025-03-02T02:46:15+09:00",
+        "timestamp": "2025-03-02T02:46:15+09:00",
+        "message": "feat(be): contest management pannel api (#2458)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/25373869cba6d24188eab8798e729780bd738ff6"
+      },
+      {
+        "commit_hash": "06fc52dd4ca101b8eb4023b6267a20856ba0a66d",
+        "author_time": "2025-03-03T13:16:28+09:00",
+        "timestamp": "2025-03-03T13:16:28+09:00",
+        "message": "feat(be): change contest summary to json and modify create and update contest (#2468)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/06fc52dd4ca101b8eb4023b6267a20856ba0a66d"
+      },
+      {
+        "commit_hash": "782d708b609b151c2e434821c9d4c406feb3666a",
+        "author_time": "2025-03-14T10:38:32+09:00",
+        "timestamp": "2025-03-14T10:38:32+09:00",
+        "message": "feat(be): update contest input (#2527)",
+        "changed_file_count": "12",
+        "url": "https://github.com/skkuding/codedang/commit/782d708b609b151c2e434821c9d4c406feb3666a"
+      },
+      {
+        "commit_hash": "068e89c62eb3c46d9a65f05aac8891225ff6aae2",
+        "author_time": "2025-03-24T21:07:42+09:00",
+        "timestamp": "2025-03-24T21:07:42+09:00",
+        "message": "fix(be): remove legacy column from contest (#2574)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/068e89c62eb3c46d9a65f05aac8891225ff6aae2"
+      },
+      {
+        "commit_hash": "662dc2b7bb61d0961cdf3893a0f04294a0deaf41",
+        "author_time": "2025-03-31T22:29:08+09:00",
+        "timestamp": "2025-03-31T22:29:08+09:00",
+        "message": "feat(be): contest management pannel  access (#2623)",
+        "changed_file_count": "11",
+        "url": "https://github.com/skkuding/codedang/commit/662dc2b7bb61d0961cdf3893a0f04294a0deaf41"
+      },
+      {
+        "commit_hash": "9b52f5bf1cad36febc853afdaf4bdc109ca7a36d",
+        "author_time": "2025-05-25T17:59:58+09:00",
+        "timestamp": "2025-05-25T17:59:58+09:00",
+        "message": "chore(be): return user role to contest leaderboard (#2792)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/9b52f5bf1cad36febc853afdaf4bdc109ca7a36d"
+      },
+      {
+        "commit_hash": "4588373fa9917e6eb7d7cc43e5f1c46848a99b96",
+        "author_time": "2025-07-17T18:54:24+09:00",
+        "timestamp": "2025-07-17T18:54:24+09:00",
+        "message": "feat(be): add contest register due time (#2861)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/4588373fa9917e6eb7d7cc43e5f1c46848a99b96"
+      },
+      {
+        "commit_hash": "6ca1a640ef19675e3cec801bd249862d595162f7",
+        "author_time": "2025-08-30T01:09:04+09:00",
+        "timestamp": "2025-08-29T16:09:04Z",
+        "message": "chore(be): chores about contest qnas (#3078)",
+        "changed_file_count": "3",
+        "url": "https://github.com/skkuding/codedang/commit/6ca1a640ef19675e3cec801bd249862d595162f7"
+      },
+      {
+        "commit_hash": "ab837c09fe9284bda17ced96a4d7b4b71c708e63",
+        "author_time": "2025-08-30T01:36:08+09:00",
+        "timestamp": "2025-08-29T16:36:08Z",
+        "message": "fix(be): modify permission of user without logging in for contest (#3071)",
+        "changed_file_count": "7",
+        "url": "https://github.com/skkuding/codedang/commit/ab837c09fe9284bda17ced96a4d7b4b71c708e63"
+      },
+      {
+        "commit_hash": "e77d1ed9e3763aac363ad1eae3d801f6dbf0406d",
+        "author_time": "2025-11-06T00:10:19+09:00",
+        "timestamp": "2025-11-05T15:10:19Z",
+        "message": "refactor(be): refactor contest (#3250)",
+        "changed_file_count": "28",
+        "url": "https://github.com/skkuding/codedang/commit/e77d1ed9e3763aac363ad1eae3d801f6dbf0406d"
+      },
+      {
+        "commit_hash": "6bcded146035527042467d1316e05882ca5626d3",
+        "author_time": "2025-11-06T16:36:28+09:00",
+        "timestamp": "2025-11-06T07:36:28Z",
+        "message": "chore(be): revert comment out get contest roles api (#3270)",
+        "changed_file_count": "7",
+        "url": "https://github.com/skkuding/codedang/commit/6bcded146035527042467d1316e05882ca5626d3"
+      }
+    ]
+  },
+  {
+    "category": "direct_with_repeated_cochange",
+    "pair": {
+      "comparison_id": "S050406",
+      "file_a": "apps/backend/apps/client/src/submission/submission-sub.service.ts",
+      "file_b": "apps/backend/apps/client/src/submission/test/submission-sub.service.spec.ts",
+      "submodule_a": "apps/client",
+      "submodule_b": "apps/client",
+      "original_pair_id": "P005210",
+      "count_a": 47,
+      "count_b": 28,
+      "cochange_count": 27,
+      "rate_b_given_a": 0.574468085106383,
+      "rate_a_given_b": 0.9642857142857143,
+      "jaccard": 0.5625,
+      "static_status": "direct_module_reference_detected",
+      "static_a_to_b": 0,
+      "static_b_to_a": 1,
+      "a_imports_b": false,
+      "b_imports_a": true,
+      "a_reexports_b": false,
+      "b_reexports_a": false,
+      "static_edge_ids": "E00677",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": null,
+      "b_to_a_graph_hops": 1,
+      "count_a_lt20": 36,
+      "count_b_lt20": 18,
+      "cochange_lt20": 17,
+      "rate_b_given_a_lt20": 0.4722222222222222,
+      "rate_a_given_b_lt20": 0.9444444444444444,
+      "jaccard_lt20": 0.4594594594594595,
+      "count_a_lt30": 42,
+      "count_b_lt30": 24,
+      "cochange_lt30": 23,
+      "rate_b_given_a_lt30": 0.5476190476190477,
+      "rate_a_given_b_lt30": 0.9583333333333334,
+      "jaccard_lt30": 0.5348837209302325,
+      "count_a_lt50": 42,
+      "count_b_lt50": 24,
+      "cochange_lt50": 23,
+      "rate_b_given_a_lt50": 0.5476190476190477,
+      "rate_a_given_b_lt50": 0.9583333333333334,
+      "jaccard_lt50": 0.5348837209302325,
+      "first_shared": "2024-08-18T22:17:05+09:00",
+      "last_shared": "2026-08-26T00:51:36Z"
+    },
+    "reference_evidence": [
+      {
+        "reference_id": "R001330",
+        "source_file": "apps/backend/apps/client/src/submission/test/submission-sub.service.spec.ts",
+        "target_file": "apps/backend/apps/client/src/submission/submission-sub.service.ts",
+        "module_specifier": "../submission-sub.service",
+        "syntax_kind": "import_declaration",
+        "type_only": false,
+        "line": 20,
+        "column": 1,
+        "resolution_status": "internal_resolved",
+        "resolution_reason": "TypeScript module resolution using pinned backend tsconfig",
+        "source_text": "import { SubmissionSubscriptionService } from '../submission-sub.service'",
+        "source_url": "https://github.com/skkuding/codedang/blob/2c853ab7da91d0dcfc70505e529eeb25a47ac0be/apps/backend/apps/client/src/submission/test/submission-sub.service.spec.ts#L20",
+        "target_is_barrel": false
+      }
+    ],
+    "shared_commits": [
+      {
+        "commit_hash": "7eb89655b93c58de828b94ae94e31e192c4fef05",
+        "author_time": "2024-08-18T22:17:05+09:00",
+        "timestamp": "2024-08-18T22:17:05+09:00",
+        "message": "refactor(be): submission module (#1872)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/7eb89655b93c58de828b94ae94e31e192c4fef05"
+      },
+      {
+        "commit_hash": "f4942a1d23a5ae2dee9906bd805bd1531569034b",
+        "author_time": "2024-08-24T22:34:07+09:00",
+        "timestamp": "2024-08-24T22:34:07+09:00",
+        "message": "feat(be): reform get-contest-score-summary (#1998)",
+        "changed_file_count": "8",
+        "url": "https://github.com/skkuding/codedang/commit/f4942a1d23a5ae2dee9906bd805bd1531569034b"
+      },
+      {
+        "commit_hash": "310704229944c723c9f6120fa1fa187f6ce61348",
+        "author_time": "2024-08-28T12:45:09+09:00",
+        "timestamp": "2024-08-28T12:45:09+09:00",
+        "message": "feat(be): calculate score based on latest submission only (#2024)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/310704229944c723c9f6120fa1fa187f6ce61348"
+      },
+      {
+        "commit_hash": "4042b1ffd853b8a97e4b7865e4a82fa0dec7bc1a",
+        "author_time": "2024-08-29T21:50:33+09:00",
+        "timestamp": "2024-08-29T21:50:33+09:00",
+        "message": "fix(iris): apply postgres loader (#2017)",
+        "changed_file_count": "29",
+        "url": "https://github.com/skkuding/codedang/commit/4042b1ffd853b8a97e4b7865e4a82fa0dec7bc1a"
+      },
+      {
+        "commit_hash": "a440bd12a2ad28fd238d6069cb55f817ea9c767a",
+        "author_time": "2024-09-05T16:50:01+09:00",
+        "timestamp": "2024-09-05T16:50:01+09:00",
+        "message": "feat(be): add accepted-rate calculating logic when submission created (#2065)",
+        "changed_file_count": "2",
+        "url": "https://github.com/skkuding/codedang/commit/a440bd12a2ad28fd238d6069cb55f817ea9c767a"
+      },
+      {
+        "commit_hash": "471fe4374e6773786d64f5777bc4d1c09ffc9369",
+        "author_time": "2024-09-13T12:39:08+09:00",
+        "timestamp": "2024-09-13T12:39:08+09:00",
+        "message": "feat(be): implements test api (#2053)",
+        "changed_file_count": "22",
+        "url": "https://github.com/skkuding/codedang/commit/471fe4374e6773786d64f5777bc4d1c09ffc9369"
+      },
+      {
+        "commit_hash": "d85d1e4e60dd5ca05ed042d047e4cd68bfadd5af",
+        "author_time": "2024-10-04T11:15:05+09:00",
+        "timestamp": "2024-10-04T11:15:05+09:00",
+        "message": "feat(iris): pass run output when test submission (#2137)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/d85d1e4e60dd5ca05ed042d047e4cd68bfadd5af"
+      },
+      {
+        "commit_hash": "4f5130c85d1a7ad84dff6e50ac95bfd373534712",
+        "author_time": "2025-01-27T11:40:16+09:00",
+        "timestamp": "2025-01-27T11:40:16+09:00",
+        "message": "feat(iris): improve judge result handling (#2294)",
+        "changed_file_count": "8",
+        "url": "https://github.com/skkuding/codedang/commit/4f5130c85d1a7ad84dff6e50ac95bfd373534712"
+      },
+      {
+        "commit_hash": "5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0",
+        "author_time": "2025-01-28T10:13:16+09:00",
+        "timestamp": "2025-01-28T10:13:16+09:00",
+        "message": "feat(be): add logic for contest leaderboard (#2331)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0"
+      },
+      {
+        "commit_hash": "f35df67920fb6f378e87830cd3f14c724e4a77da",
+        "author_time": "2025-02-01T11:59:22+09:00",
+        "timestamp": "2025-02-01T11:59:22+09:00",
+        "message": "feat(be): add assignment to problem&submission module (#2343)",
+        "changed_file_count": "86",
+        "url": "https://github.com/skkuding/codedang/commit/f35df67920fb6f378e87830cd3f14c724e4a77da"
+      },
+      {
+        "commit_hash": "9a2705e09910b6040b327d2ab39822849b1fdc39",
+        "author_time": "2025-02-01T21:21:33+09:00",
+        "timestamp": "2025-02-01T21:21:33+09:00",
+        "message": "feat(be): leaderboard freeze feature (#2339)",
+        "changed_file_count": "9",
+        "url": "https://github.com/skkuding/codedang/commit/9a2705e09910b6040b327d2ab39822849b1fdc39"
+      },
+      {
+        "commit_hash": "9a68cd309ac44d2a9bc0be1f931797f5d177a2d0",
+        "author_time": "2025-02-24T18:13:19+09:00",
+        "timestamp": "2025-02-24T18:13:19+09:00",
+        "message": "fix(be): add problem status and skiped problem records (#2379)",
+        "changed_file_count": "6",
+        "url": "https://github.com/skkuding/codedang/commit/9a68cd309ac44d2a9bc0be1f931797f5d177a2d0"
+      },
+      {
+        "commit_hash": "8b72370de4a2123f3a5359832ace0d29408b1411",
+        "author_time": "2025-02-25T00:27:11+09:00",
+        "timestamp": "2025-02-25T00:27:11+09:00",
+        "message": "feat(be): assignment client api restructure (#2402)",
+        "changed_file_count": "22",
+        "url": "https://github.com/skkuding/codedang/commit/8b72370de4a2123f3a5359832ace0d29408b1411"
+      },
+      {
+        "commit_hash": "b3a8211b7c4dd48efe153c28054ccd459d085cf2",
+        "author_time": "2025-02-28T03:17:03+09:00",
+        "timestamp": "2025-02-28T03:17:03+09:00",
+        "message": "fix(be): fix assignment submission and score bug (#2427)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/b3a8211b7c4dd48efe153c28054ccd459d085cf2"
+      },
+      {
+        "commit_hash": "1d302eacba684a281fa5ad7008cf252c8271c0ae",
+        "author_time": "2025-03-05T18:59:38+09:00",
+        "timestamp": "2025-03-05T18:59:38+09:00",
+        "message": "feat(be): evaluate with sample testcase included (#2489)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/1d302eacba684a281fa5ad7008cf252c8271c0ae"
+      },
+      {
+        "commit_hash": "56fd54975f13bb8f025fe4051d26918af39ce076",
+        "author_time": "2025-03-24T16:00:58+09:00",
+        "timestamp": "2025-03-24T16:00:58+09:00",
+        "message": "fix(be): logging submit result output (#2572)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/56fd54975f13bb8f025fe4051d26918af39ce076"
+      },
+      {
+        "commit_hash": "ca9985dab81af3f2352befaf53d535c3b92741ba",
+        "author_time": "2025-04-06T01:48:36+09:00",
+        "timestamp": "2025-04-06T01:48:36+09:00",
+        "message": "fix(be): fix contest problem submission count (#2674)",
+        "changed_file_count": "2",
+        "url": "https://github.com/skkuding/codedang/commit/ca9985dab81af3f2352befaf53d535c3b92741ba"
+      },
+      {
+        "commit_hash": "6fadd93f1b8439e51a14578ec7256a15aefa9e00",
+        "author_time": "2025-08-27T01:32:14+09:00",
+        "timestamp": "2025-08-26T16:32:14Z",
+        "message": "fix(be): testcase scoreweight fraction (#2955)",
+        "changed_file_count": "23",
+        "url": "https://github.com/skkuding/codedang/commit/6fadd93f1b8439e51a14578ec7256a15aefa9e00"
+      },
+      {
+        "commit_hash": "5f98b77fe0bc04c329f63671a5b8f98588e5fc0a",
+        "author_time": "2025-10-12T20:08:05+09:00",
+        "timestamp": "2025-10-12T11:08:05Z",
+        "message": "feat(be): implements rejudging (#3201)",
+        "changed_file_count": "22",
+        "url": "https://github.com/skkuding/codedang/commit/5f98b77fe0bc04c329f63671a5b8f98588e5fc0a"
+      },
+      {
+        "commit_hash": "b40097b08dc2d018d82b3a6b1d62d8e8b8ec053c",
+        "author_time": "2025-10-27T19:28:22+09:00",
+        "timestamp": "2025-10-27T10:28:22Z",
+        "message": "feat(be): change record score type to decimal (#3238)",
+        "changed_file_count": "14",
+        "url": "https://github.com/skkuding/codedang/commit/b40097b08dc2d018d82b3a6b1d62d8e8b8ec053c"
+      },
+      {
+        "commit_hash": "e78e53f86d729972446939bafa20a2b9ec927f4b",
+        "author_time": "2025-11-05T20:24:13+09:00",
+        "timestamp": "2025-11-05T11:24:13Z",
+        "message": "feat(be): create plagiarism check api (#2952)",
+        "changed_file_count": "77",
+        "url": "https://github.com/skkuding/codedang/commit/e78e53f86d729972446939bafa20a2b9ec927f4b"
+      },
+      {
+        "commit_hash": "a57efafeddc5ed859c9a5d095a8df3eaec5d533a",
+        "author_time": "2025-11-05T21:56:11+09:00",
+        "timestamp": "2025-11-05T12:56:11Z",
+        "message": "revert(be): create plagiarism check api (#3263)",
+        "changed_file_count": "77",
+        "url": "https://github.com/skkuding/codedang/commit/a57efafeddc5ed859c9a5d095a8df3eaec5d533a"
+      },
+      {
+        "commit_hash": "4a2eb92f3150237e9617a8f43d1a27f904ef67c0",
+        "author_time": "2025-11-09T21:38:00+09:00",
+        "timestamp": "2025-11-09T12:38:00Z",
+        "message": "feat(be): implement plagiarism check  (#3265)",
+        "changed_file_count": "77",
+        "url": "https://github.com/skkuding/codedang/commit/4a2eb92f3150237e9617a8f43d1a27f904ef67c0"
+      },
+      {
+        "commit_hash": "02098c984b0b6b964958c6b1e9d79e4099167d93",
+        "author_time": "2026-02-11T12:18:02+09:00",
+        "timestamp": "2026-02-11T03:18:02Z",
+        "message": "docs(be): add JSDoc into SubmissionSubscriptionService with Refactoring (#3400)",
+        "changed_file_count": "2",
+        "url": "https://github.com/skkuding/codedang/commit/02098c984b0b6b964958c6b1e9d79e4099167d93"
+      },
+      {
+        "commit_hash": "5893863555c7e8156175008f24fff0115f9f18fa",
+        "author_time": "2026-05-27T17:15:07+09:00",
+        "timestamp": "2026-05-27T08:15:07Z",
+        "message": "fix(be): modify contestStaff Submission logic (#3589)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/5893863555c7e8156175008f24fff0115f9f18fa"
+      },
+      {
+        "commit_hash": "be28a2b9c4149eb5ece6d4a0432468030c548819",
+        "author_time": "2026-08-24T13:25:31Z",
+        "timestamp": "2026-08-24T13:25:31Z",
+        "message": "fix(be): handle contest submissions without judgeable testcases (#3669)",
+        "changed_file_count": "9",
+        "url": "https://github.com/skkuding/codedang/commit/be28a2b9c4149eb5ece6d4a0432468030c548819"
+      },
+      {
+        "commit_hash": "8fabaf1cf123ffa3909175d0facc71fbb646e72e",
+        "author_time": "2026-08-26T00:51:36Z",
+        "timestamp": "2026-08-26T00:51:36Z",
+        "message": "feat(be): implement batch submission result handling (#3686)",
+        "changed_file_count": "11",
+        "url": "https://github.com/skkuding/codedang/commit/8fabaf1cf123ffa3909175d0facc71fbb646e72e"
+      }
+    ]
+  },
+  {
+    "category": "direct_with_repeated_cochange",
+    "pair": {
+      "comparison_id": "S050735",
+      "file_a": "apps/backend/apps/client/src/submission/submission.service.ts",
+      "file_b": "apps/backend/apps/client/src/submission/test/submission.service.spec.ts",
+      "submodule_a": "apps/client",
+      "submodule_b": "apps/client",
+      "original_pair_id": "P005212",
+      "count_a": 63,
+      "count_b": 40,
+      "cochange_count": 24,
+      "rate_b_given_a": 0.38095238095238093,
+      "rate_a_given_b": 0.6,
+      "jaccard": 0.3037974683544304,
+      "static_status": "direct_module_reference_detected",
+      "static_a_to_b": 0,
+      "static_b_to_a": 1,
+      "a_imports_b": false,
+      "b_imports_a": true,
+      "a_reexports_b": false,
+      "b_reexports_a": false,
+      "static_edge_ids": "E00690",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": null,
+      "b_to_a_graph_hops": 1,
+      "count_a_lt20": 48,
+      "count_b_lt20": 25,
+      "cochange_lt20": 16,
+      "rate_b_given_a_lt20": 0.3333333333333333,
+      "rate_a_given_b_lt20": 0.64,
+      "jaccard_lt20": 0.2807017543859649,
+      "count_a_lt30": 58,
+      "count_b_lt30": 37,
+      "cochange_lt30": 22,
+      "rate_b_given_a_lt30": 0.3793103448275862,
+      "rate_a_given_b_lt30": 0.5945945945945946,
+      "jaccard_lt30": 0.3013698630136986,
+      "count_a_lt50": 59,
+      "count_b_lt50": 37,
+      "cochange_lt50": 22,
+      "rate_b_given_a_lt50": 0.3728813559322034,
+      "rate_a_given_b_lt50": 0.5945945945945946,
+      "jaccard_lt50": 0.2972972972972973,
+      "first_shared": "2024-08-18T22:17:05+09:00",
+      "last_shared": "2026-09-01T00:59:46Z"
+    },
+    "reference_evidence": [
+      {
+        "reference_id": "R001357",
+        "source_file": "apps/backend/apps/client/src/submission/test/submission.service.spec.ts",
+        "target_file": "apps/backend/apps/client/src/submission/submission.service.ts",
+        "module_specifier": "../submission.service",
+        "syntax_kind": "import_declaration",
+        "type_only": false,
+        "line": 26,
+        "column": 1,
+        "resolution_status": "internal_resolved",
+        "resolution_reason": "TypeScript module resolution using pinned backend tsconfig",
+        "source_text": "import { SubmissionService } from '../submission.service'",
+        "source_url": "https://github.com/skkuding/codedang/blob/2c853ab7da91d0dcfc70505e529eeb25a47ac0be/apps/backend/apps/client/src/submission/test/submission.service.spec.ts#L26",
+        "target_is_barrel": false
+      }
+    ],
+    "shared_commits": [
+      {
+        "commit_hash": "7eb89655b93c58de828b94ae94e31e192c4fef05",
+        "author_time": "2024-08-18T22:17:05+09:00",
+        "timestamp": "2024-08-18T22:17:05+09:00",
+        "message": "refactor(be): submission module (#1872)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/7eb89655b93c58de828b94ae94e31e192c4fef05"
+      },
+      {
+        "commit_hash": "a7886061e5d3874022d017d89c73803de506ccc9",
+        "author_time": "2024-08-22T21:23:58+09:00",
+        "timestamp": "2024-08-22T21:23:58+09:00",
+        "message": "fix(be): modify sandbox python version and judge result cpu-time (#1996)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/a7886061e5d3874022d017d89c73803de506ccc9"
+      },
+      {
+        "commit_hash": "16d6f9657bdb38081487a6a8b8f7d08e251a2ec7",
+        "author_time": "2024-08-26T14:05:22+09:00",
+        "timestamp": "2024-08-26T14:05:22+09:00",
+        "message": "feat(be): redact submission result when is-judge-result-visible is false (#1977)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/16d6f9657bdb38081487a6a8b8f7d08e251a2ec7"
+      },
+      {
+        "commit_hash": "dc14fd2f6c0910c89fd9362eee7c4954161523de",
+        "author_time": "2024-08-27T23:28:08+09:00",
+        "timestamp": "2024-08-27T23:28:08+09:00",
+        "message": "feat(be): add languages and hasPassed in getProblems (#2004)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/dc14fd2f6c0910c89fd9362eee7c4954161523de"
+      },
+      {
+        "commit_hash": "23d10934a9b1eb552365fa9dd07099a82829876f",
+        "author_time": "2024-08-29T22:51:35+09:00",
+        "timestamp": "2024-08-29T22:51:35+09:00",
+        "message": "fix(be): get testcase-ids from postgresql not s3 when create submission (#2039)",
+        "changed_file_count": "3",
+        "url": "https://github.com/skkuding/codedang/commit/23d10934a9b1eb552365fa9dd07099a82829876f"
+      },
+      {
+        "commit_hash": "ce25657a26fc1ee235385d30015675d382b98360",
+        "author_time": "2024-08-30T23:22:12+09:00",
+        "timestamp": "2024-08-30T23:22:12+09:00",
+        "message": "feat(be): allow re-submission when user already passed problem (#2049)",
+        "changed_file_count": "2",
+        "url": "https://github.com/skkuding/codedang/commit/ce25657a26fc1ee235385d30015675d382b98360"
+      },
+      {
+        "commit_hash": "471fe4374e6773786d64f5777bc4d1c09ffc9369",
+        "author_time": "2024-09-13T12:39:08+09:00",
+        "timestamp": "2024-09-13T12:39:08+09:00",
+        "message": "feat(be): implements test api (#2053)",
+        "changed_file_count": "22",
+        "url": "https://github.com/skkuding/codedang/commit/471fe4374e6773786d64f5777bc4d1c09ffc9369"
+      },
+      {
+        "commit_hash": "46e932217d38ae2590769ceb3d503527f5567bdb",
+        "author_time": "2024-10-01T15:34:22+09:00",
+        "timestamp": "2024-10-01T15:34:22+09:00",
+        "message": "refactor(be): improve client submission module error handling logic (#2118)",
+        "changed_file_count": "3",
+        "url": "https://github.com/skkuding/codedang/commit/46e932217d38ae2590769ceb3d503527f5567bdb"
+      },
+      {
+        "commit_hash": "0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af",
+        "author_time": "2025-01-26T22:04:16+09:00",
+        "timestamp": "2025-01-26T22:04:16+09:00",
+        "message": "refactor(be): client function parameter typing (#2193)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af"
+      },
+      {
+        "commit_hash": "d2f4bf160a840950c66566837bcfd9b65a2e97fc",
+        "author_time": "2025-01-26T23:45:11+09:00",
+        "timestamp": "2025-01-26T23:45:11+09:00",
+        "message": "feat(be): merge client problem repository into service (#2198)",
+        "changed_file_count": "13",
+        "url": "https://github.com/skkuding/codedang/commit/d2f4bf160a840950c66566837bcfd9b65a2e97fc"
+      },
+      {
+        "commit_hash": "f35df67920fb6f378e87830cd3f14c724e4a77da",
+        "author_time": "2025-02-01T11:59:22+09:00",
+        "timestamp": "2025-02-01T11:59:22+09:00",
+        "message": "feat(be): add assignment to problem&submission module (#2343)",
+        "changed_file_count": "86",
+        "url": "https://github.com/skkuding/codedang/commit/f35df67920fb6f378e87830cd3f14c724e4a77da"
+      },
+      {
+        "commit_hash": "17dcd35bbd3a1793d2a6de79d1833f5cb6af3880",
+        "author_time": "2025-02-14T19:56:42+09:00",
+        "timestamp": "2025-02-14T19:56:42+09:00",
+        "message": "chore(be): remove group from contest (#2354)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/17dcd35bbd3a1793d2a6de79d1833f5cb6af3880"
+      },
+      {
+        "commit_hash": "8b72370de4a2123f3a5359832ace0d29408b1411",
+        "author_time": "2025-02-25T00:27:11+09:00",
+        "timestamp": "2025-02-25T00:27:11+09:00",
+        "message": "feat(be): assignment client api restructure (#2402)",
+        "changed_file_count": "22",
+        "url": "https://github.com/skkuding/codedang/commit/8b72370de4a2123f3a5359832ace0d29408b1411"
+      },
+      {
+        "commit_hash": "a38867d0131b8a5c501e6b407f38e0bf43850d30",
+        "author_time": "2025-02-26T19:19:43+09:00",
+        "timestamp": "2025-02-26T19:19:43+09:00",
+        "message": "feat(be): modify assignment permission and api (#2418)",
+        "changed_file_count": "29",
+        "url": "https://github.com/skkuding/codedang/commit/a38867d0131b8a5c501e6b407f38e0bf43850d30"
+      },
+      {
+        "commit_hash": "a3724cf86299a99b6a873860f65164e8adf7f7f4",
+        "author_time": "2025-02-27T14:08:56+09:00",
+        "timestamp": "2025-02-27T14:08:56+09:00",
+        "message": "feat(be): add sharedGroups to problem (#2421)",
+        "changed_file_count": "106",
+        "url": "https://github.com/skkuding/codedang/commit/a3724cf86299a99b6a873860f65164e8adf7f7f4"
+      },
+      {
+        "commit_hash": "05fea52e3ed455fed6ef2f7dc16e0ae20d2b3a4f",
+        "author_time": "2025-03-08T15:44:41+09:00",
+        "timestamp": "2025-03-08T15:44:41+09:00",
+        "message": "feat(be): add assignmentProblem in getAssignmentSubmissions (#2508)",
+        "changed_file_count": "3",
+        "url": "https://github.com/skkuding/codedang/commit/05fea52e3ed455fed6ef2f7dc16e0ae20d2b3a4f"
+      },
+      {
+        "commit_hash": "dbaf2d9c28b34919a0ccdcd5eb0ca41182711be9",
+        "author_time": "2025-04-03T15:27:09Z",
+        "timestamp": "2025-04-04T00:27:09+09:00",
+        "message": "feat(be): implement getAssignmentSubmissionSummary (#2648)",
+        "changed_file_count": "7",
+        "url": "https://github.com/skkuding/codedang/commit/dbaf2d9c28b34919a0ccdcd5eb0ca41182711be9"
+      },
+      {
+        "commit_hash": "15c0b2c3c53c656dfc42d3fd2c5efb39d08e347e",
+        "author_time": "2025-04-04T07:56:25Z",
+        "timestamp": "2025-04-04T07:56:25Z",
+        "message": "feat(be): use isJudgeResultVisible as isHiddenTestcaseVisible (#2660)",
+        "changed_file_count": "6",
+        "url": "https://github.com/skkuding/codedang/commit/15c0b2c3c53c656dfc42d3fd2c5efb39d08e347e"
+      },
+      {
+        "commit_hash": "d90c51c0766bef9a345bb3a58db0c23d70b19152",
+        "author_time": "2025-05-08T23:27:32+09:00",
+        "timestamp": "2025-05-08T23:27:32+09:00",
+        "message": "feat(be): implement dueTime (#2733)",
+        "changed_file_count": "22",
+        "url": "https://github.com/skkuding/codedang/commit/d90c51c0766bef9a345bb3a58db0c23d70b19152"
+      },
+      {
+        "commit_hash": "df3506e0f646e6c1d8a924b8affc9b219cb5c156",
+        "author_time": "2025-08-17T20:02:49+09:00",
+        "timestamp": "2025-08-17T11:02:49Z",
+        "message": "fix(be): get others' problem submission info when accepted (#2980)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/df3506e0f646e6c1d8a924b8affc9b219cb5c156"
+      },
+      {
+        "commit_hash": "c4cb60c504954257854a78d335dd02f8bf2f068f",
+        "author_time": "2026-05-27T01:21:21+09:00",
+        "timestamp": "2026-05-26T16:21:21Z",
+        "message": "fix(be): bypass contest staff submission for not ongoing contest (#3583)",
+        "changed_file_count": "3",
+        "url": "https://github.com/skkuding/codedang/commit/c4cb60c504954257854a78d335dd02f8bf2f068f"
+      },
+      {
+        "commit_hash": "bd3979ccb28f23292246feb4fb0337db234cf461",
+        "author_time": "2026-08-15T14:34:19Z",
+        "timestamp": "2026-08-15T14:34:19Z",
+        "message": "feat(be): add group leader bypass to getSubmission (#3667)",
+        "changed_file_count": "2",
+        "url": "https://github.com/skkuding/codedang/commit/bd3979ccb28f23292246feb4fb0337db234cf461"
+      },
+      {
+        "commit_hash": "be28a2b9c4149eb5ece6d4a0432468030c548819",
+        "author_time": "2026-08-24T13:25:31Z",
+        "timestamp": "2026-08-24T13:25:31Z",
+        "message": "fix(be): handle contest submissions without judgeable testcases (#3669)",
+        "changed_file_count": "9",
+        "url": "https://github.com/skkuding/codedang/commit/be28a2b9c4149eb5ece6d4a0432468030c548819"
+      },
+      {
+        "commit_hash": "06e833739e0265ea291c114e3a01d93224695712",
+        "author_time": "2026-09-01T00:59:46Z",
+        "timestamp": "2026-09-01T00:59:46Z",
+        "message": "feat(be): implement block user API during ongoing contest (#3705)",
+        "changed_file_count": "14",
+        "url": "https://github.com/skkuding/codedang/commit/06e833739e0265ea291c114e3a01d93224695712"
+      }
+    ]
+  },
+  {
+    "category": "direct_with_repeated_cochange",
+    "pair": {
+      "comparison_id": "S041741",
+      "file_a": "apps/backend/apps/client/src/contest/contest.controller.ts",
+      "file_b": "apps/backend/apps/client/src/contest/contest.service.ts",
+      "submodule_a": "apps/client",
+      "submodule_b": "apps/client",
+      "original_pair_id": "P005215",
+      "count_a": 27,
+      "count_b": 75,
+      "cochange_count": 25,
+      "rate_b_given_a": 0.9259259259259259,
+      "rate_a_given_b": 0.3333333333333333,
+      "jaccard": 0.3246753246753247,
+      "static_status": "direct_module_reference_detected",
+      "static_a_to_b": 1,
+      "static_b_to_a": 0,
+      "a_imports_b": true,
+      "b_imports_a": false,
+      "a_reexports_b": false,
+      "b_reexports_a": false,
+      "static_edge_ids": "E00495",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": 1,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 18,
+      "count_b_lt20": 64,
+      "cochange_lt20": 17,
+      "rate_b_given_a_lt20": 0.9444444444444444,
+      "rate_a_given_b_lt20": 0.265625,
+      "jaccard_lt20": 0.26153846153846155,
+      "count_a_lt30": 22,
+      "count_b_lt30": 71,
+      "cochange_lt30": 21,
+      "rate_b_given_a_lt30": 0.9545454545454546,
+      "rate_a_given_b_lt30": 0.29577464788732394,
+      "jaccard_lt30": 0.2916666666666667,
+      "count_a_lt50": 23,
+      "count_b_lt50": 72,
+      "cochange_lt50": 22,
+      "rate_b_given_a_lt50": 0.9565217391304348,
+      "rate_a_given_b_lt50": 0.3055555555555556,
+      "jaccard_lt50": 0.3013698630136986,
+      "first_shared": "2024-03-06T03:03:16+09:00",
+      "last_shared": "2026-02-03T15:11:49Z"
+    },
+    "reference_evidence": [
+      {
+        "reference_id": "R000968",
+        "source_file": "apps/backend/apps/client/src/contest/contest.controller.ts",
+        "target_file": "apps/backend/apps/client/src/contest/contest.service.ts",
+        "module_specifier": "./contest.service",
+        "syntax_kind": "import_declaration",
+        "type_only": false,
+        "line": 23,
+        "column": 1,
+        "resolution_status": "internal_resolved",
+        "resolution_reason": "TypeScript module resolution using pinned backend tsconfig",
+        "source_text": "import { ContestService } from './contest.service'",
+        "source_url": "https://github.com/skkuding/codedang/blob/2c853ab7da91d0dcfc70505e529eeb25a47ac0be/apps/backend/apps/client/src/contest/contest.controller.ts#L23",
+        "target_is_barrel": false
+      }
+    ],
+    "shared_commits": [
+      {
+        "commit_hash": "8de3ae090f42b75e353ba1c94a03fc03c6387b9d",
+        "author_time": "2024-03-06T03:03:16+09:00",
+        "timestamp": "2024-03-06T03:03:16+09:00",
+        "message": "feat: move sources into apps folder (#1503)",
+        "changed_file_count": "1305",
+        "url": "https://github.com/skkuding/codedang/commit/8de3ae090f42b75e353ba1c94a03fc03c6387b9d"
+      },
+      {
+        "commit_hash": "337a26300c951402898a70e29f9b46e8e1e7ee85",
+        "author_time": "2024-07-16T15:43:41+09:00",
+        "timestamp": "2024-07-16T15:43:41+09:00",
+        "message": "feat(be): add invitation-code to contest (#1776)",
+        "changed_file_count": "17",
+        "url": "https://github.com/skkuding/codedang/commit/337a26300c951402898a70e29f9b46e8e1e7ee85"
+      },
+      {
+        "commit_hash": "9604cc1898a32ff4c4a2fbfb056e5378fad328c4",
+        "author_time": "2024-08-08T19:05:41+09:00",
+        "timestamp": "2024-08-08T19:05:41+09:00",
+        "message": "feat(be): return is-registered field together when get-finished-contests api is called (#1933)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/9604cc1898a32ff4c4a2fbfb056e5378fad328c4"
+      },
+      {
+        "commit_hash": "34e69004e1c8668cb66061beb5c636f683b671d6",
+        "author_time": "2025-01-12T12:36:06+09:00",
+        "timestamp": "2025-01-12T03:36:06Z",
+        "message": "chore(be): upgrade prisma to v6 and delete unneeded exception logics (#2283)",
+        "changed_file_count": "12",
+        "url": "https://github.com/skkuding/codedang/commit/34e69004e1c8668cb66061beb5c636f683b671d6"
+      },
+      {
+        "commit_hash": "0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af",
+        "author_time": "2025-01-26T22:04:16+09:00",
+        "timestamp": "2025-01-26T22:04:16+09:00",
+        "message": "refactor(be): client function parameter typing (#2193)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af"
+      },
+      {
+        "commit_hash": "5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0",
+        "author_time": "2025-01-28T10:13:16+09:00",
+        "timestamp": "2025-01-28T10:13:16+09:00",
+        "message": "feat(be): add logic for contest leaderboard (#2331)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0"
+      },
+      {
+        "commit_hash": "928a6526312971175ba513e546a87682a37f9d26",
+        "author_time": "2025-01-28T18:05:41+09:00",
+        "timestamp": "2025-01-28T18:05:41+09:00",
+        "message": "feat(be): implement api for contest main page (#2334)",
+        "changed_file_count": "14",
+        "url": "https://github.com/skkuding/codedang/commit/928a6526312971175ba513e546a87682a37f9d26"
+      },
+      {
+        "commit_hash": "17dcd35bbd3a1793d2a6de79d1833f5cb6af3880",
+        "author_time": "2025-02-14T19:56:42+09:00",
+        "timestamp": "2025-02-14T19:56:42+09:00",
+        "message": "chore(be): remove group from contest (#2354)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/17dcd35bbd3a1793d2a6de79d1833f5cb6af3880"
+      },
+      {
+        "commit_hash": "9a68cd309ac44d2a9bc0be1f931797f5d177a2d0",
+        "author_time": "2025-02-24T18:13:19+09:00",
+        "timestamp": "2025-02-24T18:13:19+09:00",
+        "message": "fix(be): add problem status and skiped problem records (#2379)",
+        "changed_file_count": "6",
+        "url": "https://github.com/skkuding/codedang/commit/9a68cd309ac44d2a9bc0be1f931797f5d177a2d0"
+      },
+      {
+        "commit_hash": "550a81f06cb3c30d679134309252a64f15a35a31",
+        "author_time": "2025-03-01T23:38:48+09:00",
+        "timestamp": "2025-03-01T23:38:48+09:00",
+        "message": "feat(be): permission editing (#2401)",
+        "changed_file_count": "37",
+        "url": "https://github.com/skkuding/codedang/commit/550a81f06cb3c30d679134309252a64f15a35a31"
+      },
+      {
+        "commit_hash": "25373869cba6d24188eab8798e729780bd738ff6",
+        "author_time": "2025-03-02T02:46:15+09:00",
+        "timestamp": "2025-03-02T02:46:15+09:00",
+        "message": "feat(be): contest management pannel api (#2458)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/25373869cba6d24188eab8798e729780bd738ff6"
+      },
+      {
+        "commit_hash": "9b52f5bf1cad36febc853afdaf4bdc109ca7a36d",
+        "author_time": "2025-05-25T17:59:58+09:00",
+        "timestamp": "2025-05-25T17:59:58+09:00",
+        "message": "chore(be): return user role to contest leaderboard (#2792)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/9b52f5bf1cad36febc853afdaf4bdc109ca7a36d"
+      },
+      {
+        "commit_hash": "54fa01eecc84baeb0e27143b3ac653b9a8bc6bd2",
+        "author_time": "2025-07-25T16:44:37+09:00",
+        "timestamp": "2025-07-25T16:44:37+09:00",
+        "message": "feat(be): contest qna (#2754)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/54fa01eecc84baeb0e27143b3ac653b9a8bc6bd2"
+      },
+      {
+        "commit_hash": "bc9cb4d1e933c7f9b387f9f2bf0000106292b5ba",
+        "author_time": "2025-08-02T15:41:59+09:00",
+        "timestamp": "2025-08-02T15:41:59+09:00",
+        "message": "feat(be): modify contest qna schema (#2904)",
+        "changed_file_count": "65",
+        "url": "https://github.com/skkuding/codedang/commit/bc9cb4d1e933c7f9b387f9f2bf0000106292b5ba"
+      },
+      {
+        "commit_hash": "483818e1ca33bdd3ca066bf7d0c4b931dbfdc47a",
+        "author_time": "2025-08-04T01:04:22+09:00",
+        "timestamp": "2025-08-04T01:04:22+09:00",
+        "message": "fix(be): revert modify contest qna schema (#2928)",
+        "changed_file_count": "65",
+        "url": "https://github.com/skkuding/codedang/commit/483818e1ca33bdd3ca066bf7d0c4b931dbfdc47a"
+      },
+      {
+        "commit_hash": "182369f487022906a0342c729e3dc397ee24334d",
+        "author_time": "2025-08-04T22:23:26+09:00",
+        "timestamp": "2025-08-04T13:23:26Z",
+        "message": "fix(be): rollback ContestQnA from reverted #2904 commit (#2930)",
+        "changed_file_count": "27",
+        "url": "https://github.com/skkuding/codedang/commit/182369f487022906a0342c729e3dc397ee24334d"
+      },
+      {
+        "commit_hash": "d9751492a75f3353e87378b479d97e4b807374e2",
+        "author_time": "2025-08-08T09:49:31+09:00",
+        "timestamp": "2025-08-08T00:49:31Z",
+        "message": "feat(be): modify isVisible schema and add deletion in qna (#2927)",
+        "changed_file_count": "25",
+        "url": "https://github.com/skkuding/codedang/commit/d9751492a75f3353e87378b479d97e4b807374e2"
+      },
+      {
+        "commit_hash": "6ad32f523f534ddbbf03800ca0b31751a8cea515",
+        "author_time": "2025-08-19T19:36:53+09:00",
+        "timestamp": "2025-08-19T10:36:53Z",
+        "message": "fix(be): change Request Body to Query in getContestQnAs (#3001)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/6ad32f523f534ddbbf03800ca0b31751a8cea515"
+      },
+      {
+        "commit_hash": "e77d1ed9e3763aac363ad1eae3d801f6dbf0406d",
+        "author_time": "2025-11-06T00:10:19+09:00",
+        "timestamp": "2025-11-05T15:10:19Z",
+        "message": "refactor(be): refactor contest (#3250)",
+        "changed_file_count": "28",
+        "url": "https://github.com/skkuding/codedang/commit/e77d1ed9e3763aac363ad1eae3d801f6dbf0406d"
+      },
+      {
+        "commit_hash": "6bcded146035527042467d1316e05882ca5626d3",
+        "author_time": "2025-11-06T16:36:28+09:00",
+        "timestamp": "2025-11-06T07:36:28Z",
+        "message": "chore(be): revert comment out get contest roles api (#3270)",
+        "changed_file_count": "7",
+        "url": "https://github.com/skkuding/codedang/commit/6bcded146035527042467d1316e05882ca5626d3"
+      },
+      {
+        "commit_hash": "cd58845e2eed5ac2dde018e523f2d4b33ce66310",
+        "author_time": "2025-11-16T16:05:08+09:00",
+        "timestamp": "2025-11-16T07:05:08Z",
+        "message": "feat(be): implement problem statistics (#3269)",
+        "changed_file_count": "11",
+        "url": "https://github.com/skkuding/codedang/commit/cd58845e2eed5ac2dde018e523f2d4b33ce66310"
+      },
+      {
+        "commit_hash": "705aa7350ac9bc48111841be550ab5f7bed76965",
+        "author_time": "2026-01-20T15:28:55+09:00",
+        "timestamp": "2026-01-20T06:28:55Z",
+        "message": "feat(be): contest problem statistics graph (#3298)",
+        "changed_file_count": "7",
+        "url": "https://github.com/skkuding/codedang/commit/705aa7350ac9bc48111841be550ab5f7bed76965"
+      },
+      {
+        "commit_hash": "ac4841b2e1cbf5f7fb3d14174d7bb9267d6a18cd",
+        "author_time": "2026-01-22T19:11:21+09:00",
+        "timestamp": "2026-01-22T10:11:21Z",
+        "message": "feat(be): implement contest statistics leaderboard (#3345)",
+        "changed_file_count": "7",
+        "url": "https://github.com/skkuding/codedang/commit/ac4841b2e1cbf5f7fb3d14174d7bb9267d6a18cd"
+      },
+      {
+        "commit_hash": "54ba19f6048a890da84e7b09a86997f30585b5f6",
+        "author_time": "2026-01-25T00:27:16+09:00",
+        "timestamp": "2026-01-24T15:27:16Z",
+        "message": "fix(be): handle statistics by problem when user null (#3371)",
+        "changed_file_count": "2",
+        "url": "https://github.com/skkuding/codedang/commit/54ba19f6048a890da84e7b09a86997f30585b5f6"
+      },
+      {
+        "commit_hash": "0829e6891544065376f114b9ce5ea96e4b110a8b",
+        "author_time": "2026-02-04T00:11:49+09:00",
+        "timestamp": "2026-02-03T15:11:49Z",
+        "message": "feat(be): implement contest users list and user statistics APIs (#3366)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/0829e6891544065376f114b9ce5ea96e4b110a8b"
+      }
+    ]
+  },
+  {
+    "category": "direct_with_repeated_cochange",
+    "pair": {
+      "comparison_id": "S047839",
+      "file_a": "apps/backend/apps/client/src/problem/problem.service.spec.ts",
+      "file_b": "apps/backend/apps/client/src/problem/problem.service.ts",
+      "submodule_a": "apps/client",
+      "submodule_b": "apps/client",
+      "original_pair_id": "P005222",
+      "count_a": 28,
+      "count_b": 36,
+      "cochange_count": 21,
+      "rate_b_given_a": 0.75,
+      "rate_a_given_b": 0.5833333333333334,
+      "jaccard": 0.4883720930232558,
+      "static_status": "direct_module_reference_detected",
+      "static_a_to_b": 1,
+      "static_b_to_a": 0,
+      "a_imports_b": true,
+      "b_imports_a": false,
+      "a_reexports_b": false,
+      "b_reexports_a": false,
+      "static_edge_ids": "E00587",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": 1,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 19,
+      "count_b_lt20": 29,
+      "cochange_lt20": 15,
+      "rate_b_given_a_lt20": 0.7894736842105263,
+      "rate_a_given_b_lt20": 0.5172413793103449,
+      "jaccard_lt20": 0.45454545454545453,
+      "count_a_lt30": 25,
+      "count_b_lt30": 32,
+      "cochange_lt30": 18,
+      "rate_b_given_a_lt30": 0.72,
+      "rate_a_given_b_lt30": 0.5625,
+      "jaccard_lt30": 0.46153846153846156,
+      "count_a_lt50": 25,
+      "count_b_lt50": 32,
+      "cochange_lt50": 18,
+      "rate_b_given_a_lt50": 0.72,
+      "rate_a_given_b_lt50": 0.5625,
+      "jaccard_lt50": 0.46153846153846156,
+      "first_shared": "2024-03-06T03:03:16+09:00",
+      "last_shared": "2025-10-22T17:04:50Z"
+    },
+    "reference_evidence": [
+      {
+        "reference_id": "R001171",
+        "source_file": "apps/backend/apps/client/src/problem/problem.service.spec.ts",
+        "target_file": "apps/backend/apps/client/src/problem/problem.service.ts",
+        "module_specifier": "./problem.service",
+        "syntax_kind": "import_declaration",
+        "type_only": false,
+        "line": 33,
+        "column": 1,
+        "resolution_status": "internal_resolved",
+        "resolution_reason": "TypeScript module resolution using pinned backend tsconfig",
+        "source_text": "import {\n  AssignmentProblemService,\n  ContestProblemService,\n  ProblemService,\n  WorkbookProblemService\n} from './problem.service'",
+        "source_url": "https://github.com/skkuding/codedang/blob/2c853ab7da91d0dcfc70505e529eeb25a47ac0be/apps/backend/apps/client/src/problem/problem.service.spec.ts#L33",
+        "target_is_barrel": false
+      }
+    ],
+    "shared_commits": [
+      {
+        "commit_hash": "8de3ae090f42b75e353ba1c94a03fc03c6387b9d",
+        "author_time": "2024-03-06T03:03:16+09:00",
+        "timestamp": "2024-03-06T03:03:16+09:00",
+        "message": "feat: move sources into apps folder (#1503)",
+        "changed_file_count": "1305",
+        "url": "https://github.com/skkuding/codedang/commit/8de3ae090f42b75e353ba1c94a03fc03c6387b9d"
+      },
+      {
+        "commit_hash": "650cab325d45179d35f38af627591ff6562cd80d",
+        "author_time": "2024-05-23T23:37:38+09:00",
+        "timestamp": "2024-05-23T23:37:38+09:00",
+        "message": "chore(be): standardize the return format of 'get' apis (#1507)",
+        "changed_file_count": "21",
+        "url": "https://github.com/skkuding/codedang/commit/650cab325d45179d35f38af627591ff6562cd80d"
+      },
+      {
+        "commit_hash": "dc14fd2f6c0910c89fd9362eee7c4954161523de",
+        "author_time": "2024-08-27T23:28:08+09:00",
+        "timestamp": "2024-08-27T23:28:08+09:00",
+        "message": "feat(be): add languages and hasPassed in getProblems (#2004)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/dc14fd2f6c0910c89fd9362eee7c4954161523de"
+      },
+      {
+        "commit_hash": "bf55e949fde68c728b31cbb62d0f8d3503ee992a",
+        "author_time": "2024-08-30T11:23:43+09:00",
+        "timestamp": "2024-08-30T11:23:43+09:00",
+        "message": "feat(be): add score, submissionTime info on ContestProblem api (#2036)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/bf55e949fde68c728b31cbb62d0f8d3503ee992a"
+      },
+      {
+        "commit_hash": "9dbb5df8ed44b1aca05e7d731122b1f2abdc09e7",
+        "author_time": "2024-09-05T16:40:54+09:00",
+        "timestamp": "2024-09-05T16:40:54+09:00",
+        "message": "feat(be): redact max-score, score when is-judge-result-visible of contest is false (#2071)",
+        "changed_file_count": "3",
+        "url": "https://github.com/skkuding/codedang/commit/9dbb5df8ed44b1aca05e7d731122b1f2abdc09e7"
+      },
+      {
+        "commit_hash": "e5ff0f18704cda4a454fa8fdb420efc14b22fd2a",
+        "author_time": "2024-10-01T16:13:35+09:00",
+        "timestamp": "2024-10-01T16:13:35+09:00",
+        "message": "refactor(be): improve client problem error handling logic (#2117)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/e5ff0f18704cda4a454fa8fdb420efc14b22fd2a"
+      },
+      {
+        "commit_hash": "0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af",
+        "author_time": "2025-01-26T22:04:16+09:00",
+        "timestamp": "2025-01-26T22:04:16+09:00",
+        "message": "refactor(be): client function parameter typing (#2193)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af"
+      },
+      {
+        "commit_hash": "d2f4bf160a840950c66566837bcfd9b65a2e97fc",
+        "author_time": "2025-01-26T23:45:11+09:00",
+        "timestamp": "2025-01-26T23:45:11+09:00",
+        "message": "feat(be): merge client problem repository into service (#2198)",
+        "changed_file_count": "13",
+        "url": "https://github.com/skkuding/codedang/commit/d2f4bf160a840950c66566837bcfd9b65a2e97fc"
+      },
+      {
+        "commit_hash": "f35df67920fb6f378e87830cd3f14c724e4a77da",
+        "author_time": "2025-02-01T11:59:22+09:00",
+        "timestamp": "2025-02-01T11:59:22+09:00",
+        "message": "feat(be): add assignment to problem&submission module (#2343)",
+        "changed_file_count": "86",
+        "url": "https://github.com/skkuding/codedang/commit/f35df67920fb6f378e87830cd3f14c724e4a77da"
+      },
+      {
+        "commit_hash": "73b0f6162bc51fc6fa3917e2c6ae813cea9b5b67",
+        "author_time": "2025-02-24T19:50:31+09:00",
+        "timestamp": "2025-02-24T19:50:31+09:00",
+        "message": "fix(be): modify logic to get contest problem (#2382)",
+        "changed_file_count": "6",
+        "url": "https://github.com/skkuding/codedang/commit/73b0f6162bc51fc6fa3917e2c6ae813cea9b5b67"
+      },
+      {
+        "commit_hash": "a38867d0131b8a5c501e6b407f38e0bf43850d30",
+        "author_time": "2025-02-26T19:19:43+09:00",
+        "timestamp": "2025-02-26T19:19:43+09:00",
+        "message": "feat(be): modify assignment permission and api (#2418)",
+        "changed_file_count": "29",
+        "url": "https://github.com/skkuding/codedang/commit/a38867d0131b8a5c501e6b407f38e0bf43850d30"
+      },
+      {
+        "commit_hash": "a3724cf86299a99b6a873860f65164e8adf7f7f4",
+        "author_time": "2025-02-27T14:08:56+09:00",
+        "timestamp": "2025-02-27T14:08:56+09:00",
+        "message": "feat(be): add sharedGroups to problem (#2421)",
+        "changed_file_count": "106",
+        "url": "https://github.com/skkuding/codedang/commit/a3724cf86299a99b6a873860f65164e8adf7f7f4"
+      },
+      {
+        "commit_hash": "9e404a3cd47e3f1574af055f371c36a8a359e205",
+        "author_time": "2025-02-28T14:59:19+09:00",
+        "timestamp": "2025-02-28T14:59:19+09:00",
+        "message": "feat(be): remove code-draft (#2422)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/9e404a3cd47e3f1574af055f371c36a8a359e205"
+      },
+      {
+        "commit_hash": "7b034dad43b227ad1a541599b5a6417354d39352",
+        "author_time": "2025-03-10T08:45:50+09:00",
+        "timestamp": "2025-03-10T08:45:50+09:00",
+        "message": "feat(be): ensure score related logic consistency (#2512)",
+        "changed_file_count": "12",
+        "url": "https://github.com/skkuding/codedang/commit/7b034dad43b227ad1a541599b5a6417354d39352"
+      },
+      {
+        "commit_hash": "320279421e488492b7cdc7af8e6702225a0237eb",
+        "author_time": "2025-03-10T12:49:27+09:00",
+        "timestamp": "2025-03-10T12:49:27+09:00",
+        "message": "feat(be): make and get problem update history (#2330)",
+        "changed_file_count": "14",
+        "url": "https://github.com/skkuding/codedang/commit/320279421e488492b7cdc7af8e6702225a0237eb"
+      },
+      {
+        "commit_hash": "d028e23a8920244412a5ea382bafe54cc744d4d7",
+        "author_time": "2025-03-16T17:34:05+09:00",
+        "timestamp": "2025-03-16T17:34:05+09:00",
+        "message": "feat(be): add problem update history on contest (#2529)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/d028e23a8920244412a5ea382bafe54cc744d4d7"
+      },
+      {
+        "commit_hash": "dde851ceb74a0f91df9a60e76675492e8206eb27",
+        "author_time": "2025-04-02T17:15:12+09:00",
+        "timestamp": "2025-04-02T17:15:12+09:00",
+        "message": "fix(be): add role validation for contest problem (#2636)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/dde851ceb74a0f91df9a60e76675492e8206eb27"
+      },
+      {
+        "commit_hash": "931b27b314fd05196a8e4d0fe63d74ef2a777c87",
+        "author_time": "2025-04-03T11:21:10Z",
+        "timestamp": "2025-04-03T20:21:10+09:00",
+        "message": "feat(be): replace cron job with inviteAllCourseMembersToAssignment (#2639)",
+        "changed_file_count": "14",
+        "url": "https://github.com/skkuding/codedang/commit/931b27b314fd05196a8e4d0fe63d74ef2a777c87"
+      },
+      {
+        "commit_hash": "15c0b2c3c53c656dfc42d3fd2c5efb39d08e347e",
+        "author_time": "2025-04-04T07:56:25Z",
+        "timestamp": "2025-04-04T07:56:25Z",
+        "message": "feat(be): use isJudgeResultVisible as isHiddenTestcaseVisible (#2660)",
+        "changed_file_count": "6",
+        "url": "https://github.com/skkuding/codedang/commit/15c0b2c3c53c656dfc42d3fd2c5efb39d08e347e"
+      },
+      {
+        "commit_hash": "2fc5a5d6b62ba8737e593475c6e358301e9f4c70",
+        "author_time": "2025-09-22T00:08:03+09:00",
+        "timestamp": "2025-09-21T15:08:03Z",
+        "message": "chore(be): add updateContentTime to problem (#3178)",
+        "changed_file_count": "13",
+        "url": "https://github.com/skkuding/codedang/commit/2fc5a5d6b62ba8737e593475c6e358301e9f4c70"
+      },
+      {
+        "commit_hash": "15745126a4aa903f7b09704468ea72e544b91abc",
+        "author_time": "2025-10-23T02:04:50+09:00",
+        "timestamp": "2025-10-22T17:04:50Z",
+        "message": "feat(be): add isUploadedByZip field to problem model (#3235)",
+        "changed_file_count": "15",
+        "url": "https://github.com/skkuding/codedang/commit/15745126a4aa903f7b09704468ea72e544b91abc"
+      }
+    ]
+  },
+  {
+    "category": "direct_with_repeated_cochange",
+    "pair": {
+      "comparison_id": "S050513",
+      "file_a": "apps/backend/apps/client/src/submission/submission.controller.ts",
+      "file_b": "apps/backend/apps/client/src/submission/submission.service.ts",
+      "submodule_a": "apps/client",
+      "submodule_b": "apps/client",
+      "original_pair_id": "P005235",
+      "count_a": 20,
+      "count_b": 63,
+      "cochange_count": 18,
+      "rate_b_given_a": 0.9,
+      "rate_a_given_b": 0.2857142857142857,
+      "jaccard": 0.27692307692307694,
+      "static_status": "direct_module_reference_detected",
+      "static_a_to_b": 1,
+      "static_b_to_a": 0,
+      "a_imports_b": true,
+      "b_imports_a": false,
+      "a_reexports_b": false,
+      "b_reexports_a": false,
+      "static_edge_ids": "E00638",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": 1,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 14,
+      "count_b_lt20": 48,
+      "cochange_lt20": 12,
+      "rate_b_given_a_lt20": 0.8571428571428571,
+      "rate_a_given_b_lt20": 0.25,
+      "jaccard_lt20": 0.24,
+      "count_a_lt30": 17,
+      "count_b_lt30": 58,
+      "cochange_lt30": 15,
+      "rate_b_given_a_lt30": 0.8823529411764706,
+      "rate_a_given_b_lt30": 0.25862068965517243,
+      "jaccard_lt30": 0.25,
+      "count_a_lt50": 17,
+      "count_b_lt50": 59,
+      "cochange_lt50": 15,
+      "rate_b_given_a_lt50": 0.8823529411764706,
+      "rate_a_given_b_lt50": 0.2542372881355932,
+      "jaccard_lt50": 0.2459016393442623,
+      "first_shared": "2024-03-06T03:03:16+09:00",
+      "last_shared": "2025-04-04T00:27:09+09:00"
+    },
+    "reference_evidence": [
+      {
+        "reference_id": "R001262",
+        "source_file": "apps/backend/apps/client/src/submission/submission.controller.ts",
+        "target_file": "apps/backend/apps/client/src/submission/submission.service.ts",
+        "module_specifier": "./submission.service",
+        "syntax_kind": "import_declaration",
+        "type_only": false,
+        "line": 23,
+        "column": 1,
+        "resolution_status": "internal_resolved",
+        "resolution_reason": "TypeScript module resolution using pinned backend tsconfig",
+        "source_text": "import { SubmissionService } from './submission.service'",
+        "source_url": "https://github.com/skkuding/codedang/blob/2c853ab7da91d0dcfc70505e529eeb25a47ac0be/apps/backend/apps/client/src/submission/submission.controller.ts#L23",
+        "target_is_barrel": false
+      }
+    ],
+    "shared_commits": [
+      {
+        "commit_hash": "8de3ae090f42b75e353ba1c94a03fc03c6387b9d",
+        "author_time": "2024-03-06T03:03:16+09:00",
+        "timestamp": "2024-03-06T03:03:16+09:00",
+        "message": "feat: move sources into apps folder (#1503)",
+        "changed_file_count": "1305",
+        "url": "https://github.com/skkuding/codedang/commit/8de3ae090f42b75e353ba1c94a03fc03c6387b9d"
+      },
+      {
+        "commit_hash": "936e543aff036b28ecd8ee0be60d8c096b6929f6",
+        "author_time": "2024-03-24T22:10:06+09:00",
+        "timestamp": "2024-03-24T22:10:06+09:00",
+        "message": "fix(be): integrate get-submission and get-contest-submission (#1589)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/936e543aff036b28ecd8ee0be60d8c096b6929f6"
+      },
+      {
+        "commit_hash": "3179115f0cfe2efc082613704b881018a58c32da",
+        "author_time": "2024-04-15T22:57:02+09:00",
+        "timestamp": "2024-04-15T22:57:02+09:00",
+        "message": "fix(be): make admin to get all contest submissions (#1651)",
+        "changed_file_count": "3",
+        "url": "https://github.com/skkuding/codedang/commit/3179115f0cfe2efc082613704b881018a58c32da"
+      },
+      {
+        "commit_hash": "07af7ea93b98640b1b3cfe383502dddf4cdfdb06",
+        "author_time": "2024-04-16T00:28:02+09:00",
+        "timestamp": "2024-04-16T00:28:02+09:00",
+        "message": "fix(be): make admin to get all contest submissions (#1652)",
+        "changed_file_count": "3",
+        "url": "https://github.com/skkuding/codedang/commit/07af7ea93b98640b1b3cfe383502dddf4cdfdb06"
+      },
+      {
+        "commit_hash": "37655b1cea7fa0aaab2859427119e61f427e2af5",
+        "author_time": "2024-07-08T14:21:34+09:00",
+        "timestamp": "2024-07-08T14:21:34+09:00",
+        "message": "feat(be): change permission for submission detail (#1717)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/37655b1cea7fa0aaab2859427119e61f427e2af5"
+      },
+      {
+        "commit_hash": "9cdf481375fdb90e6bcaf6e149c7253747cff21a",
+        "author_time": "2024-08-08T18:54:14+09:00",
+        "timestamp": "2024-08-08T18:54:14+09:00",
+        "message": "feat(be): log userIp when submission for detect cheating (#1866)",
+        "changed_file_count": "6",
+        "url": "https://github.com/skkuding/codedang/commit/9cdf481375fdb90e6bcaf6e149c7253747cff21a"
+      },
+      {
+        "commit_hash": "7eb89655b93c58de828b94ae94e31e192c4fef05",
+        "author_time": "2024-08-18T22:17:05+09:00",
+        "timestamp": "2024-08-18T22:17:05+09:00",
+        "message": "refactor(be): submission module (#1872)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/7eb89655b93c58de828b94ae94e31e192c4fef05"
+      },
+      {
+        "commit_hash": "471fe4374e6773786d64f5777bc4d1c09ffc9369",
+        "author_time": "2024-09-13T12:39:08+09:00",
+        "timestamp": "2024-09-13T12:39:08+09:00",
+        "message": "feat(be): implements test api (#2053)",
+        "changed_file_count": "22",
+        "url": "https://github.com/skkuding/codedang/commit/471fe4374e6773786d64f5777bc4d1c09ffc9369"
+      },
+      {
+        "commit_hash": "46e932217d38ae2590769ceb3d503527f5567bdb",
+        "author_time": "2024-10-01T15:34:22+09:00",
+        "timestamp": "2024-10-01T15:34:22+09:00",
+        "message": "refactor(be): improve client submission module error handling logic (#2118)",
+        "changed_file_count": "3",
+        "url": "https://github.com/skkuding/codedang/commit/46e932217d38ae2590769ceb3d503527f5567bdb"
+      },
+      {
+        "commit_hash": "ae6c04b3972e9a9f5600660b5daf373015a026be",
+        "author_time": "2024-11-13T16:25:47+09:00",
+        "timestamp": "2024-11-13T16:25:47+09:00",
+        "message": "docs(be): add jsdoc comment on client problem, submission module (#2199)",
+        "changed_file_count": "3",
+        "url": "https://github.com/skkuding/codedang/commit/ae6c04b3972e9a9f5600660b5daf373015a026be"
+      },
+      {
+        "commit_hash": "ef27c189cea8c6e639ce5012dc9232d55618c1ec",
+        "author_time": "2024-11-13T23:07:41+09:00",
+        "timestamp": "2024-11-13T23:07:41+09:00",
+        "message": "feat(iris): handle user-testcase messages (#2179)",
+        "changed_file_count": "14",
+        "url": "https://github.com/skkuding/codedang/commit/ef27c189cea8c6e639ce5012dc9232d55618c1ec"
+      },
+      {
+        "commit_hash": "0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af",
+        "author_time": "2025-01-26T22:04:16+09:00",
+        "timestamp": "2025-01-26T22:04:16+09:00",
+        "message": "refactor(be): client function parameter typing (#2193)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af"
+      },
+      {
+        "commit_hash": "f35df67920fb6f378e87830cd3f14c724e4a77da",
+        "author_time": "2025-02-01T11:59:22+09:00",
+        "timestamp": "2025-02-01T11:59:22+09:00",
+        "message": "feat(be): add assignment to problem&submission module (#2343)",
+        "changed_file_count": "86",
+        "url": "https://github.com/skkuding/codedang/commit/f35df67920fb6f378e87830cd3f14c724e4a77da"
+      },
+      {
+        "commit_hash": "db1c374b4c5cb714b210123c16ef3cdefd468a9f",
+        "author_time": "2025-02-04T11:58:37+09:00",
+        "timestamp": "2025-02-04T11:58:37+09:00",
+        "message": "feat(be): log test submission data in db (#2316)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/db1c374b4c5cb714b210123c16ef3cdefd468a9f"
+      },
+      {
+        "commit_hash": "17dcd35bbd3a1793d2a6de79d1833f5cb6af3880",
+        "author_time": "2025-02-14T19:56:42+09:00",
+        "timestamp": "2025-02-14T19:56:42+09:00",
+        "message": "chore(be): remove group from contest (#2354)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/17dcd35bbd3a1793d2a6de79d1833f5cb6af3880"
+      },
+      {
+        "commit_hash": "a3724cf86299a99b6a873860f65164e8adf7f7f4",
+        "author_time": "2025-02-27T14:08:56+09:00",
+        "timestamp": "2025-02-27T14:08:56+09:00",
+        "message": "feat(be): add sharedGroups to problem (#2421)",
+        "changed_file_count": "106",
+        "url": "https://github.com/skkuding/codedang/commit/a3724cf86299a99b6a873860f65164e8adf7f7f4"
+      },
+      {
+        "commit_hash": "baeacd9f53112e5aa1b02b90eaf7ecbdb4ddac88",
+        "author_time": "2025-03-06T03:28:21+09:00",
+        "timestamp": "2025-03-06T03:28:21+09:00",
+        "message": "feat(be): add client getLatestAssignmentProblemSubmission (#2497)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/baeacd9f53112e5aa1b02b90eaf7ecbdb4ddac88"
+      },
+      {
+        "commit_hash": "dbaf2d9c28b34919a0ccdcd5eb0ca41182711be9",
+        "author_time": "2025-04-03T15:27:09Z",
+        "timestamp": "2025-04-04T00:27:09+09:00",
+        "message": "feat(be): implement getAssignmentSubmissionSummary (#2648)",
+        "changed_file_count": "7",
+        "url": "https://github.com/skkuding/codedang/commit/dbaf2d9c28b34919a0ccdcd5eb0ca41182711be9"
+      }
+    ]
+  },
+  {
+    "category": "direct_with_repeated_cochange",
+    "pair": {
+      "comparison_id": "S034672",
+      "file_a": "apps/backend/apps/admin/src/submission/submission.resolver.ts",
+      "file_b": "apps/backend/apps/admin/src/submission/submission.service.ts",
+      "submodule_a": "apps/admin",
+      "submodule_b": "apps/admin",
+      "original_pair_id": "P005246",
+      "count_a": 19,
+      "count_b": 33,
+      "cochange_count": 16,
+      "rate_b_given_a": 0.8421052631578947,
+      "rate_a_given_b": 0.48484848484848486,
+      "jaccard": 0.4444444444444444,
+      "static_status": "direct_module_reference_detected",
+      "static_a_to_b": 1,
+      "static_b_to_a": null,
+      "a_imports_b": true,
+      "b_imports_a": null,
+      "a_reexports_b": null,
+      "b_reexports_a": null,
+      "static_edge_ids": "E00354",
+      "a_reference_coverage": "incomplete",
+      "b_reference_coverage": "incomplete",
+      "a_to_b_graph_hops": 1,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 14,
+      "count_b_lt20": 25,
+      "cochange_lt20": 12,
+      "rate_b_given_a_lt20": 0.8571428571428571,
+      "rate_a_given_b_lt20": 0.48,
+      "jaccard_lt20": 0.4444444444444444,
+      "count_a_lt30": 15,
+      "count_b_lt30": 27,
+      "cochange_lt30": 13,
+      "rate_b_given_a_lt30": 0.8666666666666667,
+      "rate_a_given_b_lt30": 0.48148148148148145,
+      "jaccard_lt30": 0.4482758620689655,
+      "count_a_lt50": 17,
+      "count_b_lt50": 28,
+      "cochange_lt50": 14,
+      "rate_b_given_a_lt50": 0.8235294117647058,
+      "rate_a_given_b_lt50": 0.5,
+      "jaccard_lt50": 0.45161290322580644,
+      "first_shared": "2024-08-19T23:45:39+09:00",
+      "last_shared": "2026-02-23T14:03:52Z"
+    },
+    "reference_evidence": [
+      {
+        "reference_id": "R000705",
+        "source_file": "apps/backend/apps/admin/src/submission/submission.resolver.ts",
+        "target_file": "apps/backend/apps/admin/src/submission/submission.service.ts",
+        "module_specifier": "./submission.service",
+        "syntax_kind": "import_declaration",
+        "type_only": false,
+        "line": 30,
+        "column": 1,
+        "resolution_status": "internal_resolved",
+        "resolution_reason": "TypeScript module resolution using pinned backend tsconfig",
+        "source_text": "import { SubmissionService } from './submission.service'",
+        "source_url": "https://github.com/skkuding/codedang/blob/2c853ab7da91d0dcfc70505e529eeb25a47ac0be/apps/backend/apps/admin/src/submission/submission.resolver.ts#L30",
+        "target_is_barrel": false
+      }
+    ],
+    "shared_commits": [
+      {
+        "commit_hash": "46525d89875dffa174aa9aa17c6d42656f8d6fca",
+        "author_time": "2024-08-19T23:45:39+09:00",
+        "timestamp": "2024-08-19T23:45:39+09:00",
+        "message": "feat(be): add admin submission module (#1924)",
+        "changed_file_count": "7",
+        "url": "https://github.com/skkuding/codedang/commit/46525d89875dffa174aa9aa17c6d42656f8d6fca"
+      },
+      {
+        "commit_hash": "4130f606ae0c206b644ce3b504626abfeaf484b4",
+        "author_time": "2024-09-15T01:09:41+09:00",
+        "timestamp": "2024-09-15T01:09:41+09:00",
+        "message": "feat(be): add admin get submission by id api (#2087)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/4130f606ae0c206b644ce3b504626abfeaf484b4"
+      },
+      {
+        "commit_hash": "4595bb6992c2a5663137b52244449faad7dc321a",
+        "author_time": "2025-01-22T21:16:27+09:00",
+        "timestamp": "2025-01-22T21:16:27+09:00",
+        "message": "feat(be): apply sorting on admin get-contest-submissions api (#2183)",
+        "changed_file_count": "6",
+        "url": "https://github.com/skkuding/codedang/commit/4595bb6992c2a5663137b52244449faad7dc321a"
+      },
+      {
+        "commit_hash": "4f8460bf2e07c8c68266441a91e09c65f32c483e",
+        "author_time": "2025-01-31T22:54:15+09:00",
+        "timestamp": "2025-01-31T22:54:15+09:00",
+        "message": "feat(be): add get-submissions in admin submission model (#2335)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/4f8460bf2e07c8c68266441a91e09c65f32c483e"
+      },
+      {
+        "commit_hash": "f35df67920fb6f378e87830cd3f14c724e4a77da",
+        "author_time": "2025-02-01T11:59:22+09:00",
+        "timestamp": "2025-02-01T11:59:22+09:00",
+        "message": "feat(be): add assignment to problem&submission module (#2343)",
+        "changed_file_count": "86",
+        "url": "https://github.com/skkuding/codedang/commit/f35df67920fb6f378e87830cd3f14c724e4a77da"
+      },
+      {
+        "commit_hash": "a3724cf86299a99b6a873860f65164e8adf7f7f4",
+        "author_time": "2025-02-27T14:08:56+09:00",
+        "timestamp": "2025-02-27T14:08:56+09:00",
+        "message": "feat(be): add sharedGroups to problem (#2421)",
+        "changed_file_count": "106",
+        "url": "https://github.com/skkuding/codedang/commit/a3724cf86299a99b6a873860f65164e8adf7f7f4"
+      },
+      {
+        "commit_hash": "db9be05f2547665b39bb8038c16956107f1299e7",
+        "author_time": "2025-02-28T00:14:01+09:00",
+        "timestamp": "2025-02-27T15:14:01Z",
+        "message": "feat(be): get assignment submission by user id (#2437)",
+        "changed_file_count": "3",
+        "url": "https://github.com/skkuding/codedang/commit/db9be05f2547665b39bb8038c16956107f1299e7"
+      },
+      {
+        "commit_hash": "0a7a9fb1764ebe14e419eb212f1b6273b6d94cc7",
+        "author_time": "2025-03-03T22:39:53+09:00",
+        "timestamp": "2025-03-03T22:39:53+09:00",
+        "message": "feat(be): fix grade related functions (#2471)",
+        "changed_file_count": "6",
+        "url": "https://github.com/skkuding/codedang/commit/0a7a9fb1764ebe14e419eb212f1b6273b6d94cc7"
+      },
+      {
+        "commit_hash": "09bcfc96b8750981aa5950dd5eb89e254339e143",
+        "author_time": "2025-03-30T20:30:22+09:00",
+        "timestamp": "2025-03-30T20:30:22+09:00",
+        "message": "fix(be): contest roles guard bug (#2610)",
+        "changed_file_count": "31",
+        "url": "https://github.com/skkuding/codedang/commit/09bcfc96b8750981aa5950dd5eb89e254339e143"
+      },
+      {
+        "commit_hash": "95423f01bd6e598ed798b8059a65a3601cf5a4e6",
+        "author_time": "2025-04-04T14:43:08+09:00",
+        "timestamp": "2025-04-04T14:43:08+09:00",
+        "message": "feat(be): implement function for downloading source code (#2613)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/95423f01bd6e598ed798b8059a65a3601cf5a4e6"
+      },
+      {
+        "commit_hash": "844b4f657b2dd409b878e8354cef695b1c31b83d",
+        "author_time": "2025-04-14T11:20:08Z",
+        "timestamp": "2025-04-14T11:20:08Z",
+        "message": "fix(be): fix permission issues on getSubmission (#2701)",
+        "changed_file_count": "2",
+        "url": "https://github.com/skkuding/codedang/commit/844b4f657b2dd409b878e8354cef695b1c31b83d"
+      },
+      {
+        "commit_hash": "d5d79abf2a8d00514cb898447830a0ac0db132b6",
+        "author_time": "2025-08-13T14:11:09+09:00",
+        "timestamp": "2025-08-13T14:11:09+09:00",
+        "message": "feat(be): impl importing assignment testcase result per student (#2959)",
+        "changed_file_count": "11",
+        "url": "https://github.com/skkuding/codedang/commit/d5d79abf2a8d00514cb898447830a0ac0db132b6"
+      },
+      {
+        "commit_hash": "2e2a0a305f349e64769326fe0a90a9d0b3064335",
+        "author_time": "2025-08-29T20:58:26+09:00",
+        "timestamp": "2025-08-29T11:58:26Z",
+        "message": "fix(be): disable admin guard instead filter submissions with managing groups and contests (#3013)",
+        "changed_file_count": "3",
+        "url": "https://github.com/skkuding/codedang/commit/2e2a0a305f349e64769326fe0a90a9d0b3064335"
+      },
+      {
+        "commit_hash": "5f98b77fe0bc04c329f63671a5b8f98588e5fc0a",
+        "author_time": "2025-10-12T20:08:05+09:00",
+        "timestamp": "2025-10-12T11:08:05Z",
+        "message": "feat(be): implements rejudging (#3201)",
+        "changed_file_count": "22",
+        "url": "https://github.com/skkuding/codedang/commit/5f98b77fe0bc04c329f63671a5b8f98588e5fc0a"
+      },
+      {
+        "commit_hash": "168673098b47b697609a615840d97c4f2a464d13",
+        "author_time": "2025-11-24T13:35:57+09:00",
+        "timestamp": "2025-11-24T04:35:57Z",
+        "message": "feat(be): add getSubmissionResult query (#3292)",
+        "changed_file_count": "6",
+        "url": "https://github.com/skkuding/codedang/commit/168673098b47b697609a615840d97c4f2a464d13"
+      },
+      {
+        "commit_hash": "f7f6847c5747b2179a5a134240751476ee9f5602",
+        "author_time": "2026-02-23T23:03:52+09:00",
+        "timestamp": "2026-02-23T14:03:52Z",
+        "message": "fix(be): expand plagiarism check api (#3446)",
+        "changed_file_count": "13",
+        "url": "https://github.com/skkuding/codedang/commit/f7f6847c5747b2179a5a134240751476ee9f5602"
+      }
+    ]
+  },
+  {
+    "category": "no_direct_reference_with_repeated_cochange",
+    "pair": {
+      "comparison_id": "S042417",
+      "file_a": "apps/backend/apps/client/src/contest/contest.service.ts",
+      "file_b": "apps/backend/prisma/seed.ts",
+      "submodule_a": "apps/client",
+      "submodule_b": "prisma/seed.ts",
+      "original_pair_id": "P005216",
+      "count_a": 75,
+      "count_b": 68,
+      "cochange_count": 25,
+      "rate_b_given_a": 0.3333333333333333,
+      "rate_a_given_b": 0.36764705882352944,
+      "jaccard": 0.211864406779661,
+      "static_status": "no_direct_reference_detected_in_analyzed_scope",
+      "static_a_to_b": 0,
+      "static_b_to_a": 0,
+      "a_imports_b": false,
+      "b_imports_a": false,
+      "a_reexports_b": false,
+      "b_reexports_a": false,
+      "static_edge_ids": "",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": null,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 64,
+      "count_b_lt20": 41,
+      "cochange_lt20": 17,
+      "rate_b_given_a_lt20": 0.265625,
+      "rate_a_given_b_lt20": 0.4146341463414634,
+      "jaccard_lt20": 0.19318181818181818,
+      "count_a_lt30": 71,
+      "count_b_lt30": 52,
+      "cochange_lt30": 21,
+      "rate_b_given_a_lt30": 0.29577464788732394,
+      "rate_a_given_b_lt30": 0.40384615384615385,
+      "jaccard_lt30": 0.20588235294117646,
+      "count_a_lt50": 72,
+      "count_b_lt50": 55,
+      "cochange_lt50": 22,
+      "rate_b_given_a_lt50": 0.3055555555555556,
+      "rate_a_given_b_lt50": 0.4,
+      "jaccard_lt50": 0.20952380952380953,
+      "first_shared": "2024-03-06T03:03:16+09:00",
+      "last_shared": "2026-09-01T00:59:46Z"
+    },
+    "reference_evidence": [],
+    "shared_commits": [
+      {
+        "commit_hash": "8de3ae090f42b75e353ba1c94a03fc03c6387b9d",
+        "author_time": "2024-03-06T03:03:16+09:00",
+        "timestamp": "2024-03-06T03:03:16+09:00",
+        "message": "feat: move sources into apps folder (#1503)",
+        "changed_file_count": "1305",
+        "url": "https://github.com/skkuding/codedang/commit/8de3ae090f42b75e353ba1c94a03fc03c6387b9d"
+      },
+      {
+        "commit_hash": "8e311e5153c7df369bba2ec6e1974c72ae8aa5bf",
+        "author_time": "2024-03-26T01:52:04+09:00",
+        "timestamp": "2024-03-26T01:52:04+09:00",
+        "message": "feat(be): change contest config nullability (#1528)",
+        "changed_file_count": "15",
+        "url": "https://github.com/skkuding/codedang/commit/8e311e5153c7df369bba2ec6e1974c72ae8aa5bf"
+      },
+      {
+        "commit_hash": "337a26300c951402898a70e29f9b46e8e1e7ee85",
+        "author_time": "2024-07-16T15:43:41+09:00",
+        "timestamp": "2024-07-16T15:43:41+09:00",
+        "message": "feat(be): add invitation-code to contest (#1776)",
+        "changed_file_count": "17",
+        "url": "https://github.com/skkuding/codedang/commit/337a26300c951402898a70e29f9b46e8e1e7ee85"
+      },
+      {
+        "commit_hash": "eaa605cd67cedbb6ccf989f44416a9562c1ed1a0",
+        "author_time": "2025-01-26T19:59:02+09:00",
+        "timestamp": "2025-01-26T19:59:02+09:00",
+        "message": "feat(be): create api for contest overview page (#2325)",
+        "changed_file_count": "9",
+        "url": "https://github.com/skkuding/codedang/commit/eaa605cd67cedbb6ccf989f44416a9562c1ed1a0"
+      },
+      {
+        "commit_hash": "5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0",
+        "author_time": "2025-01-28T10:13:16+09:00",
+        "timestamp": "2025-01-28T10:13:16+09:00",
+        "message": "feat(be): add logic for contest leaderboard (#2331)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0"
+      },
+      {
+        "commit_hash": "17dcd35bbd3a1793d2a6de79d1833f5cb6af3880",
+        "author_time": "2025-02-14T19:56:42+09:00",
+        "timestamp": "2025-02-14T19:56:42+09:00",
+        "message": "chore(be): remove group from contest (#2354)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/17dcd35bbd3a1793d2a6de79d1833f5cb6af3880"
+      },
+      {
+        "commit_hash": "a85e3f66d9b0d28bd53ac95b48a6fdcf208f2a84",
+        "author_time": "2025-02-28T20:33:07+09:00",
+        "timestamp": "2025-02-28T20:33:07+09:00",
+        "message": "fix(be): remove isRankVisible and isVisible in contest (#2444)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/a85e3f66d9b0d28bd53ac95b48a6fdcf208f2a84"
+      },
+      {
+        "commit_hash": "654add859f8d76380deeb0ebe7b1f1d386dc91ee",
+        "author_time": "2025-02-28T22:03:56+09:00",
+        "timestamp": "2025-02-28T22:03:56+09:00",
+        "message": "fix(be): revert remove isRankVisible and isVisible in contest (#2451)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/654add859f8d76380deeb0ebe7b1f1d386dc91ee"
+      },
+      {
+        "commit_hash": "550a81f06cb3c30d679134309252a64f15a35a31",
+        "author_time": "2025-03-01T23:38:48+09:00",
+        "timestamp": "2025-03-01T23:38:48+09:00",
+        "message": "feat(be): permission editing (#2401)",
+        "changed_file_count": "37",
+        "url": "https://github.com/skkuding/codedang/commit/550a81f06cb3c30d679134309252a64f15a35a31"
+      },
+      {
+        "commit_hash": "06fc52dd4ca101b8eb4023b6267a20856ba0a66d",
+        "author_time": "2025-03-03T13:16:28+09:00",
+        "timestamp": "2025-03-03T13:16:28+09:00",
+        "message": "feat(be): change contest summary to json and modify create and update contest (#2468)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/06fc52dd4ca101b8eb4023b6267a20856ba0a66d"
+      },
+      {
+        "commit_hash": "068e89c62eb3c46d9a65f05aac8891225ff6aae2",
+        "author_time": "2025-03-24T21:07:42+09:00",
+        "timestamp": "2025-03-24T21:07:42+09:00",
+        "message": "fix(be): remove legacy column from contest (#2574)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/068e89c62eb3c46d9a65f05aac8891225ff6aae2"
+      },
+      {
+        "commit_hash": "dde851ceb74a0f91df9a60e76675492e8206eb27",
+        "author_time": "2025-04-02T17:15:12+09:00",
+        "timestamp": "2025-04-02T17:15:12+09:00",
+        "message": "fix(be): add role validation for contest problem (#2636)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/dde851ceb74a0f91df9a60e76675492e8206eb27"
+      },
+      {
+        "commit_hash": "4588373fa9917e6eb7d7cc43e5f1c46848a99b96",
+        "author_time": "2025-07-17T18:54:24+09:00",
+        "timestamp": "2025-07-17T18:54:24+09:00",
+        "message": "feat(be): add contest register due time (#2861)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/4588373fa9917e6eb7d7cc43e5f1c46848a99b96"
+      },
+      {
+        "commit_hash": "54fa01eecc84baeb0e27143b3ac653b9a8bc6bd2",
+        "author_time": "2025-07-25T16:44:37+09:00",
+        "timestamp": "2025-07-25T16:44:37+09:00",
+        "message": "feat(be): contest qna (#2754)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/54fa01eecc84baeb0e27143b3ac653b9a8bc6bd2"
+      },
+      {
+        "commit_hash": "bc9cb4d1e933c7f9b387f9f2bf0000106292b5ba",
+        "author_time": "2025-08-02T15:41:59+09:00",
+        "timestamp": "2025-08-02T15:41:59+09:00",
+        "message": "feat(be): modify contest qna schema (#2904)",
+        "changed_file_count": "65",
+        "url": "https://github.com/skkuding/codedang/commit/bc9cb4d1e933c7f9b387f9f2bf0000106292b5ba"
+      },
+      {
+        "commit_hash": "483818e1ca33bdd3ca066bf7d0c4b931dbfdc47a",
+        "author_time": "2025-08-04T01:04:22+09:00",
+        "timestamp": "2025-08-04T01:04:22+09:00",
+        "message": "fix(be): revert modify contest qna schema (#2928)",
+        "changed_file_count": "65",
+        "url": "https://github.com/skkuding/codedang/commit/483818e1ca33bdd3ca066bf7d0c4b931dbfdc47a"
+      },
+      {
+        "commit_hash": "182369f487022906a0342c729e3dc397ee24334d",
+        "author_time": "2025-08-04T22:23:26+09:00",
+        "timestamp": "2025-08-04T13:23:26Z",
+        "message": "fix(be): rollback ContestQnA from reverted #2904 commit (#2930)",
+        "changed_file_count": "27",
+        "url": "https://github.com/skkuding/codedang/commit/182369f487022906a0342c729e3dc397ee24334d"
+      },
+      {
+        "commit_hash": "d9751492a75f3353e87378b479d97e4b807374e2",
+        "author_time": "2025-08-08T09:49:31+09:00",
+        "timestamp": "2025-08-08T00:49:31Z",
+        "message": "feat(be): modify isVisible schema and add deletion in qna (#2927)",
+        "changed_file_count": "25",
+        "url": "https://github.com/skkuding/codedang/commit/d9751492a75f3353e87378b479d97e4b807374e2"
+      },
+      {
+        "commit_hash": "705aa7350ac9bc48111841be550ab5f7bed76965",
+        "author_time": "2026-01-20T15:28:55+09:00",
+        "timestamp": "2026-01-20T06:28:55Z",
+        "message": "feat(be): contest problem statistics graph (#3298)",
+        "changed_file_count": "7",
+        "url": "https://github.com/skkuding/codedang/commit/705aa7350ac9bc48111841be550ab5f7bed76965"
+      },
+      {
+        "commit_hash": "ac4841b2e1cbf5f7fb3d14174d7bb9267d6a18cd",
+        "author_time": "2026-01-22T19:11:21+09:00",
+        "timestamp": "2026-01-22T10:11:21Z",
+        "message": "feat(be): implement contest statistics leaderboard (#3345)",
+        "changed_file_count": "7",
+        "url": "https://github.com/skkuding/codedang/commit/ac4841b2e1cbf5f7fb3d14174d7bb9267d6a18cd"
+      },
+      {
+        "commit_hash": "4c8ad33f14e2f0c1cb9f1278e67856a3e80a0451",
+        "author_time": "2026-01-31T01:11:48+09:00",
+        "timestamp": "2026-01-30T16:11:48Z",
+        "message": "chore(be): fix contest problem stats seed (#3389)",
+        "changed_file_count": "2",
+        "url": "https://github.com/skkuding/codedang/commit/4c8ad33f14e2f0c1cb9f1278e67856a3e80a0451"
+      },
+      {
+        "commit_hash": "5f2323c54964f8f7b7be111aedc843518385963a",
+        "author_time": "2026-02-01T14:19:54+09:00",
+        "timestamp": "2026-02-01T05:19:54Z",
+        "message": "fix(be): contest problem stats consistency (#3393)",
+        "changed_file_count": "2",
+        "url": "https://github.com/skkuding/codedang/commit/5f2323c54964f8f7b7be111aedc843518385963a"
+      },
+      {
+        "commit_hash": "0829e6891544065376f114b9ce5ea96e4b110a8b",
+        "author_time": "2026-02-04T00:11:49+09:00",
+        "timestamp": "2026-02-03T15:11:49Z",
+        "message": "feat(be): implement contest users list and user statistics APIs (#3366)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/0829e6891544065376f114b9ce5ea96e4b110a8b"
+      },
+      {
+        "commit_hash": "547a4d9a9d09193fb2c9832ced9025a62a8cf3c7",
+        "author_time": "2026-05-06T17:17:43+09:00",
+        "timestamp": "2026-05-06T08:17:43Z",
+        "message": "fix(be): fix contest leaderboard ranking malfunction (#3419)",
+        "changed_file_count": "3",
+        "url": "https://github.com/skkuding/codedang/commit/547a4d9a9d09193fb2c9832ced9025a62a8cf3c7"
+      },
+      {
+        "commit_hash": "06e833739e0265ea291c114e3a01d93224695712",
+        "author_time": "2026-09-01T00:59:46Z",
+        "timestamp": "2026-09-01T00:59:46Z",
+        "message": "feat(be): implement block user API during ongoing contest (#3705)",
+        "changed_file_count": "14",
+        "url": "https://github.com/skkuding/codedang/commit/06e833739e0265ea291c114e3a01d93224695712"
+      }
+    ]
+  },
+  {
+    "category": "no_direct_reference_with_repeated_cochange",
+    "pair": {
+      "comparison_id": "S050403",
+      "file_a": "apps/backend/apps/client/src/submission/submission-sub.service.ts",
+      "file_b": "apps/backend/apps/client/src/submission/submission.service.ts",
+      "submodule_a": "apps/client",
+      "submodule_b": "apps/client",
+      "original_pair_id": "P005242",
+      "count_a": 47,
+      "count_b": 63,
+      "cochange_count": 15,
+      "rate_b_given_a": 0.3191489361702128,
+      "rate_a_given_b": 0.23809523809523808,
+      "jaccard": 0.15789473684210525,
+      "static_status": "no_direct_reference_detected_in_analyzed_scope",
+      "static_a_to_b": 0,
+      "static_b_to_a": 0,
+      "a_imports_b": false,
+      "b_imports_a": false,
+      "a_reexports_b": false,
+      "b_reexports_a": false,
+      "static_edge_ids": "",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": null,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 36,
+      "count_b_lt20": 48,
+      "cochange_lt20": 11,
+      "rate_b_given_a_lt20": 0.3055555555555556,
+      "rate_a_given_b_lt20": 0.22916666666666666,
+      "jaccard_lt20": 0.1506849315068493,
+      "count_a_lt30": 42,
+      "count_b_lt30": 58,
+      "cochange_lt30": 14,
+      "rate_b_given_a_lt30": 0.3333333333333333,
+      "rate_a_given_b_lt30": 0.2413793103448276,
+      "jaccard_lt30": 0.16279069767441862,
+      "count_a_lt50": 42,
+      "count_b_lt50": 59,
+      "cochange_lt50": 14,
+      "rate_b_given_a_lt50": 0.3333333333333333,
+      "rate_a_given_b_lt50": 0.23728813559322035,
+      "jaccard_lt50": 0.16091954022988506,
+      "first_shared": "2024-08-18T22:17:05+09:00",
+      "last_shared": "2026-08-24T13:25:31Z"
+    },
+    "reference_evidence": [],
+    "shared_commits": [
+      {
+        "commit_hash": "7eb89655b93c58de828b94ae94e31e192c4fef05",
+        "author_time": "2024-08-18T22:17:05+09:00",
+        "timestamp": "2024-08-18T22:17:05+09:00",
+        "message": "refactor(be): submission module (#1872)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/7eb89655b93c58de828b94ae94e31e192c4fef05"
+      },
+      {
+        "commit_hash": "471fe4374e6773786d64f5777bc4d1c09ffc9369",
+        "author_time": "2024-09-13T12:39:08+09:00",
+        "timestamp": "2024-09-13T12:39:08+09:00",
+        "message": "feat(be): implements test api (#2053)",
+        "changed_file_count": "22",
+        "url": "https://github.com/skkuding/codedang/commit/471fe4374e6773786d64f5777bc4d1c09ffc9369"
+      },
+      {
+        "commit_hash": "d85d1e4e60dd5ca05ed042d047e4cd68bfadd5af",
+        "author_time": "2024-10-04T11:15:05+09:00",
+        "timestamp": "2024-10-04T11:15:05+09:00",
+        "message": "feat(iris): pass run output when test submission (#2137)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/d85d1e4e60dd5ca05ed042d047e4cd68bfadd5af"
+      },
+      {
+        "commit_hash": "73b897f911f541516e7c5dfe1652c4a1f05ac1e9",
+        "author_time": "2024-11-08T16:31:16+09:00",
+        "timestamp": "2024-11-08T16:31:16+09:00",
+        "message": "fix(be): update redis test key for race condition (#2190)",
+        "changed_file_count": "3",
+        "url": "https://github.com/skkuding/codedang/commit/73b897f911f541516e7c5dfe1652c4a1f05ac1e9"
+      },
+      {
+        "commit_hash": "ef27c189cea8c6e639ce5012dc9232d55618c1ec",
+        "author_time": "2024-11-13T23:07:41+09:00",
+        "timestamp": "2024-11-13T23:07:41+09:00",
+        "message": "feat(iris): handle user-testcase messages (#2179)",
+        "changed_file_count": "14",
+        "url": "https://github.com/skkuding/codedang/commit/ef27c189cea8c6e639ce5012dc9232d55618c1ec"
+      },
+      {
+        "commit_hash": "f35df67920fb6f378e87830cd3f14c724e4a77da",
+        "author_time": "2025-02-01T11:59:22+09:00",
+        "timestamp": "2025-02-01T11:59:22+09:00",
+        "message": "feat(be): add assignment to problem&submission module (#2343)",
+        "changed_file_count": "86",
+        "url": "https://github.com/skkuding/codedang/commit/f35df67920fb6f378e87830cd3f14c724e4a77da"
+      },
+      {
+        "commit_hash": "db1c374b4c5cb714b210123c16ef3cdefd468a9f",
+        "author_time": "2025-02-04T11:58:37+09:00",
+        "timestamp": "2025-02-04T11:58:37+09:00",
+        "message": "feat(be): log test submission data in db (#2316)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/db1c374b4c5cb714b210123c16ef3cdefd468a9f"
+      },
+      {
+        "commit_hash": "300650948b869b3bb9bceaf5be69194a6d8ba6a5",
+        "author_time": "2025-02-21T13:49:27+09:00",
+        "timestamp": "2025-02-21T13:49:27+09:00",
+        "message": "fix(be): use user-id for test, user-test api (#2375)",
+        "changed_file_count": "2",
+        "url": "https://github.com/skkuding/codedang/commit/300650948b869b3bb9bceaf5be69194a6d8ba6a5"
+      },
+      {
+        "commit_hash": "97794c13776bc67a178169b1d66fc003d85853c4",
+        "author_time": "2025-02-21T19:47:53+09:00",
+        "timestamp": "2025-02-21T10:47:53Z",
+        "message": "fix(be): use test-submission id for test, user-test api (#2380)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/97794c13776bc67a178169b1d66fc003d85853c4"
+      },
+      {
+        "commit_hash": "8b72370de4a2123f3a5359832ace0d29408b1411",
+        "author_time": "2025-02-25T00:27:11+09:00",
+        "timestamp": "2025-02-25T00:27:11+09:00",
+        "message": "feat(be): assignment client api restructure (#2402)",
+        "changed_file_count": "22",
+        "url": "https://github.com/skkuding/codedang/commit/8b72370de4a2123f3a5359832ace0d29408b1411"
+      },
+      {
+        "commit_hash": "8fe5d34268190a468b47806772cd069621d3649a",
+        "author_time": "2025-05-09T15:26:37+09:00",
+        "timestamp": "2025-05-09T15:26:37+09:00",
+        "message": "feat(be): add feature to stop(cancel) judging once submission not accepted on a testcase (#2739)",
+        "changed_file_count": "14",
+        "url": "https://github.com/skkuding/codedang/commit/8fe5d34268190a468b47806772cd069621d3649a"
+      },
+      {
+        "commit_hash": "05fb4717be56d561d198df0da9eb437ecfc6511f",
+        "author_time": "2025-05-12T16:39:58+09:00",
+        "timestamp": "2025-05-12T16:39:58+09:00",
+        "message": "feat(be): judge only hidden testcase when evaluateWithSampleTestcases not set (#2750)",
+        "changed_file_count": "5",
+        "url": "https://github.com/skkuding/codedang/commit/05fb4717be56d561d198df0da9eb437ecfc6511f"
+      },
+      {
+        "commit_hash": "1c17b24f5fc0d2eda6ca8913fe617eaa8546e0bd",
+        "author_time": "2025-09-07T23:01:14+09:00",
+        "timestamp": "2025-09-07T14:01:14Z",
+        "message": "fix(be): add outdated column to tc (#3134)",
+        "changed_file_count": "13",
+        "url": "https://github.com/skkuding/codedang/commit/1c17b24f5fc0d2eda6ca8913fe617eaa8546e0bd"
+      },
+      {
+        "commit_hash": "5893863555c7e8156175008f24fff0115f9f18fa",
+        "author_time": "2026-05-27T17:15:07+09:00",
+        "timestamp": "2026-05-27T08:15:07Z",
+        "message": "fix(be): modify contestStaff Submission logic (#3589)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/5893863555c7e8156175008f24fff0115f9f18fa"
+      },
+      {
+        "commit_hash": "be28a2b9c4149eb5ece6d4a0432468030c548819",
+        "author_time": "2026-08-24T13:25:31Z",
+        "timestamp": "2026-08-24T13:25:31Z",
+        "message": "fix(be): handle contest submissions without judgeable testcases (#3669)",
+        "changed_file_count": "9",
+        "url": "https://github.com/skkuding/codedang/commit/be28a2b9c4149eb5ece6d4a0432468030c548819"
+      }
+    ]
+  },
+  {
+    "category": "no_direct_reference_with_repeated_cochange",
+    "pair": {
+      "comparison_id": "S051360",
+      "file_a": "apps/backend/apps/client/src/submission/test/submission.service.spec.ts",
+      "file_b": "apps/backend/prisma/seed.ts",
+      "submodule_a": "apps/client",
+      "submodule_b": "prisma/seed.ts",
+      "original_pair_id": "P005248",
+      "count_a": 40,
+      "count_b": 68,
+      "cochange_count": 15,
+      "rate_b_given_a": 0.375,
+      "rate_a_given_b": 0.22058823529411764,
+      "jaccard": 0.16129032258064516,
+      "static_status": "no_direct_reference_detected_in_analyzed_scope",
+      "static_a_to_b": 0,
+      "static_b_to_a": 0,
+      "a_imports_b": false,
+      "b_imports_a": false,
+      "a_reexports_b": false,
+      "b_reexports_a": false,
+      "static_edge_ids": "",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": null,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 25,
+      "count_b_lt20": 41,
+      "cochange_lt20": 8,
+      "rate_b_given_a_lt20": 0.32,
+      "rate_a_given_b_lt20": 0.1951219512195122,
+      "jaccard_lt20": 0.13793103448275862,
+      "count_a_lt30": 37,
+      "count_b_lt30": 52,
+      "cochange_lt30": 13,
+      "rate_b_given_a_lt30": 0.35135135135135137,
+      "rate_a_given_b_lt30": 0.25,
+      "jaccard_lt30": 0.17105263157894737,
+      "count_a_lt50": 37,
+      "count_b_lt50": 55,
+      "cochange_lt50": 13,
+      "rate_b_given_a_lt50": 0.35135135135135137,
+      "rate_a_given_b_lt50": 0.23636363636363636,
+      "jaccard_lt50": 0.16455696202531644,
+      "first_shared": "2025-01-26T19:59:02+09:00",
+      "last_shared": "2026-09-01T00:59:46Z"
+    },
+    "reference_evidence": [],
+    "shared_commits": [
+      {
+        "commit_hash": "eaa605cd67cedbb6ccf989f44416a9562c1ed1a0",
+        "author_time": "2025-01-26T19:59:02+09:00",
+        "timestamp": "2025-01-26T19:59:02+09:00",
+        "message": "feat(be): create api for contest overview page (#2325)",
+        "changed_file_count": "9",
+        "url": "https://github.com/skkuding/codedang/commit/eaa605cd67cedbb6ccf989f44416a9562c1ed1a0"
+      },
+      {
+        "commit_hash": "5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0",
+        "author_time": "2025-01-28T10:13:16+09:00",
+        "timestamp": "2025-01-28T10:13:16+09:00",
+        "message": "feat(be): add logic for contest leaderboard (#2331)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0"
+      },
+      {
+        "commit_hash": "17dcd35bbd3a1793d2a6de79d1833f5cb6af3880",
+        "author_time": "2025-02-14T19:56:42+09:00",
+        "timestamp": "2025-02-14T19:56:42+09:00",
+        "message": "chore(be): remove group from contest (#2354)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/17dcd35bbd3a1793d2a6de79d1833f5cb6af3880"
+      },
+      {
+        "commit_hash": "3473d91a18085a3649f78806a205beaf9708be1f",
+        "author_time": "2025-02-19T14:13:57+09:00",
+        "timestamp": "2025-02-19T14:13:57+09:00",
+        "message": "feat(be): add course (#2357)",
+        "changed_file_count": "169",
+        "url": "https://github.com/skkuding/codedang/commit/3473d91a18085a3649f78806a205beaf9708be1f"
+      },
+      {
+        "commit_hash": "8b72370de4a2123f3a5359832ace0d29408b1411",
+        "author_time": "2025-02-25T00:27:11+09:00",
+        "timestamp": "2025-02-25T00:27:11+09:00",
+        "message": "feat(be): assignment client api restructure (#2402)",
+        "changed_file_count": "22",
+        "url": "https://github.com/skkuding/codedang/commit/8b72370de4a2123f3a5359832ace0d29408b1411"
+      },
+      {
+        "commit_hash": "a3724cf86299a99b6a873860f65164e8adf7f7f4",
+        "author_time": "2025-02-27T14:08:56+09:00",
+        "timestamp": "2025-02-27T14:08:56+09:00",
+        "message": "feat(be): add sharedGroups to problem (#2421)",
+        "changed_file_count": "106",
+        "url": "https://github.com/skkuding/codedang/commit/a3724cf86299a99b6a873860f65164e8adf7f7f4"
+      },
+      {
+        "commit_hash": "a85e3f66d9b0d28bd53ac95b48a6fdcf208f2a84",
+        "author_time": "2025-02-28T20:33:07+09:00",
+        "timestamp": "2025-02-28T20:33:07+09:00",
+        "message": "fix(be): remove isRankVisible and isVisible in contest (#2444)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/a85e3f66d9b0d28bd53ac95b48a6fdcf208f2a84"
+      },
+      {
+        "commit_hash": "654add859f8d76380deeb0ebe7b1f1d386dc91ee",
+        "author_time": "2025-02-28T22:03:56+09:00",
+        "timestamp": "2025-02-28T22:03:56+09:00",
+        "message": "fix(be): revert remove isRankVisible and isVisible in contest (#2451)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/654add859f8d76380deeb0ebe7b1f1d386dc91ee"
+      },
+      {
+        "commit_hash": "06fc52dd4ca101b8eb4023b6267a20856ba0a66d",
+        "author_time": "2025-03-03T13:16:28+09:00",
+        "timestamp": "2025-03-03T13:16:28+09:00",
+        "message": "feat(be): change contest summary to json and modify create and update contest (#2468)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/06fc52dd4ca101b8eb4023b6267a20856ba0a66d"
+      },
+      {
+        "commit_hash": "1d302eacba684a281fa5ad7008cf252c8271c0ae",
+        "author_time": "2025-03-05T18:59:38+09:00",
+        "timestamp": "2025-03-05T18:59:38+09:00",
+        "message": "feat(be): evaluate with sample testcase included (#2489)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/1d302eacba684a281fa5ad7008cf252c8271c0ae"
+      },
+      {
+        "commit_hash": "068e89c62eb3c46d9a65f05aac8891225ff6aae2",
+        "author_time": "2025-03-24T21:07:42+09:00",
+        "timestamp": "2025-03-24T21:07:42+09:00",
+        "message": "fix(be): remove legacy column from contest (#2574)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/068e89c62eb3c46d9a65f05aac8891225ff6aae2"
+      },
+      {
+        "commit_hash": "d90c51c0766bef9a345bb3a58db0c23d70b19152",
+        "author_time": "2025-05-08T23:27:32+09:00",
+        "timestamp": "2025-05-08T23:27:32+09:00",
+        "message": "feat(be): implement dueTime (#2733)",
+        "changed_file_count": "22",
+        "url": "https://github.com/skkuding/codedang/commit/d90c51c0766bef9a345bb3a58db0c23d70b19152"
+      },
+      {
+        "commit_hash": "4588373fa9917e6eb7d7cc43e5f1c46848a99b96",
+        "author_time": "2025-07-17T18:54:24+09:00",
+        "timestamp": "2025-07-17T18:54:24+09:00",
+        "message": "feat(be): add contest register due time (#2861)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/4588373fa9917e6eb7d7cc43e5f1c46848a99b96"
+      },
+      {
+        "commit_hash": "b6af76e32057d20bfb282b410ad7ce86248176c4",
+        "author_time": "2025-08-19T11:11:32+09:00",
+        "timestamp": "2025-08-19T02:11:32Z",
+        "message": "feat(be): add affiliation column (#2985)",
+        "changed_file_count": "22",
+        "url": "https://github.com/skkuding/codedang/commit/b6af76e32057d20bfb282b410ad7ce86248176c4"
+      },
+      {
+        "commit_hash": "06e833739e0265ea291c114e3a01d93224695712",
+        "author_time": "2026-09-01T00:59:46Z",
+        "timestamp": "2026-09-01T00:59:46Z",
+        "message": "feat(be): implement block user API during ongoing contest (#3705)",
+        "changed_file_count": "14",
+        "url": "https://github.com/skkuding/codedang/commit/06e833739e0265ea291c114e3a01d93224695712"
+      }
+    ]
+  },
+  {
+    "category": "no_direct_reference_with_repeated_cochange",
+    "pair": {
+      "comparison_id": "S042148",
+      "file_a": "apps/backend/apps/client/src/contest/contest.service.spec.ts",
+      "file_b": "apps/backend/apps/client/src/submission/test/submission.service.spec.ts",
+      "submodule_a": "apps/client",
+      "submodule_b": "apps/client",
+      "original_pair_id": "P005247",
+      "count_a": 36,
+      "count_b": 40,
+      "cochange_count": 13,
+      "rate_b_given_a": 0.3611111111111111,
+      "rate_a_given_b": 0.325,
+      "jaccard": 0.20634920634920634,
+      "static_status": "no_direct_reference_detected_in_analyzed_scope",
+      "static_a_to_b": 0,
+      "static_b_to_a": 0,
+      "a_imports_b": false,
+      "b_imports_a": false,
+      "a_reexports_b": false,
+      "b_reexports_a": false,
+      "static_edge_ids": "",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": null,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 29,
+      "count_b_lt20": 25,
+      "cochange_lt20": 10,
+      "rate_b_given_a_lt20": 0.3448275862068966,
+      "rate_a_given_b_lt20": 0.4,
+      "jaccard_lt20": 0.22727272727272727,
+      "count_a_lt30": 34,
+      "count_b_lt30": 37,
+      "cochange_lt30": 13,
+      "rate_b_given_a_lt30": 0.38235294117647056,
+      "rate_a_given_b_lt30": 0.35135135135135137,
+      "jaccard_lt30": 0.22413793103448276,
+      "count_a_lt50": 35,
+      "count_b_lt50": 37,
+      "cochange_lt50": 13,
+      "rate_b_given_a_lt50": 0.37142857142857144,
+      "rate_a_given_b_lt50": 0.35135135135135137,
+      "jaccard_lt50": 0.22033898305084745,
+      "first_shared": "2024-08-18T22:53:42+09:00",
+      "last_shared": "2025-07-17T18:54:24+09:00"
+    },
+    "reference_evidence": [],
+    "shared_commits": [
+      {
+        "commit_hash": "e6f04fd65088e00e61a054fef2d7ab78c017ba4e",
+        "author_time": "2024-08-18T22:53:42+09:00",
+        "timestamp": "2024-08-18T22:53:42+09:00",
+        "message": "feat(be): select publication of judge results in contest create page (#1868)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/e6f04fd65088e00e61a054fef2d7ab78c017ba4e"
+      },
+      {
+        "commit_hash": "eaa605cd67cedbb6ccf989f44416a9562c1ed1a0",
+        "author_time": "2025-01-26T19:59:02+09:00",
+        "timestamp": "2025-01-26T19:59:02+09:00",
+        "message": "feat(be): create api for contest overview page (#2325)",
+        "changed_file_count": "9",
+        "url": "https://github.com/skkuding/codedang/commit/eaa605cd67cedbb6ccf989f44416a9562c1ed1a0"
+      },
+      {
+        "commit_hash": "0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af",
+        "author_time": "2025-01-26T22:04:16+09:00",
+        "timestamp": "2025-01-26T22:04:16+09:00",
+        "message": "refactor(be): client function parameter typing (#2193)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af"
+      },
+      {
+        "commit_hash": "5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0",
+        "author_time": "2025-01-28T10:13:16+09:00",
+        "timestamp": "2025-01-28T10:13:16+09:00",
+        "message": "feat(be): add logic for contest leaderboard (#2331)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0"
+      },
+      {
+        "commit_hash": "9a2705e09910b6040b327d2ab39822849b1fdc39",
+        "author_time": "2025-02-01T21:21:33+09:00",
+        "timestamp": "2025-02-01T21:21:33+09:00",
+        "message": "feat(be): leaderboard freeze feature (#2339)",
+        "changed_file_count": "9",
+        "url": "https://github.com/skkuding/codedang/commit/9a2705e09910b6040b327d2ab39822849b1fdc39"
+      },
+      {
+        "commit_hash": "17dcd35bbd3a1793d2a6de79d1833f5cb6af3880",
+        "author_time": "2025-02-14T19:56:42+09:00",
+        "timestamp": "2025-02-14T19:56:42+09:00",
+        "message": "chore(be): remove group from contest (#2354)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/17dcd35bbd3a1793d2a6de79d1833f5cb6af3880"
+      },
+      {
+        "commit_hash": "a85e3f66d9b0d28bd53ac95b48a6fdcf208f2a84",
+        "author_time": "2025-02-28T20:33:07+09:00",
+        "timestamp": "2025-02-28T20:33:07+09:00",
+        "message": "fix(be): remove isRankVisible and isVisible in contest (#2444)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/a85e3f66d9b0d28bd53ac95b48a6fdcf208f2a84"
+      },
+      {
+        "commit_hash": "654add859f8d76380deeb0ebe7b1f1d386dc91ee",
+        "author_time": "2025-02-28T22:03:56+09:00",
+        "timestamp": "2025-02-28T22:03:56+09:00",
+        "message": "fix(be): revert remove isRankVisible and isVisible in contest (#2451)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/654add859f8d76380deeb0ebe7b1f1d386dc91ee"
+      },
+      {
+        "commit_hash": "06fc52dd4ca101b8eb4023b6267a20856ba0a66d",
+        "author_time": "2025-03-03T13:16:28+09:00",
+        "timestamp": "2025-03-03T13:16:28+09:00",
+        "message": "feat(be): change contest summary to json and modify create and update contest (#2468)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/06fc52dd4ca101b8eb4023b6267a20856ba0a66d"
+      },
+      {
+        "commit_hash": "1d302eacba684a281fa5ad7008cf252c8271c0ae",
+        "author_time": "2025-03-05T18:59:38+09:00",
+        "timestamp": "2025-03-05T18:59:38+09:00",
+        "message": "feat(be): evaluate with sample testcase included (#2489)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/1d302eacba684a281fa5ad7008cf252c8271c0ae"
+      },
+      {
+        "commit_hash": "782d708b609b151c2e434821c9d4c406feb3666a",
+        "author_time": "2025-03-14T10:38:32+09:00",
+        "timestamp": "2025-03-14T10:38:32+09:00",
+        "message": "feat(be): update contest input (#2527)",
+        "changed_file_count": "12",
+        "url": "https://github.com/skkuding/codedang/commit/782d708b609b151c2e434821c9d4c406feb3666a"
+      },
+      {
+        "commit_hash": "068e89c62eb3c46d9a65f05aac8891225ff6aae2",
+        "author_time": "2025-03-24T21:07:42+09:00",
+        "timestamp": "2025-03-24T21:07:42+09:00",
+        "message": "fix(be): remove legacy column from contest (#2574)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/068e89c62eb3c46d9a65f05aac8891225ff6aae2"
+      },
+      {
+        "commit_hash": "4588373fa9917e6eb7d7cc43e5f1c46848a99b96",
+        "author_time": "2025-07-17T18:54:24+09:00",
+        "timestamp": "2025-07-17T18:54:24+09:00",
+        "message": "feat(be): add contest register due time (#2861)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/4588373fa9917e6eb7d7cc43e5f1c46848a99b96"
+      }
+    ]
+  },
+  {
+    "category": "no_direct_reference_with_repeated_cochange",
+    "pair": {
+      "comparison_id": "S042317",
+      "file_a": "apps/backend/apps/client/src/contest/contest.service.ts",
+      "file_b": "apps/backend/apps/client/src/submission/test/submission.service.spec.ts",
+      "submodule_a": "apps/client",
+      "submodule_b": "apps/client",
+      "original_pair_id": "P005250",
+      "count_a": 75,
+      "count_b": 40,
+      "cochange_count": 13,
+      "rate_b_given_a": 0.17333333333333334,
+      "rate_a_given_b": 0.325,
+      "jaccard": 0.12745098039215685,
+      "static_status": "no_direct_reference_detected_in_analyzed_scope",
+      "static_a_to_b": 0,
+      "static_b_to_a": 0,
+      "a_imports_b": false,
+      "b_imports_a": false,
+      "a_reexports_b": false,
+      "b_reexports_a": false,
+      "static_edge_ids": "",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": null,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 64,
+      "count_b_lt20": 25,
+      "cochange_lt20": 10,
+      "rate_b_given_a_lt20": 0.15625,
+      "rate_a_given_b_lt20": 0.4,
+      "jaccard_lt20": 0.12658227848101267,
+      "count_a_lt30": 71,
+      "count_b_lt30": 37,
+      "cochange_lt30": 13,
+      "rate_b_given_a_lt30": 0.18309859154929578,
+      "rate_a_given_b_lt30": 0.35135135135135137,
+      "jaccard_lt30": 0.1368421052631579,
+      "count_a_lt50": 72,
+      "count_b_lt50": 37,
+      "cochange_lt50": 13,
+      "rate_b_given_a_lt50": 0.18055555555555555,
+      "rate_a_given_b_lt50": 0.35135135135135137,
+      "jaccard_lt50": 0.13541666666666666,
+      "first_shared": "2024-08-18T22:53:42+09:00",
+      "last_shared": "2026-09-01T00:59:46Z"
+    },
+    "reference_evidence": [],
+    "shared_commits": [
+      {
+        "commit_hash": "e6f04fd65088e00e61a054fef2d7ab78c017ba4e",
+        "author_time": "2024-08-18T22:53:42+09:00",
+        "timestamp": "2024-08-18T22:53:42+09:00",
+        "message": "feat(be): select publication of judge results in contest create page (#1868)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/e6f04fd65088e00e61a054fef2d7ab78c017ba4e"
+      },
+      {
+        "commit_hash": "eaa605cd67cedbb6ccf989f44416a9562c1ed1a0",
+        "author_time": "2025-01-26T19:59:02+09:00",
+        "timestamp": "2025-01-26T19:59:02+09:00",
+        "message": "feat(be): create api for contest overview page (#2325)",
+        "changed_file_count": "9",
+        "url": "https://github.com/skkuding/codedang/commit/eaa605cd67cedbb6ccf989f44416a9562c1ed1a0"
+      },
+      {
+        "commit_hash": "0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af",
+        "author_time": "2025-01-26T22:04:16+09:00",
+        "timestamp": "2025-01-26T22:04:16+09:00",
+        "message": "refactor(be): client function parameter typing (#2193)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af"
+      },
+      {
+        "commit_hash": "5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0",
+        "author_time": "2025-01-28T10:13:16+09:00",
+        "timestamp": "2025-01-28T10:13:16+09:00",
+        "message": "feat(be): add logic for contest leaderboard (#2331)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0"
+      },
+      {
+        "commit_hash": "9a2705e09910b6040b327d2ab39822849b1fdc39",
+        "author_time": "2025-02-01T21:21:33+09:00",
+        "timestamp": "2025-02-01T21:21:33+09:00",
+        "message": "feat(be): leaderboard freeze feature (#2339)",
+        "changed_file_count": "9",
+        "url": "https://github.com/skkuding/codedang/commit/9a2705e09910b6040b327d2ab39822849b1fdc39"
+      },
+      {
+        "commit_hash": "17dcd35bbd3a1793d2a6de79d1833f5cb6af3880",
+        "author_time": "2025-02-14T19:56:42+09:00",
+        "timestamp": "2025-02-14T19:56:42+09:00",
+        "message": "chore(be): remove group from contest (#2354)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/17dcd35bbd3a1793d2a6de79d1833f5cb6af3880"
+      },
+      {
+        "commit_hash": "a85e3f66d9b0d28bd53ac95b48a6fdcf208f2a84",
+        "author_time": "2025-02-28T20:33:07+09:00",
+        "timestamp": "2025-02-28T20:33:07+09:00",
+        "message": "fix(be): remove isRankVisible and isVisible in contest (#2444)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/a85e3f66d9b0d28bd53ac95b48a6fdcf208f2a84"
+      },
+      {
+        "commit_hash": "654add859f8d76380deeb0ebe7b1f1d386dc91ee",
+        "author_time": "2025-02-28T22:03:56+09:00",
+        "timestamp": "2025-02-28T22:03:56+09:00",
+        "message": "fix(be): revert remove isRankVisible and isVisible in contest (#2451)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/654add859f8d76380deeb0ebe7b1f1d386dc91ee"
+      },
+      {
+        "commit_hash": "06fc52dd4ca101b8eb4023b6267a20856ba0a66d",
+        "author_time": "2025-03-03T13:16:28+09:00",
+        "timestamp": "2025-03-03T13:16:28+09:00",
+        "message": "feat(be): change contest summary to json and modify create and update contest (#2468)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/06fc52dd4ca101b8eb4023b6267a20856ba0a66d"
+      },
+      {
+        "commit_hash": "782d708b609b151c2e434821c9d4c406feb3666a",
+        "author_time": "2025-03-14T10:38:32+09:00",
+        "timestamp": "2025-03-14T10:38:32+09:00",
+        "message": "feat(be): update contest input (#2527)",
+        "changed_file_count": "12",
+        "url": "https://github.com/skkuding/codedang/commit/782d708b609b151c2e434821c9d4c406feb3666a"
+      },
+      {
+        "commit_hash": "068e89c62eb3c46d9a65f05aac8891225ff6aae2",
+        "author_time": "2025-03-24T21:07:42+09:00",
+        "timestamp": "2025-03-24T21:07:42+09:00",
+        "message": "fix(be): remove legacy column from contest (#2574)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/068e89c62eb3c46d9a65f05aac8891225ff6aae2"
+      },
+      {
+        "commit_hash": "4588373fa9917e6eb7d7cc43e5f1c46848a99b96",
+        "author_time": "2025-07-17T18:54:24+09:00",
+        "timestamp": "2025-07-17T18:54:24+09:00",
+        "message": "feat(be): add contest register due time (#2861)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/4588373fa9917e6eb7d7cc43e5f1c46848a99b96"
+      },
+      {
+        "commit_hash": "06e833739e0265ea291c114e3a01d93224695712",
+        "author_time": "2026-09-01T00:59:46Z",
+        "timestamp": "2026-09-01T00:59:46Z",
+        "message": "feat(be): implement block user API during ongoing contest (#3705)",
+        "changed_file_count": "14",
+        "url": "https://github.com/skkuding/codedang/commit/06e833739e0265ea291c114e3a01d93224695712"
+      }
+    ]
+  },
+  {
+    "category": "no_direct_reference_with_repeated_cochange",
+    "pair": {
+      "comparison_id": "S042248",
+      "file_a": "apps/backend/apps/client/src/contest/contest.service.spec.ts",
+      "file_b": "apps/backend/prisma/seed.ts",
+      "submodule_a": "apps/client",
+      "submodule_b": "prisma/seed.ts",
+      "original_pair_id": "P005258",
+      "count_a": 36,
+      "count_b": 68,
+      "cochange_count": 14,
+      "rate_b_given_a": 0.3888888888888889,
+      "rate_a_given_b": 0.20588235294117646,
+      "jaccard": 0.15555555555555556,
+      "static_status": "no_direct_reference_detected_in_analyzed_scope",
+      "static_a_to_b": 0,
+      "static_b_to_a": 0,
+      "a_imports_b": false,
+      "b_imports_a": false,
+      "a_reexports_b": false,
+      "b_reexports_a": false,
+      "static_edge_ids": "",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": null,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 29,
+      "count_b_lt20": 41,
+      "cochange_lt20": 10,
+      "rate_b_given_a_lt20": 0.3448275862068966,
+      "rate_a_given_b_lt20": 0.24390243902439024,
+      "jaccard_lt20": 0.16666666666666666,
+      "count_a_lt30": 34,
+      "count_b_lt30": 52,
+      "cochange_lt30": 12,
+      "rate_b_given_a_lt30": 0.35294117647058826,
+      "rate_a_given_b_lt30": 0.23076923076923078,
+      "jaccard_lt30": 0.16216216216216217,
+      "count_a_lt50": 35,
+      "count_b_lt50": 55,
+      "cochange_lt50": 13,
+      "rate_b_given_a_lt50": 0.37142857142857144,
+      "rate_a_given_b_lt50": 0.23636363636363636,
+      "jaccard_lt50": 0.16883116883116883,
+      "first_shared": "2024-03-06T03:03:16+09:00",
+      "last_shared": "2025-07-17T18:54:24+09:00"
+    },
+    "reference_evidence": [],
+    "shared_commits": [
+      {
+        "commit_hash": "8de3ae090f42b75e353ba1c94a03fc03c6387b9d",
+        "author_time": "2024-03-06T03:03:16+09:00",
+        "timestamp": "2024-03-06T03:03:16+09:00",
+        "message": "feat: move sources into apps folder (#1503)",
+        "changed_file_count": "1305",
+        "url": "https://github.com/skkuding/codedang/commit/8de3ae090f42b75e353ba1c94a03fc03c6387b9d"
+      },
+      {
+        "commit_hash": "8e311e5153c7df369bba2ec6e1974c72ae8aa5bf",
+        "author_time": "2024-03-26T01:52:04+09:00",
+        "timestamp": "2024-03-26T01:52:04+09:00",
+        "message": "feat(be): change contest config nullability (#1528)",
+        "changed_file_count": "15",
+        "url": "https://github.com/skkuding/codedang/commit/8e311e5153c7df369bba2ec6e1974c72ae8aa5bf"
+      },
+      {
+        "commit_hash": "fb588b4782937ac8c24cbd269159e7307a6305de",
+        "author_time": "2024-07-15T15:03:37+09:00",
+        "timestamp": "2024-07-15T15:03:37+09:00",
+        "message": "feat(be): add contest enable-copy-paste field (#1780)",
+        "changed_file_count": "14",
+        "url": "https://github.com/skkuding/codedang/commit/fb588b4782937ac8c24cbd269159e7307a6305de"
+      },
+      {
+        "commit_hash": "337a26300c951402898a70e29f9b46e8e1e7ee85",
+        "author_time": "2024-07-16T15:43:41+09:00",
+        "timestamp": "2024-07-16T15:43:41+09:00",
+        "message": "feat(be): add invitation-code to contest (#1776)",
+        "changed_file_count": "17",
+        "url": "https://github.com/skkuding/codedang/commit/337a26300c951402898a70e29f9b46e8e1e7ee85"
+      },
+      {
+        "commit_hash": "eaa605cd67cedbb6ccf989f44416a9562c1ed1a0",
+        "author_time": "2025-01-26T19:59:02+09:00",
+        "timestamp": "2025-01-26T19:59:02+09:00",
+        "message": "feat(be): create api for contest overview page (#2325)",
+        "changed_file_count": "9",
+        "url": "https://github.com/skkuding/codedang/commit/eaa605cd67cedbb6ccf989f44416a9562c1ed1a0"
+      },
+      {
+        "commit_hash": "5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0",
+        "author_time": "2025-01-28T10:13:16+09:00",
+        "timestamp": "2025-01-28T10:13:16+09:00",
+        "message": "feat(be): add logic for contest leaderboard (#2331)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0"
+      },
+      {
+        "commit_hash": "17dcd35bbd3a1793d2a6de79d1833f5cb6af3880",
+        "author_time": "2025-02-14T19:56:42+09:00",
+        "timestamp": "2025-02-14T19:56:42+09:00",
+        "message": "chore(be): remove group from contest (#2354)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/17dcd35bbd3a1793d2a6de79d1833f5cb6af3880"
+      },
+      {
+        "commit_hash": "a85e3f66d9b0d28bd53ac95b48a6fdcf208f2a84",
+        "author_time": "2025-02-28T20:33:07+09:00",
+        "timestamp": "2025-02-28T20:33:07+09:00",
+        "message": "fix(be): remove isRankVisible and isVisible in contest (#2444)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/a85e3f66d9b0d28bd53ac95b48a6fdcf208f2a84"
+      },
+      {
+        "commit_hash": "654add859f8d76380deeb0ebe7b1f1d386dc91ee",
+        "author_time": "2025-02-28T22:03:56+09:00",
+        "timestamp": "2025-02-28T22:03:56+09:00",
+        "message": "fix(be): revert remove isRankVisible and isVisible in contest (#2451)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/654add859f8d76380deeb0ebe7b1f1d386dc91ee"
+      },
+      {
+        "commit_hash": "550a81f06cb3c30d679134309252a64f15a35a31",
+        "author_time": "2025-03-01T23:38:48+09:00",
+        "timestamp": "2025-03-01T23:38:48+09:00",
+        "message": "feat(be): permission editing (#2401)",
+        "changed_file_count": "37",
+        "url": "https://github.com/skkuding/codedang/commit/550a81f06cb3c30d679134309252a64f15a35a31"
+      },
+      {
+        "commit_hash": "06fc52dd4ca101b8eb4023b6267a20856ba0a66d",
+        "author_time": "2025-03-03T13:16:28+09:00",
+        "timestamp": "2025-03-03T13:16:28+09:00",
+        "message": "feat(be): change contest summary to json and modify create and update contest (#2468)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/06fc52dd4ca101b8eb4023b6267a20856ba0a66d"
+      },
+      {
+        "commit_hash": "1d302eacba684a281fa5ad7008cf252c8271c0ae",
+        "author_time": "2025-03-05T18:59:38+09:00",
+        "timestamp": "2025-03-05T18:59:38+09:00",
+        "message": "feat(be): evaluate with sample testcase included (#2489)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/1d302eacba684a281fa5ad7008cf252c8271c0ae"
+      },
+      {
+        "commit_hash": "068e89c62eb3c46d9a65f05aac8891225ff6aae2",
+        "author_time": "2025-03-24T21:07:42+09:00",
+        "timestamp": "2025-03-24T21:07:42+09:00",
+        "message": "fix(be): remove legacy column from contest (#2574)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/068e89c62eb3c46d9a65f05aac8891225ff6aae2"
+      },
+      {
+        "commit_hash": "4588373fa9917e6eb7d7cc43e5f1c46848a99b96",
+        "author_time": "2025-07-17T18:54:24+09:00",
+        "timestamp": "2025-07-17T18:54:24+09:00",
+        "message": "feat(be): add contest register due time (#2861)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/4588373fa9917e6eb7d7cc43e5f1c46848a99b96"
+      }
+    ]
+  },
+  {
+    "category": "no_direct_reference_with_repeated_cochange",
+    "pair": {
+      "comparison_id": "S041740",
+      "file_a": "apps/backend/apps/client/src/contest/contest.controller.ts",
+      "file_b": "apps/backend/apps/client/src/contest/contest.service.spec.ts",
+      "submodule_a": "apps/client",
+      "submodule_b": "apps/client",
+      "original_pair_id": "P005287",
+      "count_a": 27,
+      "count_b": 36,
+      "cochange_count": 13,
+      "rate_b_given_a": 0.48148148148148145,
+      "rate_a_given_b": 0.3611111111111111,
+      "jaccard": 0.26,
+      "static_status": "no_direct_reference_detected_in_analyzed_scope",
+      "static_a_to_b": 0,
+      "static_b_to_a": 0,
+      "a_imports_b": false,
+      "b_imports_a": false,
+      "a_reexports_b": false,
+      "b_reexports_a": false,
+      "static_edge_ids": "",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": null,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 18,
+      "count_b_lt20": 29,
+      "cochange_lt20": 9,
+      "rate_b_given_a_lt20": 0.5,
+      "rate_a_given_b_lt20": 0.3103448275862069,
+      "jaccard_lt20": 0.23684210526315788,
+      "count_a_lt30": 22,
+      "count_b_lt30": 34,
+      "cochange_lt30": 11,
+      "rate_b_given_a_lt30": 0.5,
+      "rate_a_given_b_lt30": 0.3235294117647059,
+      "jaccard_lt30": 0.24444444444444444,
+      "count_a_lt50": 23,
+      "count_b_lt50": 35,
+      "cochange_lt50": 12,
+      "rate_b_given_a_lt50": 0.5217391304347826,
+      "rate_a_given_b_lt50": 0.34285714285714286,
+      "jaccard_lt50": 0.2608695652173913,
+      "first_shared": "2024-03-06T03:03:16+09:00",
+      "last_shared": "2025-11-06T07:36:28Z"
+    },
+    "reference_evidence": [],
+    "shared_commits": [
+      {
+        "commit_hash": "8de3ae090f42b75e353ba1c94a03fc03c6387b9d",
+        "author_time": "2024-03-06T03:03:16+09:00",
+        "timestamp": "2024-03-06T03:03:16+09:00",
+        "message": "feat: move sources into apps folder (#1503)",
+        "changed_file_count": "1305",
+        "url": "https://github.com/skkuding/codedang/commit/8de3ae090f42b75e353ba1c94a03fc03c6387b9d"
+      },
+      {
+        "commit_hash": "337a26300c951402898a70e29f9b46e8e1e7ee85",
+        "author_time": "2024-07-16T15:43:41+09:00",
+        "timestamp": "2024-07-16T15:43:41+09:00",
+        "message": "feat(be): add invitation-code to contest (#1776)",
+        "changed_file_count": "17",
+        "url": "https://github.com/skkuding/codedang/commit/337a26300c951402898a70e29f9b46e8e1e7ee85"
+      },
+      {
+        "commit_hash": "9604cc1898a32ff4c4a2fbfb056e5378fad328c4",
+        "author_time": "2024-08-08T19:05:41+09:00",
+        "timestamp": "2024-08-08T19:05:41+09:00",
+        "message": "feat(be): return is-registered field together when get-finished-contests api is called (#1933)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/9604cc1898a32ff4c4a2fbfb056e5378fad328c4"
+      },
+      {
+        "commit_hash": "0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af",
+        "author_time": "2025-01-26T22:04:16+09:00",
+        "timestamp": "2025-01-26T22:04:16+09:00",
+        "message": "refactor(be): client function parameter typing (#2193)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af"
+      },
+      {
+        "commit_hash": "5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0",
+        "author_time": "2025-01-28T10:13:16+09:00",
+        "timestamp": "2025-01-28T10:13:16+09:00",
+        "message": "feat(be): add logic for contest leaderboard (#2331)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0"
+      },
+      {
+        "commit_hash": "928a6526312971175ba513e546a87682a37f9d26",
+        "author_time": "2025-01-28T18:05:41+09:00",
+        "timestamp": "2025-01-28T18:05:41+09:00",
+        "message": "feat(be): implement api for contest main page (#2334)",
+        "changed_file_count": "14",
+        "url": "https://github.com/skkuding/codedang/commit/928a6526312971175ba513e546a87682a37f9d26"
+      },
+      {
+        "commit_hash": "17dcd35bbd3a1793d2a6de79d1833f5cb6af3880",
+        "author_time": "2025-02-14T19:56:42+09:00",
+        "timestamp": "2025-02-14T19:56:42+09:00",
+        "message": "chore(be): remove group from contest (#2354)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/17dcd35bbd3a1793d2a6de79d1833f5cb6af3880"
+      },
+      {
+        "commit_hash": "9a68cd309ac44d2a9bc0be1f931797f5d177a2d0",
+        "author_time": "2025-02-24T18:13:19+09:00",
+        "timestamp": "2025-02-24T18:13:19+09:00",
+        "message": "fix(be): add problem status and skiped problem records (#2379)",
+        "changed_file_count": "6",
+        "url": "https://github.com/skkuding/codedang/commit/9a68cd309ac44d2a9bc0be1f931797f5d177a2d0"
+      },
+      {
+        "commit_hash": "550a81f06cb3c30d679134309252a64f15a35a31",
+        "author_time": "2025-03-01T23:38:48+09:00",
+        "timestamp": "2025-03-01T23:38:48+09:00",
+        "message": "feat(be): permission editing (#2401)",
+        "changed_file_count": "37",
+        "url": "https://github.com/skkuding/codedang/commit/550a81f06cb3c30d679134309252a64f15a35a31"
+      },
+      {
+        "commit_hash": "25373869cba6d24188eab8798e729780bd738ff6",
+        "author_time": "2025-03-02T02:46:15+09:00",
+        "timestamp": "2025-03-02T02:46:15+09:00",
+        "message": "feat(be): contest management pannel api (#2458)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/25373869cba6d24188eab8798e729780bd738ff6"
+      },
+      {
+        "commit_hash": "9b52f5bf1cad36febc853afdaf4bdc109ca7a36d",
+        "author_time": "2025-05-25T17:59:58+09:00",
+        "timestamp": "2025-05-25T17:59:58+09:00",
+        "message": "chore(be): return user role to contest leaderboard (#2792)",
+        "changed_file_count": "4",
+        "url": "https://github.com/skkuding/codedang/commit/9b52f5bf1cad36febc853afdaf4bdc109ca7a36d"
+      },
+      {
+        "commit_hash": "e77d1ed9e3763aac363ad1eae3d801f6dbf0406d",
+        "author_time": "2025-11-06T00:10:19+09:00",
+        "timestamp": "2025-11-05T15:10:19Z",
+        "message": "refactor(be): refactor contest (#3250)",
+        "changed_file_count": "28",
+        "url": "https://github.com/skkuding/codedang/commit/e77d1ed9e3763aac363ad1eae3d801f6dbf0406d"
+      },
+      {
+        "commit_hash": "6bcded146035527042467d1316e05882ca5626d3",
+        "author_time": "2025-11-06T16:36:28+09:00",
+        "timestamp": "2025-11-06T07:36:28Z",
+        "message": "chore(be): revert comment out get contest roles api (#3270)",
+        "changed_file_count": "7",
+        "url": "https://github.com/skkuding/codedang/commit/6bcded146035527042467d1316e05882ca5626d3"
+      }
+    ]
+  },
+  {
+    "category": "no_direct_reference_with_repeated_cochange",
+    "pair": {
+      "comparison_id": "S016543",
+      "file_a": "apps/backend/apps/admin/src/contest/model/contest.input.ts",
+      "file_b": "apps/backend/apps/client/src/contest/contest.service.spec.ts",
+      "submodule_a": "apps/admin",
+      "submodule_b": "apps/client",
+      "original_pair_id": "P005285",
+      "count_a": 19,
+      "count_b": 36,
+      "cochange_count": 12,
+      "rate_b_given_a": 0.631578947368421,
+      "rate_a_given_b": 0.3333333333333333,
+      "jaccard": 0.27906976744186046,
+      "static_status": "no_direct_reference_detected_in_analyzed_scope",
+      "static_a_to_b": 0,
+      "static_b_to_a": 0,
+      "a_imports_b": false,
+      "b_imports_a": false,
+      "a_reexports_b": false,
+      "b_reexports_a": false,
+      "static_edge_ids": "",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": null,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 15,
+      "count_b_lt20": 29,
+      "cochange_lt20": 9,
+      "rate_b_given_a_lt20": 0.6,
+      "rate_a_given_b_lt20": 0.3103448275862069,
+      "jaccard_lt20": 0.2571428571428571,
+      "count_a_lt30": 17,
+      "count_b_lt30": 34,
+      "cochange_lt30": 11,
+      "rate_b_given_a_lt30": 0.6470588235294118,
+      "rate_a_given_b_lt30": 0.3235294117647059,
+      "jaccard_lt30": 0.275,
+      "count_a_lt50": 18,
+      "count_b_lt50": 35,
+      "cochange_lt50": 11,
+      "rate_b_given_a_lt50": 0.6111111111111112,
+      "rate_a_given_b_lt50": 0.3142857142857143,
+      "jaccard_lt50": 0.2619047619047619,
+      "first_shared": "2024-03-06T03:03:16+09:00",
+      "last_shared": "2025-07-17T18:54:24+09:00"
+    },
+    "reference_evidence": [],
+    "shared_commits": [
+      {
+        "commit_hash": "8de3ae090f42b75e353ba1c94a03fc03c6387b9d",
+        "author_time": "2024-03-06T03:03:16+09:00",
+        "timestamp": "2024-03-06T03:03:16+09:00",
+        "message": "feat: move sources into apps folder (#1503)",
+        "changed_file_count": "1305",
+        "url": "https://github.com/skkuding/codedang/commit/8de3ae090f42b75e353ba1c94a03fc03c6387b9d"
+      },
+      {
+        "commit_hash": "8e311e5153c7df369bba2ec6e1974c72ae8aa5bf",
+        "author_time": "2024-03-26T01:52:04+09:00",
+        "timestamp": "2024-03-26T01:52:04+09:00",
+        "message": "feat(be): change contest config nullability (#1528)",
+        "changed_file_count": "15",
+        "url": "https://github.com/skkuding/codedang/commit/8e311e5153c7df369bba2ec6e1974c72ae8aa5bf"
+      },
+      {
+        "commit_hash": "fb588b4782937ac8c24cbd269159e7307a6305de",
+        "author_time": "2024-07-15T15:03:37+09:00",
+        "timestamp": "2024-07-15T15:03:37+09:00",
+        "message": "feat(be): add contest enable-copy-paste field (#1780)",
+        "changed_file_count": "14",
+        "url": "https://github.com/skkuding/codedang/commit/fb588b4782937ac8c24cbd269159e7307a6305de"
+      },
+      {
+        "commit_hash": "337a26300c951402898a70e29f9b46e8e1e7ee85",
+        "author_time": "2024-07-16T15:43:41+09:00",
+        "timestamp": "2024-07-16T15:43:41+09:00",
+        "message": "feat(be): add invitation-code to contest (#1776)",
+        "changed_file_count": "17",
+        "url": "https://github.com/skkuding/codedang/commit/337a26300c951402898a70e29f9b46e8e1e7ee85"
+      },
+      {
+        "commit_hash": "e6f04fd65088e00e61a054fef2d7ab78c017ba4e",
+        "author_time": "2024-08-18T22:53:42+09:00",
+        "timestamp": "2024-08-18T22:53:42+09:00",
+        "message": "feat(be): select publication of judge results in contest create page (#1868)",
+        "changed_file_count": "19",
+        "url": "https://github.com/skkuding/codedang/commit/e6f04fd65088e00e61a054fef2d7ab78c017ba4e"
+      },
+      {
+        "commit_hash": "a85e3f66d9b0d28bd53ac95b48a6fdcf208f2a84",
+        "author_time": "2025-02-28T20:33:07+09:00",
+        "timestamp": "2025-02-28T20:33:07+09:00",
+        "message": "fix(be): remove isRankVisible and isVisible in contest (#2444)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/a85e3f66d9b0d28bd53ac95b48a6fdcf208f2a84"
+      },
+      {
+        "commit_hash": "654add859f8d76380deeb0ebe7b1f1d386dc91ee",
+        "author_time": "2025-02-28T22:03:56+09:00",
+        "timestamp": "2025-02-28T22:03:56+09:00",
+        "message": "fix(be): revert remove isRankVisible and isVisible in contest (#2451)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/654add859f8d76380deeb0ebe7b1f1d386dc91ee"
+      },
+      {
+        "commit_hash": "06fc52dd4ca101b8eb4023b6267a20856ba0a66d",
+        "author_time": "2025-03-03T13:16:28+09:00",
+        "timestamp": "2025-03-03T13:16:28+09:00",
+        "message": "feat(be): change contest summary to json and modify create and update contest (#2468)",
+        "changed_file_count": "18",
+        "url": "https://github.com/skkuding/codedang/commit/06fc52dd4ca101b8eb4023b6267a20856ba0a66d"
+      },
+      {
+        "commit_hash": "1d302eacba684a281fa5ad7008cf252c8271c0ae",
+        "author_time": "2025-03-05T18:59:38+09:00",
+        "timestamp": "2025-03-05T18:59:38+09:00",
+        "message": "feat(be): evaluate with sample testcase included (#2489)",
+        "changed_file_count": "10",
+        "url": "https://github.com/skkuding/codedang/commit/1d302eacba684a281fa5ad7008cf252c8271c0ae"
+      },
+      {
+        "commit_hash": "782d708b609b151c2e434821c9d4c406feb3666a",
+        "author_time": "2025-03-14T10:38:32+09:00",
+        "timestamp": "2025-03-14T10:38:32+09:00",
+        "message": "feat(be): update contest input (#2527)",
+        "changed_file_count": "12",
+        "url": "https://github.com/skkuding/codedang/commit/782d708b609b151c2e434821c9d4c406feb3666a"
+      },
+      {
+        "commit_hash": "068e89c62eb3c46d9a65f05aac8891225ff6aae2",
+        "author_time": "2025-03-24T21:07:42+09:00",
+        "timestamp": "2025-03-24T21:07:42+09:00",
+        "message": "fix(be): remove legacy column from contest (#2574)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/068e89c62eb3c46d9a65f05aac8891225ff6aae2"
+      },
+      {
+        "commit_hash": "4588373fa9917e6eb7d7cc43e5f1c46848a99b96",
+        "author_time": "2025-07-17T18:54:24+09:00",
+        "timestamp": "2025-07-17T18:54:24+09:00",
+        "message": "feat(be): add contest register due time (#2861)",
+        "changed_file_count": "24",
+        "url": "https://github.com/skkuding/codedang/commit/4588373fa9917e6eb7d7cc43e5f1c46848a99b96"
+      }
+    ]
+  },
+  {
+    "category": "direct_with_little_cochange",
+    "pair": {
+      "comparison_id": "S002314",
+      "file_a": "apps/backend/apps/admin/src/announcement/announcement.service.spec.ts",
+      "file_b": "apps/backend/libs/prisma/src/index.ts",
+      "submodule_a": "apps/admin",
+      "submodule_b": "libs/prisma",
+      "original_pair_id": "",
+      "count_a": 3,
+      "count_b": 4,
+      "cochange_count": 0,
+      "rate_b_given_a": 0.0,
+      "rate_a_given_b": 0.0,
+      "jaccard": 0.0,
+      "static_status": "direct_module_reference_detected",
+      "static_a_to_b": 1,
+      "static_b_to_a": 0,
+      "a_imports_b": true,
+      "b_imports_a": false,
+      "a_reexports_b": false,
+      "b_reexports_a": false,
+      "static_edge_ids": "E00037",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": 1,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 1,
+      "count_b_lt20": 3,
+      "cochange_lt20": 0,
+      "rate_b_given_a_lt20": 0.0,
+      "rate_a_given_b_lt20": 0.0,
+      "jaccard_lt20": 0.0,
+      "count_a_lt30": 2,
+      "count_b_lt30": 3,
+      "cochange_lt30": 0,
+      "rate_b_given_a_lt30": 0.0,
+      "rate_a_given_b_lt30": 0.0,
+      "jaccard_lt30": 0.0,
+      "count_a_lt50": 3,
+      "count_b_lt50": 3,
+      "cochange_lt50": 0,
+      "rate_b_given_a_lt50": 0.0,
+      "rate_a_given_b_lt50": 0.0,
+      "jaccard_lt50": 0.0,
+      "first_shared": "",
+      "last_shared": ""
+    },
+    "reference_evidence": [
+      {
+        "reference_id": "R000065",
+        "source_file": "apps/backend/apps/admin/src/announcement/announcement.service.spec.ts",
+        "target_file": "apps/backend/libs/prisma/src/index.ts",
+        "module_specifier": "@libs/prisma",
+        "syntax_kind": "import_declaration",
+        "type_only": false,
+        "line": 4,
+        "column": 1,
+        "resolution_status": "internal_resolved",
+        "resolution_reason": "TypeScript module resolution using pinned backend tsconfig",
+        "source_text": "import {\n  PrismaService,\n  PrismaTestService,\n  type FlatTransactionClient\n} from '@libs/prisma'",
+        "source_url": "https://github.com/skkuding/codedang/blob/2c853ab7da91d0dcfc70505e529eeb25a47ac0be/apps/backend/apps/admin/src/announcement/announcement.service.spec.ts#L4",
+        "target_is_barrel": true
+      }
+    ],
+    "shared_commits": []
+  },
+  {
+    "category": "direct_with_little_cochange",
+    "pair": {
+      "comparison_id": "S003649",
+      "file_a": "apps/backend/apps/admin/src/assignment/assignment-problem.resolver.ts",
+      "file_b": "apps/backend/apps/admin/src/assignment/model/assignment-problem.input.ts",
+      "submodule_a": "apps/admin",
+      "submodule_b": "apps/admin",
+      "original_pair_id": "",
+      "count_a": 1,
+      "count_b": 1,
+      "cochange_count": 0,
+      "rate_b_given_a": 0.0,
+      "rate_a_given_b": 0.0,
+      "jaccard": 0.0,
+      "static_status": "direct_module_reference_detected",
+      "static_a_to_b": 1,
+      "static_b_to_a": 0,
+      "a_imports_b": true,
+      "b_imports_a": false,
+      "a_reexports_b": null,
+      "b_reexports_a": false,
+      "static_edge_ids": "E00047",
+      "a_reference_coverage": "incomplete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": 1,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 0,
+      "count_b_lt20": 0,
+      "cochange_lt20": 0,
+      "rate_b_given_a_lt20": null,
+      "rate_a_given_b_lt20": null,
+      "jaccard_lt20": null,
+      "count_a_lt30": 0,
+      "count_b_lt30": 0,
+      "cochange_lt30": 0,
+      "rate_b_given_a_lt30": null,
+      "rate_a_given_b_lt30": null,
+      "jaccard_lt30": null,
+      "count_a_lt50": 1,
+      "count_b_lt50": 0,
+      "cochange_lt50": 0,
+      "rate_b_given_a_lt50": 0.0,
+      "rate_a_given_b_lt50": null,
+      "jaccard_lt50": 0.0,
+      "first_shared": "",
+      "last_shared": ""
+    },
+    "reference_evidence": [
+      {
+        "reference_id": "R000083",
+        "source_file": "apps/backend/apps/admin/src/assignment/assignment-problem.resolver.ts",
+        "target_file": "apps/backend/apps/admin/src/assignment/model/assignment-problem.input.ts",
+        "module_specifier": "./model/assignment-problem.input",
+        "syntax_kind": "import_declaration",
+        "type_only": false,
+        "line": 17,
+        "column": 1,
+        "resolution_status": "internal_resolved",
+        "resolution_reason": "TypeScript module resolution using pinned backend tsconfig",
+        "source_text": "import { AssignmentProblemUpdateInput } from './model/assignment-problem.input'",
+        "source_url": "https://github.com/skkuding/codedang/blob/2c853ab7da91d0dcfc70505e529eeb25a47ac0be/apps/backend/apps/admin/src/assignment/assignment-problem.resolver.ts#L17",
+        "target_is_barrel": false
+      }
+    ],
+    "shared_commits": []
+  },
+  {
+    "category": "direct_with_little_cochange",
+    "pair": {
+      "comparison_id": "S003722",
+      "file_a": "apps/backend/apps/admin/src/assignment/assignment-problem.resolver.ts",
+      "file_b": "apps/backend/apps/admin/src/problem/model/problem.output.ts",
+      "submodule_a": "apps/admin",
+      "submodule_b": "apps/admin",
+      "original_pair_id": "",
+      "count_a": 1,
+      "count_b": 2,
+      "cochange_count": 0,
+      "rate_b_given_a": 0.0,
+      "rate_a_given_b": 0.0,
+      "jaccard": 0.0,
+      "static_status": "direct_module_reference_detected",
+      "static_a_to_b": 1,
+      "static_b_to_a": null,
+      "a_imports_b": true,
+      "b_imports_a": null,
+      "a_reexports_b": null,
+      "b_reexports_a": null,
+      "static_edge_ids": "E00044",
+      "a_reference_coverage": "incomplete",
+      "b_reference_coverage": "incomplete",
+      "a_to_b_graph_hops": 1,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 0,
+      "count_b_lt20": 0,
+      "cochange_lt20": 0,
+      "rate_b_given_a_lt20": null,
+      "rate_a_given_b_lt20": null,
+      "jaccard_lt20": null,
+      "count_a_lt30": 0,
+      "count_b_lt30": 2,
+      "cochange_lt30": 0,
+      "rate_b_given_a_lt30": null,
+      "rate_a_given_b_lt30": 0.0,
+      "jaccard_lt30": 0.0,
+      "count_a_lt50": 1,
+      "count_b_lt50": 2,
+      "cochange_lt50": 0,
+      "rate_b_given_a_lt50": 0.0,
+      "rate_a_given_b_lt50": 0.0,
+      "jaccard_lt50": 0.0,
+      "first_shared": "",
+      "last_shared": ""
+    },
+    "reference_evidence": [
+      {
+        "reference_id": "R000080",
+        "source_file": "apps/backend/apps/admin/src/assignment/assignment-problem.resolver.ts",
+        "target_file": "apps/backend/apps/admin/src/problem/model/problem.output.ts",
+        "module_specifier": "@admin/problem/model/problem.output",
+        "syntax_kind": "import_declaration",
+        "type_only": false,
+        "line": 14,
+        "column": 1,
+        "resolution_status": "internal_resolved",
+        "resolution_reason": "TypeScript module resolution using pinned backend tsconfig",
+        "source_text": "import { ProblemWithIsVisible } from '@admin/problem/model/problem.output'",
+        "source_url": "https://github.com/skkuding/codedang/blob/2c853ab7da91d0dcfc70505e529eeb25a47ac0be/apps/backend/apps/admin/src/assignment/assignment-problem.resolver.ts#L14",
+        "target_is_barrel": false
+      }
+    ],
+    "shared_commits": []
+  },
+  {
+    "category": "direct_with_little_cochange",
+    "pair": {
+      "comparison_id": "S003892",
+      "file_a": "apps/backend/apps/admin/src/assignment/assignment-problem.resolver.ts",
+      "file_b": "apps/backend/libs/auth/src/index.ts",
+      "submodule_a": "apps/admin",
+      "submodule_b": "libs/auth",
+      "original_pair_id": "",
+      "count_a": 1,
+      "count_b": 2,
+      "cochange_count": 0,
+      "rate_b_given_a": 0.0,
+      "rate_a_given_b": 0.0,
+      "jaccard": 0.0,
+      "static_status": "direct_module_reference_detected",
+      "static_a_to_b": 1,
+      "static_b_to_a": 0,
+      "a_imports_b": true,
+      "b_imports_a": false,
+      "a_reexports_b": null,
+      "b_reexports_a": false,
+      "static_edge_ids": "E00042",
+      "a_reference_coverage": "incomplete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": 1,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 0,
+      "count_b_lt20": 0,
+      "cochange_lt20": 0,
+      "rate_b_given_a_lt20": null,
+      "rate_a_given_b_lt20": null,
+      "jaccard_lt20": null,
+      "count_a_lt30": 0,
+      "count_b_lt30": 0,
+      "cochange_lt30": 0,
+      "rate_b_given_a_lt30": null,
+      "rate_a_given_b_lt30": null,
+      "jaccard_lt30": null,
+      "count_a_lt50": 1,
+      "count_b_lt50": 1,
+      "cochange_lt50": 0,
+      "rate_b_given_a_lt50": 0.0,
+      "rate_a_given_b_lt50": 0.0,
+      "jaccard_lt50": 0.0,
+      "first_shared": "",
+      "last_shared": ""
+    },
+    "reference_evidence": [
+      {
+        "reference_id": "R000077",
+        "source_file": "apps/backend/apps/admin/src/assignment/assignment-problem.resolver.ts",
+        "target_file": "apps/backend/libs/auth/src/index.ts",
+        "module_specifier": "@libs/auth",
+        "syntax_kind": "import_declaration",
+        "type_only": false,
+        "line": 11,
+        "column": 1,
+        "resolution_status": "internal_resolved",
+        "resolution_reason": "TypeScript module resolution using pinned backend tsconfig",
+        "source_text": "import { UseGroupLeaderGuard } from '@libs/auth'",
+        "source_url": "https://github.com/skkuding/codedang/blob/2c853ab7da91d0dcfc70505e529eeb25a47ac0be/apps/backend/apps/admin/src/assignment/assignment-problem.resolver.ts#L11",
+        "target_is_barrel": true
+      }
+    ],
+    "shared_commits": []
+  },
+  {
+    "category": "direct_with_little_cochange",
+    "pair": {
+      "comparison_id": "S003944",
+      "file_a": "apps/backend/apps/admin/src/assignment/assignment-problem.resolver.ts",
+      "file_b": "apps/backend/libs/pipe/src/index.ts",
+      "submodule_a": "apps/admin",
+      "submodule_b": "libs/pipe",
+      "original_pair_id": "",
+      "count_a": 1,
+      "count_b": 8,
+      "cochange_count": 0,
+      "rate_b_given_a": 0.0,
+      "rate_a_given_b": 0.0,
+      "jaccard": 0.0,
+      "static_status": "direct_module_reference_detected",
+      "static_a_to_b": 1,
+      "static_b_to_a": 0,
+      "a_imports_b": true,
+      "b_imports_a": false,
+      "a_reexports_b": null,
+      "b_reexports_a": false,
+      "static_edge_ids": "E00043",
+      "a_reference_coverage": "incomplete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": 1,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 0,
+      "count_b_lt20": 3,
+      "cochange_lt20": 0,
+      "rate_b_given_a_lt20": null,
+      "rate_a_given_b_lt20": 0.0,
+      "jaccard_lt20": 0.0,
+      "count_a_lt30": 0,
+      "count_b_lt30": 4,
+      "cochange_lt30": 0,
+      "rate_b_given_a_lt30": null,
+      "rate_a_given_b_lt30": 0.0,
+      "jaccard_lt30": 0.0,
+      "count_a_lt50": 1,
+      "count_b_lt50": 5,
+      "cochange_lt50": 0,
+      "rate_b_given_a_lt50": 0.0,
+      "rate_a_given_b_lt50": 0.0,
+      "jaccard_lt50": 0.0,
+      "first_shared": "",
+      "last_shared": ""
+    },
+    "reference_evidence": [
+      {
+        "reference_id": "R000078",
+        "source_file": "apps/backend/apps/admin/src/assignment/assignment-problem.resolver.ts",
+        "target_file": "apps/backend/libs/pipe/src/index.ts",
+        "module_specifier": "@libs/pipe",
+        "syntax_kind": "import_declaration",
+        "type_only": false,
+        "line": 12,
+        "column": 1,
+        "resolution_status": "internal_resolved",
+        "resolution_reason": "TypeScript module resolution using pinned backend tsconfig",
+        "source_text": "import { GroupIDPipe, RequiredIntPipe } from '@libs/pipe'",
+        "source_url": "https://github.com/skkuding/codedang/blob/2c853ab7da91d0dcfc70505e529eeb25a47ac0be/apps/backend/apps/admin/src/assignment/assignment-problem.resolver.ts#L12",
+        "target_is_barrel": true
+      }
+    ],
+    "shared_commits": []
+  },
+  {
+    "category": "direct_with_little_cochange",
+    "pair": {
+      "comparison_id": "S004042",
+      "file_a": "apps/backend/apps/admin/src/assignment/assignment-problem.service.spec.ts",
+      "file_b": "apps/backend/apps/admin/src/problem/mock/mock.ts",
+      "submodule_a": "apps/admin",
+      "submodule_b": "apps/admin",
+      "original_pair_id": "",
+      "count_a": 2,
+      "count_b": 31,
+      "cochange_count": 0,
+      "rate_b_given_a": 0.0,
+      "rate_a_given_b": 0.0,
+      "jaccard": 0.0,
+      "static_status": "direct_module_reference_detected",
+      "static_a_to_b": 1,
+      "static_b_to_a": null,
+      "a_imports_b": true,
+      "b_imports_a": null,
+      "a_reexports_b": false,
+      "b_reexports_a": null,
+      "static_edge_ids": "E00050",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "incomplete",
+      "a_to_b_graph_hops": 1,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 1,
+      "count_b_lt20": 20,
+      "cochange_lt20": 0,
+      "rate_b_given_a_lt20": 0.0,
+      "rate_a_given_b_lt20": 0.0,
+      "jaccard_lt20": 0.0,
+      "count_a_lt30": 1,
+      "count_b_lt30": 26,
+      "cochange_lt30": 0,
+      "rate_b_given_a_lt30": 0.0,
+      "rate_a_given_b_lt30": 0.0,
+      "jaccard_lt30": 0.0,
+      "count_a_lt50": 2,
+      "count_b_lt50": 26,
+      "cochange_lt50": 0,
+      "rate_b_given_a_lt50": 0.0,
+      "rate_a_given_b_lt50": 0.0,
+      "jaccard_lt50": 0.0,
+      "first_shared": "",
+      "last_shared": ""
+    },
+    "reference_evidence": [
+      {
+        "reference_id": "R000089",
+        "source_file": "apps/backend/apps/admin/src/assignment/assignment-problem.service.spec.ts",
+        "target_file": "apps/backend/apps/admin/src/problem/mock/mock.ts",
+        "module_specifier": "@admin/problem/mock/mock",
+        "syntax_kind": "import_declaration",
+        "type_only": false,
+        "line": 9,
+        "column": 1,
+        "resolution_status": "internal_resolved",
+        "resolution_reason": "TypeScript module resolution using pinned backend tsconfig",
+        "source_text": "import {\n  exampleAssignment,\n  exampleAssignmentProblems,\n  exampleOrderUpdatedAssignmentProblems\n} from '@admin/problem/mock/mock'",
+        "source_url": "https://github.com/skkuding/codedang/blob/2c853ab7da91d0dcfc70505e529eeb25a47ac0be/apps/backend/apps/admin/src/assignment/assignment-problem.service.spec.ts#L9",
+        "target_is_barrel": false
+      }
+    ],
+    "shared_commits": []
+  },
+  {
+    "category": "direct_with_little_cochange",
+    "pair": {
+      "comparison_id": "S004249",
+      "file_a": "apps/backend/apps/admin/src/assignment/assignment-problem.service.spec.ts",
+      "file_b": "apps/backend/libs/exception/src/index.ts",
+      "submodule_a": "apps/admin",
+      "submodule_b": "libs/exception",
+      "original_pair_id": "",
+      "count_a": 2,
+      "count_b": 1,
+      "cochange_count": 0,
+      "rate_b_given_a": 0.0,
+      "rate_a_given_b": 0.0,
+      "jaccard": 0.0,
+      "static_status": "direct_module_reference_detected",
+      "static_a_to_b": 1,
+      "static_b_to_a": 0,
+      "a_imports_b": true,
+      "b_imports_a": false,
+      "a_reexports_b": false,
+      "b_reexports_a": false,
+      "static_edge_ids": "E00048",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": 1,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 1,
+      "count_b_lt20": 0,
+      "cochange_lt20": 0,
+      "rate_b_given_a_lt20": 0.0,
+      "rate_a_given_b_lt20": null,
+      "jaccard_lt20": 0.0,
+      "count_a_lt30": 1,
+      "count_b_lt30": 0,
+      "cochange_lt30": 0,
+      "rate_b_given_a_lt30": 0.0,
+      "rate_a_given_b_lt30": null,
+      "jaccard_lt30": 0.0,
+      "count_a_lt50": 2,
+      "count_b_lt50": 0,
+      "cochange_lt50": 0,
+      "rate_b_given_a_lt50": 0.0,
+      "rate_a_given_b_lt50": null,
+      "jaccard_lt50": 0.0,
+      "first_shared": "",
+      "last_shared": ""
+    },
+    "reference_evidence": [
+      {
+        "reference_id": "R000087",
+        "source_file": "apps/backend/apps/admin/src/assignment/assignment-problem.service.spec.ts",
+        "target_file": "apps/backend/libs/exception/src/index.ts",
+        "module_specifier": "@libs/exception",
+        "syntax_kind": "import_declaration",
+        "type_only": false,
+        "line": 4,
+        "column": 1,
+        "resolution_status": "internal_resolved",
+        "resolution_reason": "TypeScript module resolution using pinned backend tsconfig",
+        "source_text": "import {\n  EntityNotExistException,\n  UnprocessableDataException\n} from '@libs/exception'",
+        "source_url": "https://github.com/skkuding/codedang/blob/2c853ab7da91d0dcfc70505e529eeb25a47ac0be/apps/backend/apps/admin/src/assignment/assignment-problem.service.spec.ts#L4",
+        "target_is_barrel": true
+      }
+    ],
+    "shared_commits": []
+  },
+  {
+    "category": "direct_with_little_cochange",
+    "pair": {
+      "comparison_id": "S004273",
+      "file_a": "apps/backend/apps/admin/src/assignment/assignment-problem.service.spec.ts",
+      "file_b": "apps/backend/libs/prisma/src/index.ts",
+      "submodule_a": "apps/admin",
+      "submodule_b": "libs/prisma",
+      "original_pair_id": "",
+      "count_a": 2,
+      "count_b": 4,
+      "cochange_count": 0,
+      "rate_b_given_a": 0.0,
+      "rate_a_given_b": 0.0,
+      "jaccard": 0.0,
+      "static_status": "direct_module_reference_detected",
+      "static_a_to_b": 1,
+      "static_b_to_a": 0,
+      "a_imports_b": true,
+      "b_imports_a": false,
+      "a_reexports_b": false,
+      "b_reexports_a": false,
+      "static_edge_ids": "E00049",
+      "a_reference_coverage": "complete",
+      "b_reference_coverage": "complete",
+      "a_to_b_graph_hops": 1,
+      "b_to_a_graph_hops": null,
+      "count_a_lt20": 1,
+      "count_b_lt20": 3,
+      "cochange_lt20": 0,
+      "rate_b_given_a_lt20": 0.0,
+      "rate_a_given_b_lt20": 0.0,
+      "jaccard_lt20": 0.0,
+      "count_a_lt30": 1,
+      "count_b_lt30": 3,
+      "cochange_lt30": 0,
+      "rate_b_given_a_lt30": 0.0,
+      "rate_a_given_b_lt30": 0.0,
+      "jaccard_lt30": 0.0,
+      "count_a_lt50": 2,
+      "count_b_lt50": 3,
+      "cochange_lt50": 0,
+      "rate_b_given_a_lt50": 0.0,
+      "rate_a_given_b_lt50": 0.0,
+      "jaccard_lt50": 0.0,
+      "first_shared": "",
+      "last_shared": ""
+    },
+    "reference_evidence": [
+      {
+        "reference_id": "R000088",
+        "source_file": "apps/backend/apps/admin/src/assignment/assignment-problem.service.spec.ts",
+        "target_file": "apps/backend/libs/prisma/src/index.ts",
+        "module_specifier": "@libs/prisma",
+        "syntax_kind": "import_declaration",
+        "type_only": false,
+        "line": 8,
+        "column": 1,
+        "resolution_status": "internal_resolved",
+        "resolution_reason": "TypeScript module resolution using pinned backend tsconfig",
+        "source_text": "import { PrismaService } from '@libs/prisma'",
+        "source_url": "https://github.com/skkuding/codedang/blob/2c853ab7da91d0dcfc70505e529eeb25a47ac0be/apps/backend/apps/admin/src/assignment/assignment-problem.service.spec.ts#L8",
+        "target_is_barrel": true
+      }
+    ],
+    "shared_commits": []
+  }
+]

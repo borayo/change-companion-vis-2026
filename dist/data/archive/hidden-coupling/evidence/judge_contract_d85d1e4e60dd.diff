@@ -1,0 +1,36 @@
+commit d85d1e4e60dd5ca05ed042d047e4cd68bfadd5af
+Committer-date: 2024-10-04T11:15:05+09:00
+Subject: feat(iris): pass run output when test submission (#2137)
+
+diff --git a/apps/backend/apps/client/src/submission/class/judger-response.dto.ts b/apps/backend/apps/client/src/submission/class/judger-response.dto.ts
+index efa3a6a7..dabf3e77 100644
+--- a/apps/backend/apps/client/src/submission/class/judger-response.dto.ts
++++ b/apps/backend/apps/client/src/submission/class/judger-response.dto.ts
+@@ -17,6 +17,7 @@ class JudgeResult {
+   signal: number
+   exitCode: number
+   errorCode: number
++  output?: string
+ }
+ 
+ export class JudgerResponse {
+diff --git a/apps/iris/src/handler/judge-handler.go b/apps/iris/src/handler/judge-handler.go
+index ce19c1d3..72dccca5 100644
+--- a/apps/iris/src/handler/judge-handler.go
++++ b/apps/iris/src/handler/judge-handler.go
+@@ -55,6 +55,7 @@ func (r Request) Validate() (*Request, error) {
+ type JudgeResult struct {
+ 	TestcaseId int             `json:"testcaseId"`
+ 	ResultCode JudgeResultCode `json:"resultCode"`
++	Output     string          `json:"output"`
+ 	CpuTime    int             `json:"cpuTime"`
+ 	RealTime   int             `json:"realTime"`
+ 	Memory     int             `json:"memory"`
+@@ -339,6 +340,7 @@ func (j *JudgeHandler) judgeTestcase(idx int, dir string, validReq *Request,
+ 
+ 	res.TestcaseId = tc.Id
+ 	res.SetJudgeExecResult(runResult.ExecResult)
++	res.Output = string(runResult.Output)
+ 
+ 	if runResult.ExecResult.ResultCode != sandbox.RUN_SUCCESS {
+ 		res.SetJudgeResultCode(SandboxResultCodeToJudgeResultCode(runResult.ExecResult.ResultCode))

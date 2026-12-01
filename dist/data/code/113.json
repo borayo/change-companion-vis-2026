@@ -1,0 +1,1 @@
+{"path":"apps/backend/apps/admin/src/submission/enum/language-extensions.enum.ts","snapshot":"2c853ab7da91d0dcfc70505e529eeb25a47ac0be","code":"export enum LanguageExtension {\n  /* eslint-disable @typescript-eslint/naming-convention */\n  C = '.c',\n  Cpp = '.cpp',\n  Java = '.java',\n  Python = '.py'\n}\n","symbols":[]}

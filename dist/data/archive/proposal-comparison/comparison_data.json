@@ -1,0 +1,774 @@
+{
+  "events": [
+    {
+      "sha": "8de3ae090f42b75e353ba1c94a03fc03c6387b9d",
+      "date": "2024-03-06T03:03:16+09:00",
+      "days": 45357,
+      "row": 2,
+      "shared": true,
+      "excluded": true,
+      "size": 1305,
+      "message": "feat: move sources into apps folder (#1503)"
+    },
+    {
+      "sha": "8e311e5153c7df369bba2ec6e1974c72ae8aa5bf",
+      "date": "2024-03-26T01:52:04+09:00",
+      "days": 45377,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 15,
+      "message": "feat(be): change contest config nullability (#1528)"
+    },
+    {
+      "sha": "650cab325d45179d35f38af627591ff6562cd80d",
+      "date": "2024-05-23T23:37:38+09:00",
+      "days": 45435,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 21,
+      "message": "chore(be): standardize the return format of 'get' apis (#1507)"
+    },
+    {
+      "sha": "337a26300c951402898a70e29f9b46e8e1e7ee85",
+      "date": "2024-07-16T15:43:41+09:00",
+      "days": 45489,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 17,
+      "message": "feat(be): add invitation-code to contest (#1776)"
+    },
+    {
+      "sha": "f8407049372ca21f8f00d27fb6f2a5dd96690cd5",
+      "date": "2024-07-18T21:01:54+09:00",
+      "days": 45491,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 3,
+      "message": "feat(be): get invitation code (#1833)"
+    },
+    {
+      "sha": "76ceab8e7cae025ef8bfa346fb0e5487699306d5",
+      "date": "2024-07-25T21:44:57+09:00",
+      "days": 45498,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 3,
+      "message": "chore(be): return including enable-copy-paste (#1867)"
+    },
+    {
+      "sha": "9604cc1898a32ff4c4a2fbfb056e5378fad328c4",
+      "date": "2024-08-08T19:05:41+09:00",
+      "days": 45512,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 4,
+      "message": "feat(be): return is-registered field together when get-finished-contests api is called (#1933)"
+    },
+    {
+      "sha": "965a0469467864d27eb0a16a7aebccfd9d90da2c",
+      "date": "2024-08-12T14:49:57+09:00",
+      "days": 45516,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 2,
+      "message": "fix(be): fix typo (#1947)"
+    },
+    {
+      "sha": "e6f04fd65088e00e61a054fef2d7ab78c017ba4e",
+      "date": "2024-08-18T22:53:42+09:00",
+      "days": 45522,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 19,
+      "message": "feat(be): select publication of judge results in contest create page (#1868)"
+    },
+    {
+      "sha": "9dbb5df8ed44b1aca05e7d731122b1f2abdc09e7",
+      "date": "2024-09-05T16:40:54+09:00",
+      "days": 45540,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 3,
+      "message": "feat(be): redact max-score, score when is-judge-result-visible of contest is false (#2071)"
+    },
+    {
+      "sha": "34e69004e1c8668cb66061beb5c636f683b671d6",
+      "date": "2025-01-12T03:36:06Z",
+      "days": 45669,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 12,
+      "message": "chore(be): upgrade prisma to v6 and delete unneeded exception logics (#2283)"
+    },
+    {
+      "sha": "eaa605cd67cedbb6ccf989f44416a9562c1ed1a0",
+      "date": "2025-01-26T19:59:02+09:00",
+      "days": 45683,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 9,
+      "message": "feat(be): create api for contest overview page (#2325)"
+    },
+    {
+      "sha": "0db9a045fc9e9e3707faddedd2ed7ab8bde1b4af",
+      "date": "2025-01-26T22:04:16+09:00",
+      "days": 45683,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 24,
+      "message": "refactor(be): client function parameter typing (#2193)"
+    },
+    {
+      "sha": "5e582ad5e50f7bc81f02d9c74c78ad2619b4abc0",
+      "date": "2025-01-28T10:13:16+09:00",
+      "days": 45685,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 19,
+      "message": "feat(be): add logic for contest leaderboard (#2331)"
+    },
+    {
+      "sha": "928a6526312971175ba513e546a87682a37f9d26",
+      "date": "2025-01-28T18:05:41+09:00",
+      "days": 45685,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 14,
+      "message": "feat(be): implement api for contest main page (#2334)"
+    },
+    {
+      "sha": "9a2705e09910b6040b327d2ab39822849b1fdc39",
+      "date": "2025-02-01T21:21:33+09:00",
+      "days": 45689,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 9,
+      "message": "feat(be): leaderboard freeze feature (#2339)"
+    },
+    {
+      "sha": "ed3ab15b8dbf7f8774d12333a5682de6f35b112e",
+      "date": "2025-02-10T18:47:08+09:00",
+      "days": 45698,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 2,
+      "message": "chore(be): make contest search case insensitive (#2359)"
+    },
+    {
+      "sha": "17dcd35bbd3a1793d2a6de79d1833f5cb6af3880",
+      "date": "2025-02-14T19:56:42+09:00",
+      "days": 45702,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 18,
+      "message": "chore(be): remove group from contest (#2354)"
+    },
+    {
+      "sha": "9a68cd309ac44d2a9bc0be1f931797f5d177a2d0",
+      "date": "2025-02-24T18:13:19+09:00",
+      "days": 45712,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 6,
+      "message": "fix(be): add problem status and skiped problem records (#2379)"
+    },
+    {
+      "sha": "73b0f6162bc51fc6fa3917e2c6ae813cea9b5b67",
+      "date": "2025-02-24T19:50:31+09:00",
+      "days": 45712,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 6,
+      "message": "fix(be): modify logic to get contest problem (#2382)"
+    },
+    {
+      "sha": "08acf732131cefb061baef9bd86a88b00d62dcfd",
+      "date": "2025-02-28T17:56:07+09:00",
+      "days": 45716,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 1,
+      "message": "fix(be): add freeze time in get contest by id (#2443)"
+    },
+    {
+      "sha": "a85e3f66d9b0d28bd53ac95b48a6fdcf208f2a84",
+      "date": "2025-02-28T20:33:07+09:00",
+      "days": 45716,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 10,
+      "message": "fix(be): remove isRankVisible and isVisible in contest (#2444)"
+    },
+    {
+      "sha": "654add859f8d76380deeb0ebe7b1f1d386dc91ee",
+      "date": "2025-02-28T22:03:56+09:00",
+      "days": 45716,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 10,
+      "message": "fix(be): revert remove isRankVisible and isVisible in contest (#2451)"
+    },
+    {
+      "sha": "550a81f06cb3c30d679134309252a64f15a35a31",
+      "date": "2025-03-01T23:38:48+09:00",
+      "days": 45717,
+      "row": 2,
+      "shared": true,
+      "excluded": true,
+      "size": 37,
+      "message": "feat(be): permission editing (#2401)"
+    },
+    {
+      "sha": "25373869cba6d24188eab8798e729780bd738ff6",
+      "date": "2025-03-02T02:46:15+09:00",
+      "days": 45718,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 4,
+      "message": "feat(be): contest management pannel api (#2458)"
+    },
+    {
+      "sha": "95947d58af2364ef90798edc1a5d10107c26e212",
+      "date": "2025-03-02T14:09:42+09:00",
+      "days": 45718,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 4,
+      "message": "feat(be): disable contest problems auth guard (#2464)"
+    },
+    {
+      "sha": "06fc52dd4ca101b8eb4023b6267a20856ba0a66d",
+      "date": "2025-03-03T13:16:28+09:00",
+      "days": 45719,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 18,
+      "message": "feat(be): change contest summary to json and modify create and update contest (#2468)"
+    },
+    {
+      "sha": "782d708b609b151c2e434821c9d4c406feb3666a",
+      "date": "2025-03-14T10:38:32+09:00",
+      "days": 45730,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 12,
+      "message": "feat(be): update contest input (#2527)"
+    },
+    {
+      "sha": "068e89c62eb3c46d9a65f05aac8891225ff6aae2",
+      "date": "2025-03-24T21:07:42+09:00",
+      "days": 45740,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 24,
+      "message": "fix(be): remove legacy column from contest (#2574)"
+    },
+    {
+      "sha": "97f13a4664fd9796cc5d9ddf98b8688caacb0464",
+      "date": "2025-03-24T21:08:17+09:00",
+      "days": 45740,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 6,
+      "message": "feat(be): add roles on get contest (#2573)"
+    },
+    {
+      "sha": "662dc2b7bb61d0961cdf3893a0f04294a0deaf41",
+      "date": "2025-03-31T22:29:08+09:00",
+      "days": 45747,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 11,
+      "message": "feat(be): contest management pannel\u00a0\u00a0access (#2623)"
+    },
+    {
+      "sha": "dde851ceb74a0f91df9a60e76675492e8206eb27",
+      "date": "2025-04-02T17:15:12+09:00",
+      "days": 45749,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 18,
+      "message": "fix(be): add role validation for contest problem (#2636)"
+    },
+    {
+      "sha": "d86667f52b311791c90c69001c0e600e96f7c735",
+      "date": "2025-04-04T15:31:56+09:00",
+      "days": 45751,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 3,
+      "message": "fix(be): update contest record bug fix (#2662)"
+    },
+    {
+      "sha": "687d358ca5c5bb1a96edd949a087bad9e0dc467d",
+      "date": "2025-04-04T16:31:30+09:00",
+      "days": 45751,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 1,
+      "message": "fix(be): penalty column bug fix (#2665)"
+    },
+    {
+      "sha": "8010c18000ed0ab2cad3eb090db83402b639afb0",
+      "date": "2025-04-04T16:56:46+09:00",
+      "days": 45751,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 1,
+      "message": "fix(be): submission count before freeze (#2667)"
+    },
+    {
+      "sha": "85c576f3fa0cc5cadbec9519868d929157bf9e4f",
+      "date": "2025-04-08T16:25:02+09:00",
+      "days": 45755,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 2,
+      "message": "fix(be): fix contest leaderboard frozen (#2676)"
+    },
+    {
+      "sha": "63e98156242308174fffee882fec51782aa309cd",
+      "date": "2025-05-01T19:05:52+09:00",
+      "days": 45778,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 3,
+      "message": "chore(be): specify last accepted time for contest (#2714)"
+    },
+    {
+      "sha": "e68ec6a27a0ac8f7d825d2e9f3def4a980f4f0fd",
+      "date": "2025-05-22T12:30:40+09:00",
+      "days": 45799,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 3,
+      "message": "fix(be): extend contest problem visible authority (#2786)"
+    },
+    {
+      "sha": "9b52f5bf1cad36febc853afdaf4bdc109ca7a36d",
+      "date": "2025-05-25T17:59:58+09:00",
+      "days": 45802,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 4,
+      "message": "chore(be): return user role to contest leaderboard (#2792)"
+    },
+    {
+      "sha": "9990e2dab17c67ce5d700ad1f64cb2723d55d535",
+      "date": "2025-05-27T17:16:23+09:00",
+      "days": 45804,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 2,
+      "message": "chore(be): leaderboard userid optional (#2805)"
+    },
+    {
+      "sha": "4588373fa9917e6eb7d7cc43e5f1c46848a99b96",
+      "date": "2025-07-17T18:54:24+09:00",
+      "days": 45855,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 24,
+      "message": "feat(be): add contest register due time (#2861)"
+    },
+    {
+      "sha": "5a3c56c1a9e3728fbe45a37aa23eba5e44d77b1d",
+      "date": "2025-07-18T23:50:10+09:00",
+      "days": 45856,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 5,
+      "message": "fix(be): modify registerduetime schema optional"
+    },
+    {
+      "sha": "49976db018975ade4092a76daa3c8433620f7c1e",
+      "date": "2025-07-19T14:37:00+09:00",
+      "days": 45857,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 6,
+      "message": "fix(be): set register due time default (#2876)"
+    },
+    {
+      "sha": "54fa01eecc84baeb0e27143b3ac653b9a8bc6bd2",
+      "date": "2025-07-25T16:44:37+09:00",
+      "days": 45863,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 19,
+      "message": "feat(be): contest qna (#2754)"
+    },
+    {
+      "sha": "bc9cb4d1e933c7f9b387f9f2bf0000106292b5ba",
+      "date": "2025-08-02T15:41:59+09:00",
+      "days": 45871,
+      "row": 2,
+      "shared": true,
+      "excluded": true,
+      "size": 65,
+      "message": "feat(be): modify contest qna schema (#2904)"
+    },
+    {
+      "sha": "483818e1ca33bdd3ca066bf7d0c4b931dbfdc47a",
+      "date": "2025-08-04T01:04:22+09:00",
+      "days": 45873,
+      "row": 2,
+      "shared": true,
+      "excluded": true,
+      "size": 65,
+      "message": "fix(be): revert modify contest qna schema (#2928)"
+    },
+    {
+      "sha": "182369f487022906a0342c729e3dc397ee24334d",
+      "date": "2025-08-04T13:23:26Z",
+      "days": 45873,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 27,
+      "message": "fix(be): rollback ContestQnA from reverted #2904 commit (#2930)"
+    },
+    {
+      "sha": "d9751492a75f3353e87378b479d97e4b807374e2",
+      "date": "2025-08-08T00:49:31Z",
+      "days": 45877,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 25,
+      "message": "feat(be): modify isVisible schema and add deletion in qna (#2927)"
+    },
+    {
+      "sha": "b25df7212e748ea35b9ae13b1e71d2c7fcbe57fe",
+      "date": "2025-08-15T15:56:50Z",
+      "days": 45884,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 4,
+      "message": "feat(be): add readBy Schema in ContestQnA (#2984)"
+    },
+    {
+      "sha": "4e3fffcd3439f729289b2508b7e9d8f40bc6fd1f",
+      "date": "2025-08-16T15:32:31Z",
+      "days": 45885,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 17,
+      "message": "feat(be): admin contest posting and deleting comment in QnA (#2978)"
+    },
+    {
+      "sha": "6ad32f523f534ddbbf03800ca0b31751a8cea515",
+      "date": "2025-08-19T10:36:53Z",
+      "days": 45888,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 5,
+      "message": "fix(be): change Request Body to Query in getContestQnAs (#3001)"
+    },
+    {
+      "sha": "b1c186a73a32a67e1bb370dfd424c3f24e9bdca5",
+      "date": "2025-08-20T04:02:13Z",
+      "days": 45889,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 1,
+      "message": "chore(be): add username in comments (#3003)"
+    },
+    {
+      "sha": "8710845c8bb7807a5bc8cd417aa7633bf284783a",
+      "date": "2025-08-21T12:42:44Z",
+      "days": 45890,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 3,
+      "message": "feat(be): add search filter in contestQnA (#3010)"
+    },
+    {
+      "sha": "6ca1a640ef19675e3cec801bd249862d595162f7",
+      "date": "2025-08-29T16:09:04Z",
+      "days": 45898,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 3,
+      "message": "chore(be): chores about contest qnas (#3078)"
+    },
+    {
+      "sha": "ab837c09fe9284bda17ced96a4d7b4b71c708e63",
+      "date": "2025-08-29T16:36:08Z",
+      "days": 45898,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 7,
+      "message": "fix(be): modify permission of user without logging in for contest (#3071)"
+    },
+    {
+      "sha": "8c478bf73ff98c6de70716cff686bbb1c02e5580",
+      "date": "2025-08-30T17:20:33Z",
+      "days": 45899,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 3,
+      "message": "chore(be): modify orderBy of contestQnAs (#3105)"
+    },
+    {
+      "sha": "968e23dad2a089bf93b76a94618ddac8c1612805",
+      "date": "2025-08-31T08:46:28Z",
+      "days": 45900,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 1,
+      "message": "chore(be): add SuperAdmin permission (#3118)"
+    },
+    {
+      "sha": "fb2a23fe68d6104cdac6c2f1f84afdaeb37a84cc",
+      "date": "2025-09-24T14:55:16Z",
+      "days": 45924,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 2,
+      "message": "chore(be): add createTIme in get contest (#3196)"
+    },
+    {
+      "sha": "e77d1ed9e3763aac363ad1eae3d801f6dbf0406d",
+      "date": "2025-11-05T15:10:19Z",
+      "days": 45966,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 28,
+      "message": "refactor(be): refactor contest (#3250)"
+    },
+    {
+      "sha": "6bcded146035527042467d1316e05882ca5626d3",
+      "date": "2025-11-06T07:36:28Z",
+      "days": 45967,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 7,
+      "message": "chore(be): revert comment out get contest roles api (#3270)"
+    },
+    {
+      "sha": "cd58845e2eed5ac2dde018e523f2d4b33ce66310",
+      "date": "2025-11-16T07:05:08Z",
+      "days": 45977,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 11,
+      "message": "feat(be): implement problem statistics (#3269)"
+    },
+    {
+      "sha": "705aa7350ac9bc48111841be550ab5f7bed76965",
+      "date": "2026-01-20T06:28:55Z",
+      "days": 46042,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 7,
+      "message": "feat(be): contest problem statistics graph (#3298)"
+    },
+    {
+      "sha": "ac4841b2e1cbf5f7fb3d14174d7bb9267d6a18cd",
+      "date": "2026-01-22T10:11:21Z",
+      "days": 46044,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 7,
+      "message": "feat(be): implement contest statistics leaderboard (#3345)"
+    },
+    {
+      "sha": "794bb867f2243e453dbc503b366e0b31e1913598",
+      "date": "2026-01-23T18:23:16Z",
+      "days": 46045,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 1,
+      "message": "fix(be): default interval minutes to 0 when timeline is missing (#3369)"
+    },
+    {
+      "sha": "54ba19f6048a890da84e7b09a86997f30585b5f6",
+      "date": "2026-01-24T15:27:16Z",
+      "days": 46046,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 2,
+      "message": "fix(be): handle statistics by problem when user null (#3371)"
+    },
+    {
+      "sha": "19b3d4571efdf8bb13e134989a392f0c414cc16b",
+      "date": "2026-01-28T11:56:53Z",
+      "days": 46050,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 1,
+      "message": "fix(be): contest-problem-stats-correct-answers-by-language (#3376)"
+    },
+    {
+      "sha": "330addc4df1b75bd41c760a238f971a7fe87f067",
+      "date": "2026-01-30T14:54:30Z",
+      "days": 46052,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 1,
+      "message": "fix(be): modify decimal point 1 to 3 for acceptedRate (#3388)"
+    },
+    {
+      "sha": "4c8ad33f14e2f0c1cb9f1278e67856a3e80a0451",
+      "date": "2026-01-30T16:11:48Z",
+      "days": 46052,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 2,
+      "message": "chore(be): fix contest problem stats seed (#3389)"
+    },
+    {
+      "sha": "5f2323c54964f8f7b7be111aedc843518385963a",
+      "date": "2026-02-01T05:19:54Z",
+      "days": 46054,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 2,
+      "message": "fix(be): contest problem stats consistency (#3393)"
+    },
+    {
+      "sha": "0829e6891544065376f114b9ce5ea96e4b110a8b",
+      "date": "2026-02-03T15:11:49Z",
+      "days": 46056,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 10,
+      "message": "feat(be): implement contest users list and user statistics APIs (#3366)"
+    },
+    {
+      "sha": "c01f421d4b626da6f21b8778bb43df8558562a62",
+      "date": "2026-03-26T08:44:35Z",
+      "days": 46107,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 1,
+      "message": "fix(be): replace acceptedProblemNum to finalScore temporaily (#3507)"
+    },
+    {
+      "sha": "547a4d9a9d09193fb2c9832ced9025a62a8cf3c7",
+      "date": "2026-05-06T08:17:43Z",
+      "days": 46148,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 3,
+      "message": "fix(be): fix contest leaderboard ranking malfunction (#3419)"
+    },
+    {
+      "sha": "766977795d847bb2073e3665a07cc925f1948039",
+      "date": "2026-08-30T03:15:25Z",
+      "days": 46264,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 2,
+      "message": "fix(be): use contest membeship for authorization (#3716)"
+    },
+    {
+      "sha": "d174f5d8b2a96522efe94ccfbd3fb2fc6bd6612a",
+      "date": "2026-08-30T09:56:04Z",
+      "days": 46264,
+      "row": 1,
+      "shared": false,
+      "excluded": false,
+      "size": 1,
+      "message": "fix(be): client contest record authorization (#3718)"
+    },
+    {
+      "sha": "06e833739e0265ea291c114e3a01d93224695712",
+      "date": "2026-09-01T00:59:46Z",
+      "days": 46266,
+      "row": 2,
+      "shared": true,
+      "excluded": false,
+      "size": 14,
+      "message": "feat(be): implement block user API during ongoing contest (#3705)"
+    }
+  ],
+  "selected_shared": {
+    "sha": "4c8ad33f14e2f0c1cb9f1278e67856a3e80a0451",
+    "date": "2026-01-30T16:11:48Z",
+    "days": 46052,
+    "row": 2,
+    "shared": true,
+    "excluded": false,
+    "size": 2,
+    "message": "chore(be): fix contest problem stats seed (#3389)"
+  },
+  "selected_only": {
+    "sha": "330addc4df1b75bd41c760a238f971a7fe87f067",
+    "date": "2026-01-30T14:54:30Z",
+    "days": 46052,
+    "row": 1,
+    "shared": false,
+    "excluded": false,
+    "size": 1,
+    "message": "fix(be): modify decimal point 1 to 3 for acceptedRate (#3388)"
+  }
+}

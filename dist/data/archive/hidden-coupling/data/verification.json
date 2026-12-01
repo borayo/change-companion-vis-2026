@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "pairs_recomputed": 36381,
+  "commit_file_counts_checked": 2640,
+  "thresholds_checked": [
+    20,
+    30,
+    50
+  ],
+  "diff_files_checked": 10,
+  "checks": [
+    "Unique unordered pair identity",
+    "Event-to-commit integrity",
+    "Raw intersection and union",
+    "Filtered intersections and unions at all thresholds",
+    "All exported pairs have non-bulk evidence",
+    "Selected saved diffs contain both paths and exact commit SHA"
+  ]
+}

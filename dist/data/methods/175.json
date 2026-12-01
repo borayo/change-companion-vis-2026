@@ -1,0 +1,1 @@
+{"file":"apps/backend/apps/client/src/group/dto/qna.dto.ts","scope":"Exact historical named method/function attribution; names are not tracked through refactoring.","events":[{"sha":"3e8be460087c303a2eccc6f6c042b85982689ccf","hunks":1,"addedLines":74,"deletedLines":0,"methods":[],"unmappedChangedLines":74,"sourceStatus":{"before":"absent","after":"parsed"},"parentSha":null}]}

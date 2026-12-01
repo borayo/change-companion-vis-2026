@@ -1,0 +1,17 @@
+commit 330addc4df1b75bd41c760a238f971a7fe87f067
+Committer-date: 2026-01-30T14:54:30Z
+Subject: fix(be): modify decimal point 1 to 3 for acceptedRate (#3388)
+
+diff --git a/apps/backend/apps/client/src/contest/contest.service.ts b/apps/backend/apps/client/src/contest/contest.service.ts
+index 8a1695d9..a87d9dba 100644
+--- a/apps/backend/apps/client/src/contest/contest.service.ts
++++ b/apps/backend/apps/client/src/contest/contest.service.ts
+@@ -1333,7 +1333,7 @@ export class ContestService {
+     const acceptedSubmissionCount = acceptedSubmissions.length
+     const acceptedRate =
+       acceptedSubmissionCount > 0
+-        ? (acceptedSubmissionCount / totalSubmissionCount).toFixed(1)
++        ? (acceptedSubmissionCount / totalSubmissionCount).toFixed(3)
+         : '0.0'
+ 
+     const uniqueSubmitterIds = new Set<number>()

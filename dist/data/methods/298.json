@@ -1,0 +1,1 @@
+{"file":"apps/backend/libs/graphql/src/index.ts","scope":"Exact historical named method/function attribution; names are not tracked through refactoring.","events":[{"sha":"2c853ab7da91d0dcfc70505e529eeb25a47ac0be","hunks":1,"addedLines":1,"deletedLines":0,"methods":[],"unmappedChangedLines":1,"sourceStatus":{"before":"absent","after":"parsed"},"parentSha":null}]}
